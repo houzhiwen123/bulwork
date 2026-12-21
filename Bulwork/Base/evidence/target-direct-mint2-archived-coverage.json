@@ -1,0 +1,38 @@
+{
+  "classification": "COVERAGE DECISION / bounded existing archives only",
+  "question": "Does the existing repository archive contain a natural direct target Controller.mint2 transaction suitable for exact-prestate replay?",
+  "result": "NO_ARCHIVED_NATURAL_VECTOR",
+  "naturalDirectMint2LifecyclePrevalence": "UNKNOWN",
+  "searchBoundary": {
+    "newChainScan": false,
+    "targetSourceRead": false,
+    "walletOrBroadcast": false,
+    "sources": [
+      "evidence Markdown, JSON and Solidity probes",
+      "existing raw-logs.tar.xz inventory",
+      "existing codebase knowledge graph"
+    ]
+  },
+  "classifiedMaterial": [
+    {
+      "path": "evidence/TARGET_NATURAL_LIFECYCLE_COMPOSITION_DIFFERENTIAL.*",
+      "classification": "TARGET-CONFIRMED natural Vault/Router paths",
+      "directMint2": false,
+      "notes": "Relevant Controller legs are flash mint/redeem paths."
+    },
+    {
+      "path": "evidence/probe-tests/ControllerProbe.t.sol::_mint2FromRegisteredBond",
+      "classification": "SYNTHETIC FORK",
+      "directMint2": true,
+      "notes": "Uses deal(CBBTC, USER, amount), then a local Bond deposit before mint2."
+    },
+    {
+      "path": "evidence/round15-probes/Round15ControllerGapProbe.t.sol",
+      "classification": "SYNTHETIC FORK",
+      "directMint2": true,
+      "notes": "Locally deposits into the latest Bond before probing single-side mint2."
+    }
+  ],
+  "allowedNextStep": "Only replay an independently supplied, already known public direct-mint2 transaction hash at exact prestate; do not start an unbounded history scan.",
+  "report": "evidence/TARGET_DIRECT_MINT2_ARCHIVED_COVERAGE.md"
+}

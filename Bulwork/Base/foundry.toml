@@ -1,0 +1,23 @@
+[profile.default]
+# The 64-step Genesis survey runs many independent quote simulations in one test.
+gas_limit = 2_000_000_000
+src = "src"
+test = "test"
+libs = ["lib"]
+solc_version = "0.8.24"
+evm_version = "cancun"
+optimizer = true
+optimizer_runs = 1
+via_ir = true
+extra_output = ["storageLayout"]
+fs_permissions = [{ access = "read-write", path = "./out" }]
+remappings = [
+    "forge-std/=lib/forge-std/src/",
+    "@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+    "@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/"
+]
+
+[invariant]
+runs = 64
+depth = 32
+fail_on_revert = false

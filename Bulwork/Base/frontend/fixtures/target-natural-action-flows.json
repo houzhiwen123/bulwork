@@ -1,0 +1,2176 @@
+{
+  "schemaVersion": 2,
+  "classification": "TARGET-CONFIRMED/PUBLIC-LIVE/NATURAL-HOLDER/READ-ONLY/PRE-SIGNATURE",
+  "observedAt": "2026-11-30T02:10:22.311Z",
+  "browser": "Chrome/158.0.8127.88",
+  "constraints": {
+    "naturalPublicAddresses": true,
+    "privateKeyUsed": false,
+    "signaturesAllowed": false,
+    "transactionBroadcastAllowed": false,
+    "storageMutation": false,
+    "targetSourceOrBundleRead": false
+  },
+  "safetySummary": {
+    "blockedTransactionAttempts": 5,
+    "signatureAttempts": 0,
+    "broadcastAttempts": 0,
+    "postSignatureOrBroadcastState": "UNKNOWN"
+  },
+  "connect": {
+    "connectFound": false,
+    "walletFound": false
+  },
+  "observations": [
+    {
+      "id": "portfolio-tranche",
+      "path": "/portfolio",
+      "account": "0xd7dAAA0648d72AFd2470e5B68B3Cf1c9Fd88c92b",
+      "bodyText": "Live on BASE Network\n(\njoin the telegram)\n 2·factor\n0XD7DA...C92B\nAsk Claude\nPortfolio\n$84.57\nTOTAL USD VALUE\n0.00141 BTC\nTOTAL BTC CLAIMS\n\tCLASS\tBALANCE\tBTC CLAIM\tUSD VALUE\n\n\tcbBTC-Jr\t0.00\t-\t-\n\n\tcbBTC-Sr\t0.00\t-\t-\nKeepers\n\nYour claim is valued in cbBTC. Withdraw it as a single asset, or split it across the keeper's two legs at the current ratio — shown under each keeper.\n\n\tKEEPER\tNOTES\tBTC CLAIM\tUSD VALUE\n\n\t\ncbBTC Senior Keeper\n4.38 USDC\n+ 6.30632 cbBTC-Sr\n\t10.67\t0.00018 BTC\t$10.75\n\n\t\ncbBTC Junior Keeper\n0.00000 cbBTC\n+ 39.92879 cbBTC-Jr\n\t0.00\t0.00042 BTC\t$25.19\nFixed-term Tranches\nREDEEM FIXED TRANCHES\n\nThe table below displays maturing fixed-term tranches. They automatically mature into the underlying collateral over time. Fixed-term tranches typically only appear when you have used the advanced interface to redeem.\n\n\tCLASS\tMATURITY\tID\tBALANCE\tBTC CLAIM\tUSD VALUE\n\n\tcbBTC-Srt\tNow\t\ncbBTC-SR-0xb442\n\t0.00\t-\t-\n\n\tcbBTC-Jrt\tNow\t\ncbBTC-JR-0x43a0\n\t0.03\t-\t-\n\n\tcbBTC-Jrt\tNow\t\ncbBTC-JR-0x083e\n\t0.01\t-\t-\n\n\tcbBTC-Jrt\tNow\t\ncbBTC-JR-0xb557\n\t70.81\t0.00081 BTC\t$48.63",
+      "controls": [
+        {
+          "tag": "button",
+          "role": null,
+          "text": "REDEEM FIXED TRANCHES",
+          "ariaLabel": "",
+          "title": "",
+          "placeholder": "",
+          "type": "",
+          "value": "",
+          "disabled": false,
+          "href": "",
+          "shadowDepth": 0
+        }
+      ]
+    },
+    {
+      "id": "keepers",
+      "path": "/keepers",
+      "account": "0xd7dAAA0648d72AFd2470e5B68B3Cf1c9Fd88c92b",
+      "bodyText": "Live on BASE Network\n(\njoin the telegram)\n 2·factor\n0XD7DA...C92B\nAsk Claude\nKeepers\nGet Started\nManage Vaults\nActivity\n\n2factor utilizes dynamic market making vaults (keepers) to maintain system health, provide liquidity, and protect depositors from negative yield conditions.\n\n2\nBoth Keepers\nSUGGESTED\n\nYou hold cbBTC and want ~1x exposure\n\nDETAILS\nYOU BRING\ncbBTC or USDC\nEXPOSURE\n~1.00x cbBTC\nCAPACITY\n—\n\nSplits your deposit across the Sr and Jr keepers at the target ratio, simulating roughly 1x cbBTC exposure. Because it adds to both sides at once it moves the collateral balance far less, so the protocol can absorb more capital.\n\ncbBTC-Jr Keeper\n\nYou hold cbBTC and want more exposure\n\nDETAILS\nYOU BRING\ncbBTC\nEXPOSURE\n~1.33x cbBTC\nCAPACITY\n—\n\nDeploys as much as it can into cbBTC-Jr for more exposure. It moves out when the cost of leverage exceeds the exposure it gives you, and back in when it's favorable again.\n\ncbBTC-Sr Keeper\n\nYou hold dollars and want stable yield\n\nDETAILS\nYOU BRING\nUSDC\nYIELD\n6 – 10% APY\nCAPACITY\n—\n\nDeploys as much as it can into cbBTC-Sr to earn yield. It moves out when the rate turns negative, and back in when it's positive again.",
+      "controls": []
+    },
+    {
+      "id": "keepers-advanced",
+      "path": "/keepers/advanced",
+      "account": "0xd7dAAA0648d72AFd2470e5B68B3Cf1c9Fd88c92b",
+      "bodyText": "Live on BASE Network\n(\njoin the telegram)\n 2·factor\n0XD7DA...C92B\nAsk Claude\nKeepers\nGet Started\nManage Vaults\nActivity\ncbBTC-Jr Keeper\n\nDeploys as much as it can into cbBTC-Jr for more exposure. It moves out when the cost of leverage exceeds the exposure it gives you, and back in when it's favorable again.\n\nLIVE\nYOUR POSITION\n0.000474\n$25 ≈ 0 cbBTC + 39.928789 cbBTC-Jr\nDEPOSIT\nWITHDRAW\nTVL\n$207,483\nUSD\nEFFECTIVE MULTIPLIER\n1.33x\ncbBTC-Jr at 1.33x\nDEPLOYED\n100%\n$207,483 deployed · $0 idle\nShow charts\ncbBTC-Sr Keeper\n\nDeploys as much as it can into cbBTC-Sr to earn yield. It moves out when the rate turns negative, and back in when it's positive again.\n\nLIVE\nYOUR POSITION\n10.672408\n$11 ≈ 4.376288 USDC + 6.306321 cbBTC-Sr\nDEPOSIT\nWITHDRAW\nTVL\n$89,836\nUSD\nCURRENT RATE\n5.25%\ncbBTC-Sr at 9.00%\nDEPLOYED\n59.4%\n$53,362 deployed · $36,473 idle\nShow charts\nBoth keepers\n\nYou hold both keepers, $36 in total.\nYou can deposit into both or withdraw from both in one transaction.\n\nDUAL DEPOSIT\nDUAL WITHDRAW\nShow chart",
+      "controls": [
+        {
+          "tag": "button",
+          "role": null,
+          "text": "DEPOSIT",
+          "ariaLabel": "",
+          "title": "",
+          "placeholder": "",
+          "type": "button",
+          "value": "",
+          "disabled": false,
+          "href": "",
+          "shadowDepth": 0
+        },
+        {
+          "tag": "button",
+          "role": null,
+          "text": "WITHDRAW",
+          "ariaLabel": "",
+          "title": "",
+          "placeholder": "",
+          "type": "button",
+          "value": "",
+          "disabled": false,
+          "href": "",
+          "shadowDepth": 0
+        },
+        {
+          "tag": "button",
+          "role": null,
+          "text": "DUAL DEPOSIT",
+          "ariaLabel": "",
+          "title": "",
+          "placeholder": "",
+          "type": "button",
+          "value": "",
+          "disabled": false,
+          "href": "",
+          "shadowDepth": 0
+        },
+        {
+          "tag": "button",
+          "role": null,
+          "text": "DUAL WITHDRAW",
+          "ariaLabel": "",
+          "title": "",
+          "placeholder": "",
+          "type": "button",
+          "value": "",
+          "disabled": false,
+          "href": "",
+          "shadowDepth": 0
+        }
+      ]
+    },
+    {
+      "id": "junior",
+      "path": "/junior",
+      "account": "0x5A42a1667D2e9656e364385fB1B982faD805cdCa",
+      "bodyText": "Live on BASE Network\n(\njoin the telegram)\n 2·factor\n0X5A42...CDCA\nAsk Claude\ncbBTC Junior\n👉  cbBTC Junior targets Kelly-optimal leverage. It provides moderate, sustainable, leveraged Bitcoin exposure designed for long-term allocation.\nCURRENT EXPOSURE\n1.33x\n7D EXPOSURE\n1.33x\nCURRENT PRICE\n$0.63\nLeverage Multiple\nActual\nTarget\nBACKTEST\n/\nLIVE\n1M\n3M\n6M\n1Y\nALL\nLEVERAGE MULTIPLE  \nOVERVIEW\nTRANSACTIONS\nDescription\n\ncbBTC Junior is a leveraged perpetual that provides amplified Bitcoin exposure. It targets a constant leverage multiple without liquidation risk, making it suitable for long-term holders seeking enhanced returns.\n\nTarget Exposure (Volatility Multiple)\n\nThe target leverage multiple is 1.33x, meaning for every 1% move in Bitcoin, cbBTC Junior aims to move approximately 1.33%. The actual exposure fluctuates around this target and is periodically rebalanced.\n\nPath Dependency (Volatility Drag)\n\nLike all leveraged products, cbBTC Junior experiences volatility drag. In choppy, sideways markets the realized return may underperform the target multiple. The effect is minimized in trending markets.\n\nFunding Rate\n\ncbBTC Junior pays a periodic funding rate to cbBTC Senior holders in exchange for the leveraged exposure. The rate is determined by market conditions and the utilization of the system.\n\n25%\n50%\n75%\nMAX\nSEND\n$0.00\ncbBTC\n0.00 cbBTC\nRECEIVE\ncbBTC-Jr\n85.24 cbBTC-Jr\nENTER AN AMOUNT",
+      "controls": [
+        {
+          "tag": "button",
+          "role": null,
+          "text": "MAX",
+          "ariaLabel": "",
+          "title": "",
+          "placeholder": "",
+          "type": "",
+          "value": "",
+          "disabled": false,
+          "href": "",
+          "shadowDepth": 0
+        },
+        {
+          "tag": "input",
+          "role": null,
+          "text": "",
+          "ariaLabel": "",
+          "title": "",
+          "placeholder": "0.0",
+          "type": "text",
+          "value": "",
+          "disabled": false,
+          "href": "",
+          "shadowDepth": 0
+        },
+        {
+          "tag": "input",
+          "role": null,
+          "text": "",
+          "ariaLabel": "",
+          "title": "",
+          "placeholder": "0.0",
+          "type": "text",
+          "value": "0.00",
+          "disabled": true,
+          "href": "",
+          "shadowDepth": 0
+        },
+        {
+          "tag": "button",
+          "role": null,
+          "text": "ENTER AN AMOUNT",
+          "ariaLabel": "",
+          "title": "",
+          "placeholder": "",
+          "type": "",
+          "value": "",
+          "disabled": true,
+          "href": "",
+          "shadowDepth": 0
+        }
+      ]
+    },
+    {
+      "id": "senior",
+      "path": "/senior",
+      "account": "0x5A42a1667D2e9656e364385fB1B982faD805cdCa",
+      "bodyText": "Live on BASE Network\n(\njoin the telegram)\n 2·factor\n0X5A42...CDCA\nAsk Claude\ncbBTC Senior\n👉  cbBTC Senior provides stable yield backed by Bitcoin collateral. It is a protected carry position that harvests yield from demand for leverage.\nAPY\n9.00%\n7D ANNUALIZED YIELD\n9.32%\nAnnual Interest Rate\n1M\n3M\n6M\n1Y\nALL\nANNUAL INTEREST RATE  \nOVERVIEW\nTRANSACTIONS\nDescription\n\ncbBTC Senior is a yield-bearing perpetual backed by Bitcoin collateral. It earns funding payments from cbBTC Junior holders, providing a steady return with reduced Bitcoin price exposure.\n\nYield Source\n\nYield comes from funding rate payments made by cbBTC Junior holders. The rate adjusts dynamically based on system utilization and market conditions, providing a variable but consistent income stream.\n\nRisk Profile\n\ncbBTC Senior has dampened exposure to Bitcoin price movements. While it is not fully insulated from price changes, its reduced volatility and yield generation make it suitable for conservative allocations.\n\nRedemption\n\ncbBTC Senior can be redeemed for the underlying collateral at any time via the flash redemption mechanism. There is no lock-up period or withdrawal delay.\n\n25%\n50%\n75%\nMAX\nSEND\n$0.00\ncbBTC\n0.00 cbBTC\nRECEIVE\ncbBTC-Sr\n80.80 cbBTC-Sr\nENTER AN AMOUNT",
+      "controls": [
+        {
+          "tag": "button",
+          "role": null,
+          "text": "MAX",
+          "ariaLabel": "",
+          "title": "",
+          "placeholder": "",
+          "type": "",
+          "value": "",
+          "disabled": false,
+          "href": "",
+          "shadowDepth": 0
+        },
+        {
+          "tag": "input",
+          "role": null,
+          "text": "",
+          "ariaLabel": "",
+          "title": "",
+          "placeholder": "0.0",
+          "type": "text",
+          "value": "",
+          "disabled": false,
+          "href": "",
+          "shadowDepth": 0
+        },
+        {
+          "tag": "input",
+          "role": null,
+          "text": "",
+          "ariaLabel": "",
+          "title": "",
+          "placeholder": "0.0",
+          "type": "text",
+          "value": "0.00",
+          "disabled": true,
+          "href": "",
+          "shadowDepth": 0
+        },
+        {
+          "tag": "button",
+          "role": null,
+          "text": "ENTER AN AMOUNT",
+          "ariaLabel": "",
+          "title": "",
+          "placeholder": "",
+          "type": "",
+          "value": "",
+          "disabled": true,
+          "href": "",
+          "shadowDepth": 0
+        }
+      ]
+    }
+  ],
+  "flowDiagnostics": [
+    {
+      "id": "fixed-term-redeem",
+      "account": "0xd7dAAA0648d72AFd2470e5B68B3Cf1c9Fd88c92b",
+      "click": {
+        "clicked": true,
+        "count": 1,
+        "tag": "button",
+        "text": "REDEEM FIXED TRANCHES"
+      },
+      "redeem": {
+        "clicked": true,
+        "count": 1,
+        "tag": "button",
+        "text": "REDEEM SELECTED"
+      },
+      "before": {
+        "snapshot": {
+          "path": "/portfolio",
+          "bodyText": "Live on BASE Network\n(\njoin the telegram)\n 2·factor\n0XD7DA...C92B\nAsk Claude\nPortfolio\n$84.57\nTOTAL USD VALUE\n0.00141 BTC\nTOTAL BTC CLAIMS\n\tCLASS\tBALANCE\tBTC CLAIM\tUSD VALUE\n\n\tcbBTC-Jr\t0.00\t-\t-\n\n\tcbBTC-Sr\t0.00\t-\t-\nKeepers\n\nYour claim is valued in cbBTC. Withdraw it as a single asset, or split it across the keeper's two legs at the current ratio — shown under each keeper.\n\n\tKEEPER\tNOTES\tBTC CLAIM\tUSD VALUE\n\n\t\ncbBTC Senior Keeper\n4.38 USDC\n+ 6.30632 cbBTC-Sr\n\t10.67\t0.00018 BTC\t$10.75\n\n\t\ncbBTC Junior Keeper\n0.00000 cbBTC\n+ 39.92879 cbBTC-Jr\n\t0.00\t0.00042 BTC\t$25.19\nFixed-term Tranches\nREDEEM FIXED TRANCHES\n\nThe table below displays maturing fixed-term tranches. They automatically mature into the underlying collateral over time. Fixed-term tranches typically only appear when you have used the advanced interface to redeem.\n\n\tCLASS\tMATURITY\tID\tBALANCE\tBTC CLAIM\tUSD VALUE\n\n\tcbBTC-Srt\tNow\t\ncbBTC-SR-0xb442\n\t0.00\t-\t-\n\n\tcbBTC-Jrt\tNow\t\ncbBTC-JR-0x43a0\n\t0.03\t-\t-\n\n\tcbBTC-Jrt\tNow\t\ncbBTC-JR-0x083e\n\t0.01\t-\t-\n\n\tcbBTC-Jrt\tNow\t\ncbBTC-JR-0xb557\n\t70.81\t0.00081 BTC\t$48.63",
+          "dialogText": [],
+          "providerCallCount": 6,
+          "controls": [
+            {
+              "tag": "button",
+              "role": null,
+              "text": "REDEEM FIXED TRANCHES",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            }
+          ]
+        },
+        "providerCalls": []
+      },
+      "after": {
+        "snapshot": {
+          "path": "/portfolio",
+          "bodyText": "Live on BASE Network\n(\njoin the telegram)\n 2·factor\n0XD7DA...C92B\nAsk Claude\nPortfolio\n$84.57\nTOTAL USD VALUE\n0.00141 BTC\nTOTAL BTC CLAIMS\n\tCLASS\tBALANCE\tBTC CLAIM\tUSD VALUE\n\n\tcbBTC-Jr\t0.00\t-\t-\n\n\tcbBTC-Sr\t0.00\t-\t-\nKeepers\n\nYour claim is valued in cbBTC. Withdraw it as a single asset, or split it across the keeper's two legs at the current ratio — shown under each keeper.\n\n\tKEEPER\tNOTES\tBTC CLAIM\tUSD VALUE\n\n\t\ncbBTC Senior Keeper\n4.38 USDC\n+ 6.30632 cbBTC-Sr\n\t10.67\t0.00018 BTC\t$10.75\n\n\t\ncbBTC Junior Keeper\n0.00000 cbBTC\n+ 39.92879 cbBTC-Jr\n\t0.00\t0.00042 BTC\t$25.19\nFixed-term Tranches\nREDEEM FIXED TRANCHES\n\nThe table below displays maturing fixed-term tranches. They automatically mature into the underlying collateral over time. Fixed-term tranches typically only appear when you have used the advanced interface to redeem.\n\nRedeem Tranches\n×\n4 bonds eligible (1 mature, 3 ready to mature)\nMATURE ALL (3)\nSome tranches in your wallet must be matured first. You can redeem them as soon as they mature.\nBond 0x43a0 — Mature\n0.00000 cbBTC\nMATURE\nBond 0xb442 — Mature\n0.00000 cbBTC\nMATURE\nBond 0x083e — Mature\n0.00000 cbBTC\nMATURE\nBond 0xb557 — Mature\n0.00081 cbBTC\nRedemption details\nTOTAL REDEMPTION\n0.00081 cbBTC\nRemaining in tranches: 0.00000 cbBTC\nREDEEM SELECTED\n\tCLASS\tMATURITY\tID\tBALANCE\tBTC CLAIM\tUSD VALUE\n\n\tcbBTC-Srt\tNow\t\ncbBTC-SR-0xb442\n\t0.00\t-\t-\n\n\tcbBTC-Jrt\tNow\t\ncbBTC-JR-0x43a0\n\t0.03\t-\t-\n\n\tcbBTC-Jrt\tNow\t\ncbBTC-JR-0x083e\n\t0.01\t-\t-\n\n\tcbBTC-Jrt\tNow\t\ncbBTC-JR-0xb557\n\t70.81\t0.00081 BTC\t$48.63",
+          "dialogText": [],
+          "providerCallCount": 6,
+          "controls": [
+            {
+              "tag": "button",
+              "role": null,
+              "text": "REDEEM FIXED TRANCHES",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "MATURE ALL (3)",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "MATURE",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "input",
+              "role": null,
+              "text": "",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "checkbox",
+              "value": "on",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "REDEEM SELECTED",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            }
+          ]
+        },
+        "providerCalls": []
+      },
+      "afterRedeem": {
+        "snapshot": {
+          "path": "/portfolio",
+          "bodyText": "Live on BASE Network\n(\njoin the telegram)\n 2·factor\n0XD7DA...C92B\nAsk Claude\nPortfolio\n$84.57\nTOTAL USD VALUE\n0.00141 BTC\nTOTAL BTC CLAIMS\n\tCLASS\tBALANCE\tBTC CLAIM\tUSD VALUE\n\n\tcbBTC-Jr\t0.00\t-\t-\n\n\tcbBTC-Sr\t0.00\t-\t-\nKeepers\n\nYour claim is valued in cbBTC. Withdraw it as a single asset, or split it across the keeper's two legs at the current ratio — shown under each keeper.\n\n\tKEEPER\tNOTES\tBTC CLAIM\tUSD VALUE\n\n\t\ncbBTC Senior Keeper\n4.38 USDC\n+ 6.30632 cbBTC-Sr\n\t10.67\t0.00018 BTC\t$10.75\n\n\t\ncbBTC Junior Keeper\n0.00000 cbBTC\n+ 39.92879 cbBTC-Jr\n\t0.00\t0.00042 BTC\t$25.19\nFixed-term Tranches\nREDEEM FIXED TRANCHES\n\nThe table below displays maturing fixed-term tranches. They automatically mature into the underlying collateral over time. Fixed-term tranches typically only appear when you have used the advanced interface to redeem.\n\nRedeem Tranches\n×\n\nUser rejected the request.\n\nCLOSE\n\tCLASS\tMATURITY\tID\tBALANCE\tBTC CLAIM\tUSD VALUE\n\n\tcbBTC-Srt\tNow\t\ncbBTC-SR-0xb442\n\t0.00\t-\t-\n\n\tcbBTC-Jrt\tNow\t\ncbBTC-JR-0x43a0\n\t0.03\t-\t-\n\n\tcbBTC-Jrt\tNow\t\ncbBTC-JR-0x083e\n\t0.01\t-\t-\n\n\tcbBTC-Jrt\tNow\t\ncbBTC-JR-0xb557\n\t70.81\t0.00081 BTC\t$48.63",
+          "dialogText": [],
+          "providerCallCount": 10,
+          "controls": [
+            {
+              "tag": "button",
+              "role": null,
+              "text": "REDEEM FIXED TRANCHES",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "CLOSE",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            }
+          ]
+        },
+        "providerCalls": [
+          {
+            "method": "eth_chainId",
+            "to": null,
+            "from": null,
+            "selector": null,
+            "value": null,
+            "blockTag": null,
+            "parameterCount": 0,
+            "blocked": false
+          },
+          {
+            "method": "eth_chainId",
+            "to": null,
+            "from": null,
+            "selector": null,
+            "value": null,
+            "blockTag": null,
+            "parameterCount": 0,
+            "blocked": false
+          },
+          {
+            "method": "eth_chainId",
+            "to": null,
+            "from": null,
+            "selector": null,
+            "value": null,
+            "blockTag": null,
+            "parameterCount": 0,
+            "blocked": false
+          },
+          {
+            "method": "eth_sendTransaction",
+            "to": "0xe8c13955caed9c009fd2b335a10986407958fde3",
+            "from": "0xd7dAAA0648d72AFd2470e5B68B3Cf1c9Fd88c92b",
+            "selector": "0x43027cbf",
+            "value": null,
+            "blockTag": null,
+            "parameterCount": 1,
+            "blocked": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "keeper-junior-withdraw",
+      "account": "0xd7dAAA0648d72AFd2470e5B68B3Cf1c9Fd88c92b",
+      "open": {
+        "clicked": true,
+        "count": 2,
+        "tag": "button",
+        "text": "WITHDRAW"
+      },
+      "max": {
+        "clicked": true,
+        "count": 1,
+        "tag": "button",
+        "text": "Max"
+      },
+      "next": {
+        "clicked": true,
+        "count": 1,
+        "tag": "button",
+        "text": "NEXT"
+      },
+      "withdraw": {
+        "clicked": true,
+        "count": 3,
+        "tag": "button",
+        "text": "WITHDRAW"
+      },
+      "before": {
+        "snapshot": {
+          "path": "/keepers/advanced",
+          "bodyText": "Live on BASE Network\n(\njoin the telegram)\n 2·factor\n0XD7DA...C92B\nAsk Claude\nKeepers\nGet Started\nManage Vaults\nActivity\ncbBTC-Jr Keeper\n\nDeploys as much as it can into cbBTC-Jr for more exposure. It moves out when the cost of leverage exceeds the exposure it gives you, and back in when it's favorable again.\n\nLIVE\nYOUR POSITION\n0.000474\n$25 ≈ 0 cbBTC + 39.928789 cbBTC-Jr\nDEPOSIT\nWITHDRAW\nTVL\n$207,483\nUSD\nEFFECTIVE MULTIPLIER\n1.33x\ncbBTC-Jr at 1.33x\nDEPLOYED\n100%\n$207,483 deployed · $0 idle\nShow charts\ncbBTC-Sr Keeper\n\nDeploys as much as it can into cbBTC-Sr to earn yield. It moves out when the rate turns negative, and back in when it's positive again.\n\nLIVE\nYOUR POSITION\n10.672408\n$11 ≈ 4.376288 USDC + 6.306321 cbBTC-Sr\nDEPOSIT\nWITHDRAW\nTVL\n$89,836\nUSD\nCURRENT RATE\n5.25%\ncbBTC-Sr at 9.00%\nDEPLOYED\n59.4%\n$53,362 deployed · $36,473 idle\nShow charts\nBoth keepers\n\nYou hold both keepers, $36 in total.\nYou can deposit into both or withdraw from both in one transaction.\n\nDUAL DEPOSIT\nDUAL WITHDRAW\nShow chart",
+          "dialogText": [],
+          "providerCallCount": 6,
+          "controls": [
+            {
+              "tag": "button",
+              "role": null,
+              "text": "WITHDRAW",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "button",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "DUAL WITHDRAW",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "button",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            }
+          ]
+        },
+        "providerCalls": []
+      },
+      "afterOpen": {
+        "snapshot": {
+          "path": "/keepers/advanced",
+          "bodyText": "Live on BASE Network\n(\njoin the telegram)\n 2·factor\n0XD7DA...C92B\nAsk Claude\nKeepers\nGet Started\nManage Vaults\nActivity\ncbBTC-Jr Keeper\n\nDeploys as much as it can into cbBTC-Jr for more exposure. It moves out when the cost of leverage exceeds the exposure it gives you, and back in when it's favorable again.\n\nLIVE\nYOUR POSITION\n0.000474\n$25 ≈ 0 cbBTC + 39.928789 cbBTC-Jr\nDEPOSIT\nWITHDRAW\nTVL\n$207,483\nUSD\nEFFECTIVE MULTIPLIER\n1.33x\ncbBTC-Jr at 1.33x\nDEPLOYED\n100%\n$207,483 deployed · $0 idle\nShow charts\ncbBTC-Sr Keeper\n\nDeploys as much as it can into cbBTC-Sr to earn yield. It moves out when the rate turns negative, and back in when it's positive again.\n\nLIVE\nYOUR POSITION\n10.672408\n$11 ≈ 4.376288 USDC + 6.306321 cbBTC-Sr\nDEPOSIT\nWITHDRAW\nTVL\n$89,836\nUSD\nCURRENT RATE\n5.25%\ncbBTC-Sr at 9.00%\nDEPLOYED\n59.4%\n$53,362 deployed · $36,473 idle\nShow charts\nBoth keepers\n\nYou hold both keepers, $36 in total.\nYou can deposit into both or withdraw from both in one transaction.\n\nDUAL DEPOSIT\nDUAL WITHDRAW\nShow chart\nWithdraw from cbBTC-Jr Keeper\n×\nREDEEM\n25%\n50%\n75%\nMax\n0.00% of your balance\ncbBTC-Jr-Keeper\n0.000474 cbBTC-Jr-Keeper\n↓\nRECEIVE\n0.00cbBTC\n0.00cbBTC-Jr\ncbBTC + cbBTC-Jr\n\nProportional exit at the current ratio. No DEX, no slippage.\n\nYou hold both keepers.\nIf you want to exit both keepers and receive USDC, cbBTC or both, a 2-sided withdrawal can be more cost-effective for large amounts. Withdraw from both\n\nNEXT",
+          "dialogText": [],
+          "providerCallCount": 6,
+          "controls": [
+            {
+              "tag": "button",
+              "role": null,
+              "text": "WITHDRAW",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "button",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "DUAL WITHDRAW",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "button",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "Max",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "button",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "input",
+              "role": null,
+              "text": "",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "0.0",
+              "type": "text",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "Withdraw from both",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "button",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "NEXT",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "button",
+              "value": "",
+              "disabled": true,
+              "href": "",
+              "shadowDepth": 0
+            }
+          ]
+        },
+        "providerCalls": []
+      },
+      "afterMax": {
+        "snapshot": {
+          "path": "/keepers/advanced",
+          "bodyText": "Live on BASE Network\n(\njoin the telegram)\n 2·factor\n0XD7DA...C92B\nAsk Claude\nKeepers\nGet Started\nManage Vaults\nActivity\ncbBTC-Jr Keeper\n\nDeploys as much as it can into cbBTC-Jr for more exposure. It moves out when the cost of leverage exceeds the exposure it gives you, and back in when it's favorable again.\n\nLIVE\nYOUR POSITION\n0.000474\n$25 ≈ 0 cbBTC + 39.928789 cbBTC-Jr\nDEPOSIT\nWITHDRAW\nTVL\n$207,483\nUSD\nEFFECTIVE MULTIPLIER\n1.33x\ncbBTC-Jr at 1.33x\nDEPLOYED\n100%\n$207,483 deployed · $0 idle\nShow charts\ncbBTC-Sr Keeper\n\nDeploys as much as it can into cbBTC-Sr to earn yield. It moves out when the rate turns negative, and back in when it's positive again.\n\nLIVE\nYOUR POSITION\n10.672408\n$11 ≈ 4.376288 USDC + 6.306321 cbBTC-Sr\nDEPOSIT\nWITHDRAW\nTVL\n$89,836\nUSD\nCURRENT RATE\n5.25%\ncbBTC-Sr at 9.00%\nDEPLOYED\n59.4%\n$53,362 deployed · $36,473 idle\nShow charts\nBoth keepers\n\nYou hold both keepers, $36 in total.\nYou can deposit into both or withdraw from both in one transaction.\n\nDUAL DEPOSIT\nDUAL WITHDRAW\nShow chart\nWithdraw from cbBTC-Jr Keeper\n×\nREDEEM\n25%\n50%\n75%\nMax\n100.00% of your balance\ncbBTC-Jr-Keeper\n0.000474 cbBTC-Jr-Keeper\n↓\nRECEIVE\n0cbBTC\n39.928789cbBTC-Jr\ncbBTC + cbBTC-Jr\n\nProportional exit at the current ratio. No DEX, no slippage.\n\nYou hold both keepers.\nIf you want to exit both keepers and receive USDC, cbBTC or both, a 2-sided withdrawal can be more cost-effective for large amounts. Withdraw from both\n\nNEXT",
+          "dialogText": [],
+          "providerCallCount": 6,
+          "controls": [
+            {
+              "tag": "button",
+              "role": null,
+              "text": "WITHDRAW",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "button",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "DUAL WITHDRAW",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "button",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "Max",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "button",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "input",
+              "role": null,
+              "text": "",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "0.0",
+              "type": "text",
+              "value": "0.000474271839185754",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "Withdraw from both",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "button",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "NEXT",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "button",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            }
+          ]
+        },
+        "providerCalls": []
+      },
+      "afterNext": {
+        "snapshot": {
+          "path": "/keepers/advanced",
+          "bodyText": "Live on BASE Network\n(\njoin the telegram)\n 2·factor\n0XD7DA...C92B\nAsk Claude\nKeepers\nGet Started\nManage Vaults\nActivity\ncbBTC-Jr Keeper\n\nDeploys as much as it can into cbBTC-Jr for more exposure. It moves out when the cost of leverage exceeds the exposure it gives you, and back in when it's favorable again.\n\nLIVE\nYOUR POSITION\n0.000474\n$25 ≈ 0 cbBTC + 39.928789 cbBTC-Jr\nDEPOSIT\nWITHDRAW\nTVL\n$207,483\nUSD\nEFFECTIVE MULTIPLIER\n1.33x\ncbBTC-Jr at 1.33x\nDEPLOYED\n100%\n$207,483 deployed · $0 idle\nShow charts\ncbBTC-Sr Keeper\n\nDeploys as much as it can into cbBTC-Sr to earn yield. It moves out when the rate turns negative, and back in when it's positive again.\n\nLIVE\nYOUR POSITION\n10.672408\n$11 ≈ 4.376288 USDC + 6.306321 cbBTC-Sr\nDEPOSIT\nWITHDRAW\nTVL\n$89,836\nUSD\nCURRENT RATE\n5.25%\ncbBTC-Sr at 9.00%\nDEPLOYED\n59.4%\n$53,362 deployed · $36,473 idle\nShow charts\nBoth keepers\n\nYou hold both keepers, $36 in total.\nYou can deposit into both or withdraw from both in one transaction.\n\nDUAL DEPOSIT\nDUAL WITHDRAW\nShow chart\nWithdraw from cbBTC-Jr Keeper\n×\nReview your withdrawal\nRedeem\n0.000474 cbBTC-Jr-Keeper\nReceive\n≈ 0 cbBTC\n≈ 39.928789 cbBTC-Jr\nWhat happens next\nWithdraw from the cbBTC-Jr keeper\nBACK\nWITHDRAW",
+          "dialogText": [],
+          "providerCallCount": 6,
+          "controls": [
+            {
+              "tag": "button",
+              "role": null,
+              "text": "WITHDRAW",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "button",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "DUAL WITHDRAW",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "button",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            }
+          ]
+        },
+        "providerCalls": []
+      },
+      "afterWithdraw": {
+        "snapshot": {
+          "path": "/keepers/advanced",
+          "bodyText": "Live on BASE Network\n(\njoin the telegram)\n 2·factor\n0XD7DA...C92B\nAsk Claude\nKeepers\nGet Started\nManage Vaults\nActivity\ncbBTC-Jr Keeper\n\nDeploys as much as it can into cbBTC-Jr for more exposure. It moves out when the cost of leverage exceeds the exposure it gives you, and back in when it's favorable again.\n\nLIVE\nYOUR POSITION\n0.000474\n$25 ≈ 0 cbBTC + 39.928789 cbBTC-Jr\nDEPOSIT\nWITHDRAW\nTVL\n$207,483\nUSD\nEFFECTIVE MULTIPLIER\n1.33x\ncbBTC-Jr at 1.33x\nDEPLOYED\n100%\n$207,483 deployed · $0 idle\nShow charts\ncbBTC-Sr Keeper\n\nDeploys as much as it can into cbBTC-Sr to earn yield. It moves out when the rate turns negative, and back in when it's positive again.\n\nLIVE\nYOUR POSITION\n10.672408\n$11 ≈ 4.376288 USDC + 6.306321 cbBTC-Sr\nDEPOSIT\nWITHDRAW\nTVL\n$89,836\nUSD\nCURRENT RATE\n5.25%\ncbBTC-Sr at 9.00%\nDEPLOYED\n59.4%\n$53,362 deployed · $36,473 idle\nShow charts\nBoth keepers\n\nYou hold both keepers, $36 in total.\nYou can deposit into both or withdraw from both in one transaction.\n\nDUAL DEPOSIT\nDUAL WITHDRAW\nShow chart\nWithdraw from cbBTC-Jr Keeper\n×\nSignature declined\n\nThe request was rejected in your wallet. Nothing was sent and nothing was spent.\n\nWithdraw from the cbBTC-Jr keeper\nCLOSE\nTRY AGAIN",
+          "dialogText": [],
+          "providerCallCount": 9,
+          "controls": [
+            {
+              "tag": "button",
+              "role": null,
+              "text": "WITHDRAW",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "button",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "DUAL WITHDRAW",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "button",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "CLOSE",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "button",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "TRY AGAIN",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "button",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            }
+          ]
+        },
+        "providerCalls": [
+          {
+            "method": "eth_chainId",
+            "to": null,
+            "from": null,
+            "selector": null,
+            "value": null,
+            "blockTag": null,
+            "parameterCount": 0,
+            "blocked": false
+          },
+          {
+            "method": "eth_chainId",
+            "to": null,
+            "from": null,
+            "selector": null,
+            "value": null,
+            "blockTag": null,
+            "parameterCount": 0,
+            "blocked": false
+          },
+          {
+            "method": "eth_sendTransaction",
+            "to": "0xebEe489B84C1b3408838A87A691A4370aED139DB",
+            "from": "0xd7dAAA0648d72AFd2470e5B68B3Cf1c9Fd88c92b",
+            "selector": "0xdb006a75",
+            "value": null,
+            "blockTag": null,
+            "parameterCount": 1,
+            "blocked": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "keeper-senior-withdraw",
+      "account": "0xd7dAAA0648d72AFd2470e5B68B3Cf1c9Fd88c92b",
+      "open": {
+        "clicked": true,
+        "count": 2,
+        "tag": "button",
+        "text": "WITHDRAW"
+      },
+      "max": {
+        "clicked": true,
+        "count": 1,
+        "tag": "button",
+        "text": "Max"
+      },
+      "next": {
+        "clicked": true,
+        "count": 1,
+        "tag": "button",
+        "text": "NEXT"
+      },
+      "withdraw": {
+        "clicked": true,
+        "count": 3,
+        "tag": "button",
+        "text": "WITHDRAW"
+      },
+      "before": {
+        "snapshot": {
+          "path": "/keepers/advanced",
+          "bodyText": "Live on BASE Network\n(\njoin the telegram)\n 2·factor\n0XD7DA...C92B\nAsk Claude\nKeepers\nGet Started\nManage Vaults\nActivity\ncbBTC-Jr Keeper\n\nDeploys as much as it can into cbBTC-Jr for more exposure. It moves out when the cost of leverage exceeds the exposure it gives you, and back in when it's favorable again.\n\nLIVE\nYOUR POSITION\n0.000474\n$25 ≈ 0 cbBTC + 39.928789 cbBTC-Jr\nDEPOSIT\nWITHDRAW\nTVL\n$207,483\nUSD\nEFFECTIVE MULTIPLIER\n1.33x\ncbBTC-Jr at 1.33x\nDEPLOYED\n100%\n$207,483 deployed · $0 idle\nShow charts\ncbBTC-Sr Keeper\n\nDeploys as much as it can into cbBTC-Sr to earn yield. It moves out when the rate turns negative, and back in when it's positive again.\n\nLIVE\nYOUR POSITION\n10.672408\n$11 ≈ 4.376288 USDC + 6.306321 cbBTC-Sr\nDEPOSIT\nWITHDRAW\nTVL\n$89,836\nUSD\nCURRENT RATE\n5.25%\ncbBTC-Sr at 9.00%\nDEPLOYED\n59.4%\n$53,362 deployed · $36,473 idle\nShow charts\nBoth keepers\n\nYou hold both keepers, $36 in total.\nYou can deposit into both or withdraw from both in one transaction.\n\nDUAL DEPOSIT\nDUAL WITHDRAW\nShow chart",
+          "dialogText": [],
+          "providerCallCount": 6,
+          "controls": [
+            {
+              "tag": "button",
+              "role": null,
+              "text": "WITHDRAW",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "button",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "DUAL WITHDRAW",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "button",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            }
+          ]
+        },
+        "providerCalls": []
+      },
+      "afterOpen": {
+        "snapshot": {
+          "path": "/keepers/advanced",
+          "bodyText": "Live on BASE Network\n(\njoin the telegram)\n 2·factor\n0XD7DA...C92B\nAsk Claude\nKeepers\nGet Started\nManage Vaults\nActivity\ncbBTC-Jr Keeper\n\nDeploys as much as it can into cbBTC-Jr for more exposure. It moves out when the cost of leverage exceeds the exposure it gives you, and back in when it's favorable again.\n\nLIVE\nYOUR POSITION\n0.000474\n$25 ≈ 0 cbBTC + 39.928789 cbBTC-Jr\nDEPOSIT\nWITHDRAW\nTVL\n$207,483\nUSD\nEFFECTIVE MULTIPLIER\n1.33x\ncbBTC-Jr at 1.33x\nDEPLOYED\n100%\n$207,483 deployed · $0 idle\nShow charts\ncbBTC-Sr Keeper\n\nDeploys as much as it can into cbBTC-Sr to earn yield. It moves out when the rate turns negative, and back in when it's positive again.\n\nLIVE\nYOUR POSITION\n10.672408\n$11 ≈ 4.376288 USDC + 6.306321 cbBTC-Sr\nDEPOSIT\nWITHDRAW\nTVL\n$89,836\nUSD\nCURRENT RATE\n5.25%\ncbBTC-Sr at 9.00%\nDEPLOYED\n59.4%\n$53,362 deployed · $36,473 idle\nShow charts\nBoth keepers\n\nYou hold both keepers, $36 in total.\nYou can deposit into both or withdraw from both in one transaction.\n\nDUAL DEPOSIT\nDUAL WITHDRAW\nShow chart\nWithdraw from cbBTC-Sr Keeper\n×\nREDEEM\n25%\n50%\n75%\nMax\n0.00% of your balance\ncbBTC-Sr-Keeper\n10.672407 cbBTC-Sr-Keeper\n↓\nRECEIVE\n0.00USDC\n0.00cbBTC-Sr\nUSDC + cbBTC-Sr\n\nProportional exit at the current ratio. No DEX, no slippage.\n\nYou hold both keepers.\nIf you want to exit both keepers and receive USDC, cbBTC or both, a 2-sided withdrawal can be more cost-effective for large amounts. Withdraw from both\n\nNEXT",
+          "dialogText": [],
+          "providerCallCount": 6,
+          "controls": [
+            {
+              "tag": "button",
+              "role": null,
+              "text": "WITHDRAW",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "button",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "DUAL WITHDRAW",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "button",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "Max",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "button",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "input",
+              "role": null,
+              "text": "",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "0.0",
+              "type": "text",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "Withdraw from both",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "button",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "NEXT",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "button",
+              "value": "",
+              "disabled": true,
+              "href": "",
+              "shadowDepth": 0
+            }
+          ]
+        },
+        "providerCalls": []
+      },
+      "afterMax": {
+        "snapshot": {
+          "path": "/keepers/advanced",
+          "bodyText": "Live on BASE Network\n(\njoin the telegram)\n 2·factor\n0XD7DA...C92B\nAsk Claude\nKeepers\nGet Started\nManage Vaults\nActivity\ncbBTC-Jr Keeper\n\nDeploys as much as it can into cbBTC-Jr for more exposure. It moves out when the cost of leverage exceeds the exposure it gives you, and back in when it's favorable again.\n\nLIVE\nYOUR POSITION\n0.000474\n$25 ≈ 0 cbBTC + 39.928789 cbBTC-Jr\nDEPOSIT\nWITHDRAW\nTVL\n$207,483\nUSD\nEFFECTIVE MULTIPLIER\n1.33x\ncbBTC-Jr at 1.33x\nDEPLOYED\n100%\n$207,483 deployed · $0 idle\nShow charts\ncbBTC-Sr Keeper\n\nDeploys as much as it can into cbBTC-Sr to earn yield. It moves out when the rate turns negative, and back in when it's positive again.\n\nLIVE\nYOUR POSITION\n10.672408\n$11 ≈ 4.376288 USDC + 6.306321 cbBTC-Sr\nDEPOSIT\nWITHDRAW\nTVL\n$89,836\nUSD\nCURRENT RATE\n5.25%\ncbBTC-Sr at 9.00%\nDEPLOYED\n59.4%\n$53,362 deployed · $36,473 idle\nShow charts\nBoth keepers\n\nYou hold both keepers, $36 in total.\nYou can deposit into both or withdraw from both in one transaction.\n\nDUAL DEPOSIT\nDUAL WITHDRAW\nShow chart\nWithdraw from cbBTC-Sr Keeper\n×\nREDEEM\n25%\n50%\n75%\nMax\n100.00% of your balance\ncbBTC-Sr-Keeper\n10.672407 cbBTC-Sr-Keeper\n↓\nRECEIVE\n4.376288USDC\n6.306321cbBTC-Sr\nUSDC + cbBTC-Sr\n\nProportional exit at the current ratio. No DEX, no slippage.\n\nYou hold both keepers.\nIf you want to exit both keepers and receive USDC, cbBTC or both, a 2-sided withdrawal can be more cost-effective for large amounts. Withdraw from both\n\nNEXT",
+          "dialogText": [],
+          "providerCallCount": 6,
+          "controls": [
+            {
+              "tag": "button",
+              "role": null,
+              "text": "WITHDRAW",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "button",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "DUAL WITHDRAW",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "button",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "Max",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "button",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "input",
+              "role": null,
+              "text": "",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "0.0",
+              "type": "text",
+              "value": "10.672407599351449815",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "Withdraw from both",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "button",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "NEXT",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "button",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            }
+          ]
+        },
+        "providerCalls": []
+      },
+      "afterNext": {
+        "snapshot": {
+          "path": "/keepers/advanced",
+          "bodyText": "Live on BASE Network\n(\njoin the telegram)\n 2·factor\n0XD7DA...C92B\nAsk Claude\nKeepers\nGet Started\nManage Vaults\nActivity\ncbBTC-Jr Keeper\n\nDeploys as much as it can into cbBTC-Jr for more exposure. It moves out when the cost of leverage exceeds the exposure it gives you, and back in when it's favorable again.\n\nLIVE\nYOUR POSITION\n0.000474\n$25 ≈ 0 cbBTC + 39.928789 cbBTC-Jr\nDEPOSIT\nWITHDRAW\nTVL\n$207,483\nUSD\nEFFECTIVE MULTIPLIER\n1.33x\ncbBTC-Jr at 1.33x\nDEPLOYED\n100%\n$207,483 deployed · $0 idle\nShow charts\ncbBTC-Sr Keeper\n\nDeploys as much as it can into cbBTC-Sr to earn yield. It moves out when the rate turns negative, and back in when it's positive again.\n\nLIVE\nYOUR POSITION\n10.672408\n$11 ≈ 4.376288 USDC + 6.306321 cbBTC-Sr\nDEPOSIT\nWITHDRAW\nTVL\n$89,836\nUSD\nCURRENT RATE\n5.25%\ncbBTC-Sr at 9.00%\nDEPLOYED\n59.4%\n$53,362 deployed · $36,473 idle\nShow charts\nBoth keepers\n\nYou hold both keepers, $36 in total.\nYou can deposit into both or withdraw from both in one transaction.\n\nDUAL DEPOSIT\nDUAL WITHDRAW\nShow chart\nWithdraw from cbBTC-Sr Keeper\n×\nReview your withdrawal\nRedeem\n10.672408 cbBTC-Sr-Keeper\nReceive\n≈ 4.376288 USDC\n≈ 6.306321 cbBTC-Sr\nWhat happens next\nWithdraw from the cbBTC-Sr keeper\nBACK\nWITHDRAW",
+          "dialogText": [],
+          "providerCallCount": 6,
+          "controls": [
+            {
+              "tag": "button",
+              "role": null,
+              "text": "WITHDRAW",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "button",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "DUAL WITHDRAW",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "button",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            }
+          ]
+        },
+        "providerCalls": []
+      },
+      "afterWithdraw": {
+        "snapshot": {
+          "path": "/keepers/advanced",
+          "bodyText": "Live on BASE Network\n(\njoin the telegram)\n 2·factor\n0XD7DA...C92B\nAsk Claude\nKeepers\nGet Started\nManage Vaults\nActivity\ncbBTC-Jr Keeper\n\nDeploys as much as it can into cbBTC-Jr for more exposure. It moves out when the cost of leverage exceeds the exposure it gives you, and back in when it's favorable again.\n\nLIVE\nYOUR POSITION\n0.000474\n$25 ≈ 0 cbBTC + 39.928789 cbBTC-Jr\nDEPOSIT\nWITHDRAW\nTVL\n$207,483\nUSD\nEFFECTIVE MULTIPLIER\n1.33x\ncbBTC-Jr at 1.33x\nDEPLOYED\n100%\n$207,483 deployed · $0 idle\nShow charts\ncbBTC-Sr Keeper\n\nDeploys as much as it can into cbBTC-Sr to earn yield. It moves out when the rate turns negative, and back in when it's positive again.\n\nLIVE\nYOUR POSITION\n10.672408\n$11 ≈ 4.376288 USDC + 6.306321 cbBTC-Sr\nDEPOSIT\nWITHDRAW\nTVL\n$89,836\nUSD\nCURRENT RATE\n5.25%\ncbBTC-Sr at 9.00%\nDEPLOYED\n59.4%\n$53,362 deployed · $36,473 idle\nShow charts\nBoth keepers\n\nYou hold both keepers, $36 in total.\nYou can deposit into both or withdraw from both in one transaction.\n\nDUAL DEPOSIT\nDUAL WITHDRAW\nShow chart\nWithdraw from cbBTC-Sr Keeper\n×\nSignature declined\n\nThe request was rejected in your wallet. Nothing was sent and nothing was spent.\n\nWithdraw from the cbBTC-Sr keeper\nCLOSE\nTRY AGAIN",
+          "dialogText": [],
+          "providerCallCount": 9,
+          "controls": [
+            {
+              "tag": "button",
+              "role": null,
+              "text": "WITHDRAW",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "button",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "DUAL WITHDRAW",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "button",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "CLOSE",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "button",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "TRY AGAIN",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "button",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            }
+          ]
+        },
+        "providerCalls": [
+          {
+            "method": "eth_chainId",
+            "to": null,
+            "from": null,
+            "selector": null,
+            "value": null,
+            "blockTag": null,
+            "parameterCount": 0,
+            "blocked": false
+          },
+          {
+            "method": "eth_chainId",
+            "to": null,
+            "from": null,
+            "selector": null,
+            "value": null,
+            "blockTag": null,
+            "parameterCount": 0,
+            "blocked": false
+          },
+          {
+            "method": "eth_sendTransaction",
+            "to": "0xe356D1Ed9AD82cCc79E70F50aBCE08057e8d75F3",
+            "from": "0xd7dAAA0648d72AFd2470e5B68B3Cf1c9Fd88c92b",
+            "selector": "0xdb006a75",
+            "value": null,
+            "blockTag": null,
+            "parameterCount": 1,
+            "blocked": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "junior-perp-redeem",
+      "account": "0x5A42a1667D2e9656e364385fB1B982faD805cdCa",
+      "toggle": {
+        "clicked": true,
+        "tag": "div",
+        "id": "toggleSwapBtn",
+        "className": "swap_icon rotatable"
+      },
+      "max": {
+        "clicked": true,
+        "count": 1,
+        "tag": "button",
+        "text": "MAX"
+      },
+      "submit": {
+        "clicked": true,
+        "text": "SWAP",
+        "candidates": [
+          "SWAP"
+        ]
+      },
+      "approve": {
+        "clicked": true,
+        "count": 1,
+        "tag": "button",
+        "text": "APPROVE FUNDS"
+      },
+      "before": {
+        "snapshot": {
+          "path": "/junior",
+          "bodyText": "Live on BASE Network\n(\njoin the telegram)\n 2·factor\n0X5A42...CDCA\nAsk Claude\ncbBTC Junior\n👉  cbBTC Junior targets Kelly-optimal leverage. It provides moderate, sustainable, leveraged Bitcoin exposure designed for long-term allocation.\nCURRENT EXPOSURE\n1.33x\n7D EXPOSURE\n1.33x\nCURRENT PRICE\n$0.63\nLeverage Multiple\nActual\nTarget\nBACKTEST\n/\nLIVE\n1M\n3M\n6M\n1Y\nALL\nLEVERAGE MULTIPLE  \nOVERVIEW\nTRANSACTIONS\nDescription\n\ncbBTC Junior is a leveraged perpetual that provides amplified Bitcoin exposure. It targets a constant leverage multiple without liquidation risk, making it suitable for long-term holders seeking enhanced returns.\n\nTarget Exposure (Volatility Multiple)\n\nThe target leverage multiple is 1.33x, meaning for every 1% move in Bitcoin, cbBTC Junior aims to move approximately 1.33%. The actual exposure fluctuates around this target and is periodically rebalanced.\n\nPath Dependency (Volatility Drag)\n\nLike all leveraged products, cbBTC Junior experiences volatility drag. In choppy, sideways markets the realized return may underperform the target multiple. The effect is minimized in trending markets.\n\nFunding Rate\n\ncbBTC Junior pays a periodic funding rate to cbBTC Senior holders in exchange for the leveraged exposure. The rate is determined by market conditions and the utilization of the system.\n\n25%\n50%\n75%\nMAX\nSEND\n$0.00\ncbBTC\n0.00 cbBTC\nRECEIVE\ncbBTC-Jr\n85.24 cbBTC-Jr\nENTER AN AMOUNT",
+          "dialogText": [],
+          "providerCallCount": 6,
+          "controls": [
+            {
+              "tag": "button",
+              "role": null,
+              "text": "MAX",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "input",
+              "role": null,
+              "text": "",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "0.0",
+              "type": "text",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "input",
+              "role": null,
+              "text": "",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "0.0",
+              "type": "text",
+              "value": "0.00",
+              "disabled": true,
+              "href": "",
+              "shadowDepth": 0
+            }
+          ]
+        },
+        "providerCalls": []
+      },
+      "afterToggle": {
+        "snapshot": {
+          "path": "/junior",
+          "bodyText": "Live on BASE Network\n(\njoin the telegram)\n 2·factor\n0X5A42...CDCA\nAsk Claude\ncbBTC Junior\n👉  cbBTC Junior targets Kelly-optimal leverage. It provides moderate, sustainable, leveraged Bitcoin exposure designed for long-term allocation.\nCURRENT EXPOSURE\n1.33x\n7D EXPOSURE\n1.33x\nCURRENT PRICE\n$0.63\nLeverage Multiple\nActual\nTarget\nBACKTEST\n/\nLIVE\n1M\n3M\n6M\n1Y\nALL\nLEVERAGE MULTIPLE  \nOVERVIEW\nTRANSACTIONS\nDescription\n\ncbBTC Junior is a leveraged perpetual that provides amplified Bitcoin exposure. It targets a constant leverage multiple without liquidation risk, making it suitable for long-term holders seeking enhanced returns.\n\nTarget Exposure (Volatility Multiple)\n\nThe target leverage multiple is 1.33x, meaning for every 1% move in Bitcoin, cbBTC Junior aims to move approximately 1.33%. The actual exposure fluctuates around this target and is periodically rebalanced.\n\nPath Dependency (Volatility Drag)\n\nLike all leveraged products, cbBTC Junior experiences volatility drag. In choppy, sideways markets the realized return may underperform the target multiple. The effect is minimized in trending markets.\n\nFunding Rate\n\ncbBTC Junior pays a periodic funding rate to cbBTC Senior holders in exchange for the leveraged exposure. The rate is determined by market conditions and the utilization of the system.\n\n25%\n50%\n75%\nMAX\nSEND\n$0.00\ncbBTC-Jr\n85.24 cbBTC-Jr\nRECEIVE\ncbBTC\n0.00 cbBTC\nENTER AN AMOUNT",
+          "dialogText": [],
+          "providerCallCount": 6,
+          "controls": [
+            {
+              "tag": "button",
+              "role": null,
+              "text": "MAX",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "input",
+              "role": null,
+              "text": "",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "0.0",
+              "type": "text",
+              "value": "0.00",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "input",
+              "role": null,
+              "text": "",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "0.0",
+              "type": "text",
+              "value": "0.00",
+              "disabled": true,
+              "href": "",
+              "shadowDepth": 0
+            }
+          ]
+        },
+        "providerCalls": []
+      },
+      "afterMax": {
+        "snapshot": {
+          "path": "/junior",
+          "bodyText": "Live on BASE Network\n(\njoin the telegram)\n 2·factor\n0X5A42...CDCA\nAsk Claude\ncbBTC Junior\n👉  cbBTC Junior targets Kelly-optimal leverage. It provides moderate, sustainable, leveraged Bitcoin exposure designed for long-term allocation.\nCURRENT EXPOSURE\n1.33x\n7D EXPOSURE\n1.33x\nCURRENT PRICE\n$0.63\nLeverage Multiple\nActual\nTarget\nBACKTEST\n/\nLIVE\n1M\n3M\n6M\n1Y\nALL\nLEVERAGE MULTIPLE  \nOVERVIEW\nTRANSACTIONS\nDescription\n\ncbBTC Junior is a leveraged perpetual that provides amplified Bitcoin exposure. It targets a constant leverage multiple without liquidation risk, making it suitable for long-term holders seeking enhanced returns.\n\nTarget Exposure (Volatility Multiple)\n\nThe target leverage multiple is 1.33x, meaning for every 1% move in Bitcoin, cbBTC Junior aims to move approximately 1.33%. The actual exposure fluctuates around this target and is periodically rebalanced.\n\nPath Dependency (Volatility Drag)\n\nLike all leveraged products, cbBTC Junior experiences volatility drag. In choppy, sideways markets the realized return may underperform the target multiple. The effect is minimized in trending markets.\n\nFunding Rate\n\ncbBTC Junior pays a periodic funding rate to cbBTC Senior holders in exchange for the leveraged exposure. The rate is determined by market conditions and the utilization of the system.\n\n25%\n50%\n75%\nMAX\nSEND\n$53.60\ncbBTC-Jr\n85.24 cbBTC-Jr\nRECEIVE\ncbBTC\n0.00 cbBTC\nSWAP",
+          "dialogText": [],
+          "providerCallCount": 7,
+          "controls": [
+            {
+              "tag": "button",
+              "role": null,
+              "text": "MAX",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "input",
+              "role": null,
+              "text": "",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "0.0",
+              "type": "text",
+              "value": "85.24106149",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "input",
+              "role": null,
+              "text": "",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "0.0",
+              "type": "text",
+              "value": "0.000896",
+              "disabled": true,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "SWAP",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            }
+          ]
+        },
+        "providerCalls": [
+          {
+            "method": "eth_chainId",
+            "to": null,
+            "from": null,
+            "selector": null,
+            "value": null,
+            "blockTag": null,
+            "parameterCount": 0,
+            "blocked": false
+          }
+        ]
+      },
+      "afterSubmit": {
+        "snapshot": {
+          "path": "/junior",
+          "bodyText": "Live on BASE Network\n(\njoin the telegram)\n 2·factor\n0X5A42...CDCA\nAsk Claude\ncbBTC Junior\n👉  cbBTC Junior targets Kelly-optimal leverage. It provides moderate, sustainable, leveraged Bitcoin exposure designed for long-term allocation.\nCURRENT EXPOSURE\n1.33x\n7D EXPOSURE\n1.33x\nCURRENT PRICE\n$0.63\nLeverage Multiple\nActual\nTarget\nBACKTEST\n/\nLIVE\n1M\n3M\n6M\n1Y\nALL\nLEVERAGE MULTIPLE  \nOVERVIEW\nTRANSACTIONS\nDescription\n\ncbBTC Junior is a leveraged perpetual that provides amplified Bitcoin exposure. It targets a constant leverage multiple without liquidation risk, making it suitable for long-term holders seeking enhanced returns.\n\nTarget Exposure (Volatility Multiple)\n\nThe target leverage multiple is 1.33x, meaning for every 1% move in Bitcoin, cbBTC Junior aims to move approximately 1.33%. The actual exposure fluctuates around this target and is periodically rebalanced.\n\nPath Dependency (Volatility Drag)\n\nLike all leveraged products, cbBTC Junior experiences volatility drag. In choppy, sideways markets the realized return may underperform the target multiple. The effect is minimized in trending markets.\n\nFunding Rate\n\ncbBTC Junior pays a periodic funding rate to cbBTC Senior holders in exchange for the leveraged exposure. The rate is determined by market conditions and the utilization of the system.\n\n25%\n50%\n75%\nMAX\nSEND\n$53.60\ncbBTC-Jr\n85.24 cbBTC-Jr\nRECEIVE\ncbBTC\n0.00 cbBTC\nSWAP\nRedeeming cbBTC\n×\nSEND\t85.241061 cbBTC-Jr\nRECEIVE\t0.000896 cbBTC\nFEES\n\t0.21%\n\nProtocol\n\t\n0.00%\n\n\nFlash\n\t\n0.21%\nSLIPPAGE TOLERANCE\n−\n%\n+\nMAX COST\n0.71%\nMinimum cbBTC to receive:\n0.000892\nAPPROVE FUNDS",
+          "dialogText": [],
+          "providerCallCount": 7,
+          "controls": [
+            {
+              "tag": "button",
+              "role": null,
+              "text": "MAX",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "input",
+              "role": null,
+              "text": "",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "0.0",
+              "type": "text",
+              "value": "85.24106149",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "input",
+              "role": null,
+              "text": "",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "0.0",
+              "type": "text",
+              "value": "0.000896",
+              "disabled": true,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "SWAP",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "input",
+              "role": null,
+              "text": "",
+              "ariaLabel": "Slippage Tolerance percent",
+              "title": "",
+              "placeholder": "",
+              "type": "text",
+              "value": "0.5",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "APPROVE FUNDS",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            }
+          ]
+        },
+        "providerCalls": [
+          {
+            "method": "eth_chainId",
+            "to": null,
+            "from": null,
+            "selector": null,
+            "value": null,
+            "blockTag": null,
+            "parameterCount": 0,
+            "blocked": false
+          }
+        ]
+      },
+      "afterApprove": {
+        "snapshot": {
+          "path": "/junior",
+          "bodyText": "Live on BASE Network\n(\njoin the telegram)\n 2·factor\n0X5A42...CDCA\nAsk Claude\ncbBTC Junior\n👉  cbBTC Junior targets Kelly-optimal leverage. It provides moderate, sustainable, leveraged Bitcoin exposure designed for long-term allocation.\nCURRENT EXPOSURE\n1.33x\n7D EXPOSURE\n1.33x\nCURRENT PRICE\n$0.63\nLeverage Multiple\nActual\nTarget\nBACKTEST\n/\nLIVE\n1M\n3M\n6M\n1Y\nALL\nLEVERAGE MULTIPLE  \nOVERVIEW\nTRANSACTIONS\nDescription\n\ncbBTC Junior is a leveraged perpetual that provides amplified Bitcoin exposure. It targets a constant leverage multiple without liquidation risk, making it suitable for long-term holders seeking enhanced returns.\n\nTarget Exposure (Volatility Multiple)\n\nThe target leverage multiple is 1.33x, meaning for every 1% move in Bitcoin, cbBTC Junior aims to move approximately 1.33%. The actual exposure fluctuates around this target and is periodically rebalanced.\n\nPath Dependency (Volatility Drag)\n\nLike all leveraged products, cbBTC Junior experiences volatility drag. In choppy, sideways markets the realized return may underperform the target multiple. The effect is minimized in trending markets.\n\nFunding Rate\n\ncbBTC Junior pays a periodic funding rate to cbBTC Senior holders in exchange for the leveraged exposure. The rate is determined by market conditions and the utilization of the system.\n\n25%\n50%\n75%\nMAX\nSEND\n$53.60\ncbBTC-Jr\n85.24 cbBTC-Jr\nRECEIVE\ncbBTC\n0.00 cbBTC\nSWAP\nRedeeming cbBTC\n×\nSEND\t85.241061 cbBTC-Jr\nRECEIVE\t0.000896 cbBTC\nFEES\n\t0.21%\n\nProtocol\n\t\n0.00%\n\n\nFlash\n\t\n0.21%\nSLIPPAGE TOLERANCE\n−\n%\n+\nMAX COST\n0.71%\nMinimum cbBTC to receive:\n0.000892\nUser rejected the request.\nCLOSE",
+          "dialogText": [],
+          "providerCallCount": 11,
+          "controls": [
+            {
+              "tag": "button",
+              "role": null,
+              "text": "MAX",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "input",
+              "role": null,
+              "text": "",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "0.0",
+              "type": "text",
+              "value": "85.24106149",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "input",
+              "role": null,
+              "text": "",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "0.0",
+              "type": "text",
+              "value": "0.000896",
+              "disabled": true,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "SWAP",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "input",
+              "role": null,
+              "text": "",
+              "ariaLabel": "Slippage Tolerance percent",
+              "title": "",
+              "placeholder": "",
+              "type": "text",
+              "value": "0.5",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "CLOSE",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            }
+          ]
+        },
+        "providerCalls": [
+          {
+            "method": "eth_chainId",
+            "to": null,
+            "from": null,
+            "selector": null,
+            "value": null,
+            "blockTag": null,
+            "parameterCount": 0,
+            "blocked": false
+          },
+          {
+            "method": "eth_chainId",
+            "to": null,
+            "from": null,
+            "selector": null,
+            "value": null,
+            "blockTag": null,
+            "parameterCount": 0,
+            "blocked": false
+          },
+          {
+            "method": "eth_chainId",
+            "to": null,
+            "from": null,
+            "selector": null,
+            "value": null,
+            "blockTag": null,
+            "parameterCount": 0,
+            "blocked": false
+          },
+          {
+            "method": "eth_chainId",
+            "to": null,
+            "from": null,
+            "selector": null,
+            "value": null,
+            "blockTag": null,
+            "parameterCount": 0,
+            "blocked": false
+          },
+          {
+            "method": "eth_sendTransaction",
+            "to": "0x8cd04668292dC32F519972495C179E4f02C0e8AB",
+            "from": "0x5A42A1667d2E9656e364385fB1b982Fad805cdCa",
+            "selector": "0x095ea7b3",
+            "value": null,
+            "blockTag": null,
+            "parameterCount": 1,
+            "blocked": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "senior-perp-redeem",
+      "account": "0x5A42a1667D2e9656e364385fB1B982faD805cdCa",
+      "toggle": {
+        "clicked": true,
+        "tag": "div",
+        "id": "toggleSwapBtn",
+        "className": "swap_icon rotatable"
+      },
+      "max": {
+        "clicked": true,
+        "count": 1,
+        "tag": "button",
+        "text": "MAX"
+      },
+      "submit": {
+        "clicked": true,
+        "text": "SWAP",
+        "candidates": [
+          "SWAP"
+        ]
+      },
+      "approve": {
+        "clicked": true,
+        "count": 1,
+        "tag": "button",
+        "text": "APPROVE FUNDS"
+      },
+      "before": {
+        "snapshot": {
+          "path": "/senior",
+          "bodyText": "Live on BASE Network\n(\njoin the telegram)\n 2·factor\n0X5A42...CDCA\nAsk Claude\ncbBTC Senior\n👉  cbBTC Senior provides stable yield backed by Bitcoin collateral. It is a protected carry position that harvests yield from demand for leverage.\nAPY\n9.00%\n7D ANNUALIZED YIELD\n9.32%\nAnnual Interest Rate\n1M\n3M\n6M\n1Y\nALL\nANNUAL INTEREST RATE  \nOVERVIEW\nTRANSACTIONS\nDescription\n\ncbBTC Senior is a yield-bearing perpetual backed by Bitcoin collateral. It earns funding payments from cbBTC Junior holders, providing a steady return with reduced Bitcoin price exposure.\n\nYield Source\n\nYield comes from funding rate payments made by cbBTC Junior holders. The rate adjusts dynamically based on system utilization and market conditions, providing a variable but consistent income stream.\n\nRisk Profile\n\ncbBTC Senior has dampened exposure to Bitcoin price movements. While it is not fully insulated from price changes, its reduced volatility and yield generation make it suitable for conservative allocations.\n\nRedemption\n\ncbBTC Senior can be redeemed for the underlying collateral at any time via the flash redemption mechanism. There is no lock-up period or withdrawal delay.\n\n25%\n50%\n75%\nMAX\nSEND\n$0.00\ncbBTC\n0.00 cbBTC\nRECEIVE\ncbBTC-Sr\n80.80 cbBTC-Sr\nENTER AN AMOUNT",
+          "dialogText": [],
+          "providerCallCount": 6,
+          "controls": [
+            {
+              "tag": "button",
+              "role": null,
+              "text": "MAX",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "input",
+              "role": null,
+              "text": "",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "0.0",
+              "type": "text",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "input",
+              "role": null,
+              "text": "",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "0.0",
+              "type": "text",
+              "value": "0.00",
+              "disabled": true,
+              "href": "",
+              "shadowDepth": 0
+            }
+          ]
+        },
+        "providerCalls": []
+      },
+      "afterToggle": {
+        "snapshot": {
+          "path": "/senior",
+          "bodyText": "Live on BASE Network\n(\njoin the telegram)\n 2·factor\n0X5A42...CDCA\nAsk Claude\ncbBTC Senior\n👉  cbBTC Senior provides stable yield backed by Bitcoin collateral. It is a protected carry position that harvests yield from demand for leverage.\nAPY\n9.00%\n7D ANNUALIZED YIELD\n9.32%\nAnnual Interest Rate\n1M\n3M\n6M\n1Y\nALL\nANNUAL INTEREST RATE  \nOVERVIEW\nTRANSACTIONS\nDescription\n\ncbBTC Senior is a yield-bearing perpetual backed by Bitcoin collateral. It earns funding payments from cbBTC Junior holders, providing a steady return with reduced Bitcoin price exposure.\n\nYield Source\n\nYield comes from funding rate payments made by cbBTC Junior holders. The rate adjusts dynamically based on system utilization and market conditions, providing a variable but consistent income stream.\n\nRisk Profile\n\ncbBTC Senior has dampened exposure to Bitcoin price movements. While it is not fully insulated from price changes, its reduced volatility and yield generation make it suitable for conservative allocations.\n\nRedemption\n\ncbBTC Senior can be redeemed for the underlying collateral at any time via the flash redemption mechanism. There is no lock-up period or withdrawal delay.\n\n25%\n50%\n75%\nMAX\nSEND\n$0.00\ncbBTC-Sr\n80.80 cbBTC-Sr\nRECEIVE\ncbBTC\n0.00 cbBTC\nENTER AN AMOUNT",
+          "dialogText": [],
+          "providerCallCount": 6,
+          "controls": [
+            {
+              "tag": "button",
+              "role": null,
+              "text": "MAX",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "input",
+              "role": null,
+              "text": "",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "0.0",
+              "type": "text",
+              "value": "0.00",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "input",
+              "role": null,
+              "text": "",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "0.0",
+              "type": "text",
+              "value": "0.00",
+              "disabled": true,
+              "href": "",
+              "shadowDepth": 0
+            }
+          ]
+        },
+        "providerCalls": []
+      },
+      "afterMax": {
+        "snapshot": {
+          "path": "/senior",
+          "bodyText": "Live on BASE Network\n(\njoin the telegram)\n 2·factor\n0X5A42...CDCA\nAsk Claude\ncbBTC Senior\n👉  cbBTC Senior provides stable yield backed by Bitcoin collateral. It is a protected carry position that harvests yield from demand for leverage.\nAPY\n9.00%\n7D ANNUALIZED YIELD\n9.32%\nAnnual Interest Rate\n1M\n3M\n6M\n1Y\nALL\nANNUAL INTEREST RATE  \nOVERVIEW\nTRANSACTIONS\nDescription\n\ncbBTC Senior is a yield-bearing perpetual backed by Bitcoin collateral. It earns funding payments from cbBTC Junior holders, providing a steady return with reduced Bitcoin price exposure.\n\nYield Source\n\nYield comes from funding rate payments made by cbBTC Junior holders. The rate adjusts dynamically based on system utilization and market conditions, providing a variable but consistent income stream.\n\nRisk Profile\n\ncbBTC Senior has dampened exposure to Bitcoin price movements. While it is not fully insulated from price changes, its reduced volatility and yield generation make it suitable for conservative allocations.\n\nRedemption\n\ncbBTC Senior can be redeemed for the underlying collateral at any time via the flash redemption mechanism. There is no lock-up period or withdrawal delay.\n\n25%\n50%\n75%\nMAX\nSEND\n$81.96\ncbBTC-Sr\n80.80 cbBTC-Sr\nRECEIVE\ncbBTC\n0.00 cbBTC\nSWAP",
+          "dialogText": [],
+          "providerCallCount": 7,
+          "controls": [
+            {
+              "tag": "button",
+              "role": null,
+              "text": "MAX",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "input",
+              "role": null,
+              "text": "",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "0.0",
+              "type": "text",
+              "value": "80.79698498",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "input",
+              "role": null,
+              "text": "",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "0.0",
+              "type": "text",
+              "value": "0.001370",
+              "disabled": true,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "SWAP",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            }
+          ]
+        },
+        "providerCalls": [
+          {
+            "method": "eth_chainId",
+            "to": null,
+            "from": null,
+            "selector": null,
+            "value": null,
+            "blockTag": null,
+            "parameterCount": 0,
+            "blocked": false
+          }
+        ]
+      },
+      "afterSubmit": {
+        "snapshot": {
+          "path": "/senior",
+          "bodyText": "Live on BASE Network\n(\njoin the telegram)\n 2·factor\n0X5A42...CDCA\nAsk Claude\ncbBTC Senior\n👉  cbBTC Senior provides stable yield backed by Bitcoin collateral. It is a protected carry position that harvests yield from demand for leverage.\nAPY\n9.00%\n7D ANNUALIZED YIELD\n9.32%\nAnnual Interest Rate\n1M\n3M\n6M\n1Y\nALL\nANNUAL INTEREST RATE  \nOVERVIEW\nTRANSACTIONS\nDescription\n\ncbBTC Senior is a yield-bearing perpetual backed by Bitcoin collateral. It earns funding payments from cbBTC Junior holders, providing a steady return with reduced Bitcoin price exposure.\n\nYield Source\n\nYield comes from funding rate payments made by cbBTC Junior holders. The rate adjusts dynamically based on system utilization and market conditions, providing a variable but consistent income stream.\n\nRisk Profile\n\ncbBTC Senior has dampened exposure to Bitcoin price movements. While it is not fully insulated from price changes, its reduced volatility and yield generation make it suitable for conservative allocations.\n\nRedemption\n\ncbBTC Senior can be redeemed for the underlying collateral at any time via the flash redemption mechanism. There is no lock-up period or withdrawal delay.\n\n25%\n50%\n75%\nMAX\nSEND\n$81.96\ncbBTC-Sr\n80.80 cbBTC-Sr\nRECEIVE\ncbBTC\n0.00 cbBTC\nSWAP\nRedeeming cbBTC\n×\nSEND\t80.796985 cbBTC-Sr\nRECEIVE\t0.001370 cbBTC\nFEES\n\t0.00%\n\nProtocol\n\t\n0.00%\n\n\nFlash\n\t\n0.00%\nSLIPPAGE TOLERANCE\n−\n%\n+\nMAX COST\n0.50%\nMinimum cbBTC to receive:\n0.001364\nAPPROVE FUNDS",
+          "dialogText": [],
+          "providerCallCount": 7,
+          "controls": [
+            {
+              "tag": "button",
+              "role": null,
+              "text": "MAX",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "input",
+              "role": null,
+              "text": "",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "0.0",
+              "type": "text",
+              "value": "80.79698498",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "input",
+              "role": null,
+              "text": "",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "0.0",
+              "type": "text",
+              "value": "0.001370",
+              "disabled": true,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "SWAP",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "input",
+              "role": null,
+              "text": "",
+              "ariaLabel": "Slippage Tolerance percent",
+              "title": "",
+              "placeholder": "",
+              "type": "text",
+              "value": "0.5",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "APPROVE FUNDS",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            }
+          ]
+        },
+        "providerCalls": [
+          {
+            "method": "eth_chainId",
+            "to": null,
+            "from": null,
+            "selector": null,
+            "value": null,
+            "blockTag": null,
+            "parameterCount": 0,
+            "blocked": false
+          }
+        ]
+      },
+      "afterApprove": {
+        "snapshot": {
+          "path": "/senior",
+          "bodyText": "Live on BASE Network\n(\njoin the telegram)\n 2·factor\n0X5A42...CDCA\nAsk Claude\ncbBTC Senior\n👉  cbBTC Senior provides stable yield backed by Bitcoin collateral. It is a protected carry position that harvests yield from demand for leverage.\nAPY\n9.00%\n7D ANNUALIZED YIELD\n9.32%\nAnnual Interest Rate\n1M\n3M\n6M\n1Y\nALL\nANNUAL INTEREST RATE  \nOVERVIEW\nTRANSACTIONS\nDescription\n\ncbBTC Senior is a yield-bearing perpetual backed by Bitcoin collateral. It earns funding payments from cbBTC Junior holders, providing a steady return with reduced Bitcoin price exposure.\n\nYield Source\n\nYield comes from funding rate payments made by cbBTC Junior holders. The rate adjusts dynamically based on system utilization and market conditions, providing a variable but consistent income stream.\n\nRisk Profile\n\ncbBTC Senior has dampened exposure to Bitcoin price movements. While it is not fully insulated from price changes, its reduced volatility and yield generation make it suitable for conservative allocations.\n\nRedemption\n\ncbBTC Senior can be redeemed for the underlying collateral at any time via the flash redemption mechanism. There is no lock-up period or withdrawal delay.\n\n25%\n50%\n75%\nMAX\nSEND\n$81.96\ncbBTC-Sr\n80.80 cbBTC-Sr\nRECEIVE\ncbBTC\n0.00 cbBTC\nSWAP\nRedeeming cbBTC\n×\nSEND\t80.796985 cbBTC-Sr\nRECEIVE\t0.001370 cbBTC\nFEES\n\t0.00%\n\nProtocol\n\t\n0.00%\n\n\nFlash\n\t\n0.00%\nSLIPPAGE TOLERANCE\n−\n%\n+\nMAX COST\n0.50%\nMinimum cbBTC to receive:\n0.001364\nUser rejected the request.\nCLOSE",
+          "dialogText": [],
+          "providerCallCount": 11,
+          "controls": [
+            {
+              "tag": "button",
+              "role": null,
+              "text": "MAX",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "input",
+              "role": null,
+              "text": "",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "0.0",
+              "type": "text",
+              "value": "80.79698498",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "input",
+              "role": null,
+              "text": "",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "0.0",
+              "type": "text",
+              "value": "0.001370",
+              "disabled": true,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "SWAP",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "input",
+              "role": null,
+              "text": "",
+              "ariaLabel": "Slippage Tolerance percent",
+              "title": "",
+              "placeholder": "",
+              "type": "text",
+              "value": "0.5",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            },
+            {
+              "tag": "button",
+              "role": null,
+              "text": "CLOSE",
+              "ariaLabel": "",
+              "title": "",
+              "placeholder": "",
+              "type": "",
+              "value": "",
+              "disabled": false,
+              "href": "",
+              "shadowDepth": 0
+            }
+          ]
+        },
+        "providerCalls": [
+          {
+            "method": "eth_chainId",
+            "to": null,
+            "from": null,
+            "selector": null,
+            "value": null,
+            "blockTag": null,
+            "parameterCount": 0,
+            "blocked": false
+          },
+          {
+            "method": "eth_chainId",
+            "to": null,
+            "from": null,
+            "selector": null,
+            "value": null,
+            "blockTag": null,
+            "parameterCount": 0,
+            "blocked": false
+          },
+          {
+            "method": "eth_chainId",
+            "to": null,
+            "from": null,
+            "selector": null,
+            "value": null,
+            "blockTag": null,
+            "parameterCount": 0,
+            "blocked": false
+          },
+          {
+            "method": "eth_chainId",
+            "to": null,
+            "from": null,
+            "selector": null,
+            "value": null,
+            "blockTag": null,
+            "parameterCount": 0,
+            "blocked": false
+          },
+          {
+            "method": "eth_sendTransaction",
+            "to": "0x4be28E7597A928835245a10E9161E0c44687b70b",
+            "from": "0x5A42A1667d2E9656e364385fB1b982Fad805cdCa",
+            "selector": "0x095ea7b3",
+            "value": null,
+            "blockTag": null,
+            "parameterCount": 1,
+            "blocked": true
+          }
+        ]
+      }
+    }
+  ],
+  "providerCalls": [
+    {
+      "method": "eth_accounts",
+      "to": null,
+      "from": null,
+      "selector": null,
+      "value": null,
+      "blockTag": null,
+      "parameterCount": 0,
+      "blocked": false
+    },
+    {
+      "method": "eth_accounts",
+      "to": null,
+      "from": null,
+      "selector": null,
+      "value": null,
+      "blockTag": null,
+      "parameterCount": 0,
+      "blocked": false
+    },
+    {
+      "method": "eth_chainId",
+      "to": null,
+      "from": null,
+      "selector": null,
+      "value": null,
+      "blockTag": null,
+      "parameterCount": 0,
+      "blocked": false
+    },
+    {
+      "method": "eth_accounts",
+      "to": null,
+      "from": null,
+      "selector": null,
+      "value": null,
+      "blockTag": null,
+      "parameterCount": 0,
+      "blocked": false
+    },
+    {
+      "method": "eth_accounts",
+      "to": null,
+      "from": null,
+      "selector": null,
+      "value": null,
+      "blockTag": null,
+      "parameterCount": 0,
+      "blocked": false
+    },
+    {
+      "method": "eth_chainId",
+      "to": null,
+      "from": null,
+      "selector": null,
+      "value": null,
+      "blockTag": null,
+      "parameterCount": 0,
+      "blocked": false
+    },
+    {
+      "method": "eth_chainId",
+      "to": null,
+      "from": null,
+      "selector": null,
+      "value": null,
+      "blockTag": null,
+      "parameterCount": 0,
+      "blocked": false
+    },
+    {
+      "method": "eth_chainId",
+      "to": null,
+      "from": null,
+      "selector": null,
+      "value": null,
+      "blockTag": null,
+      "parameterCount": 0,
+      "blocked": false
+    },
+    {
+      "method": "eth_chainId",
+      "to": null,
+      "from": null,
+      "selector": null,
+      "value": null,
+      "blockTag": null,
+      "parameterCount": 0,
+      "blocked": false
+    },
+    {
+      "method": "eth_chainId",
+      "to": null,
+      "from": null,
+      "selector": null,
+      "value": null,
+      "blockTag": null,
+      "parameterCount": 0,
+      "blocked": false
+    },
+    {
+      "method": "eth_sendTransaction",
+      "to": "0x4be28E7597A928835245a10E9161E0c44687b70b",
+      "from": "0x5A42A1667d2E9656e364385fB1b982Fad805cdCa",
+      "selector": "0x095ea7b3",
+      "value": null,
+      "blockTag": null,
+      "parameterCount": 1,
+      "blocked": true
+    }
+  ]
+}

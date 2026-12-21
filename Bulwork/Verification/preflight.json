@@ -1,0 +1,165 @@
+{
+ "at": "2026-12-21T14:16:21+08:00",
+ "engine": {
+  "last": "2026-12-21T12:56:22+08:00",
+  "count": 608,
+  "lastTick": 864,
+  "missingInclusive": [
+   [
+    8,
+    18
+   ],
+   [
+    21,
+    31
+   ],
+   [
+    176,
+    186
+   ],
+   [
+    188,
+    198
+   ],
+   [
+    212,
+    212
+   ],
+   [
+    260,
+    260
+   ],
+   [
+    306,
+    499
+   ],
+   [
+    512,
+    512
+   ],
+   [
+    531,
+    531
+   ],
+   [
+    656,
+    656
+   ],
+   [
+    668,
+    668
+   ],
+   [
+    812,
+    822
+   ],
+   [
+    850,
+    851
+   ]
+  ],
+  "stateTick": 864,
+  "stateSHA256": "93ae743cc13a61164382cefeb5d2aea9abf488767afc8ebaf1c29b3d490bfb23",
+  "nonce": 0,
+  "remaining": 10000000000,
+  "receipts": [],
+  "genesis": "0x98bbbc9fea321a4d14891744f6d279562803d25a2053561927366270c5afb39a"
+ },
+ "normal": {
+  "last": "2026-12-21T13:22:12+08:00",
+  "count": 614,
+  "lastTick": 864,
+  "missingInclusive": [
+   [
+    3,
+    13
+   ],
+   [
+    16,
+    26
+   ],
+   [
+    171,
+    181
+   ],
+   [
+    183,
+    193
+   ],
+   [
+    301,
+    494
+   ],
+   [
+    526,
+    526
+   ],
+   [
+    807,
+    817
+   ],
+   [
+    845,
+    845
+   ]
+  ],
+  "stateTick": 864,
+  "stateSHA256": "b7ee020b2ee74f66aac1ec858f9914e400501ff790682d500be4ba557e37f87f",
+  "nonce": 3,
+  "remaining": 8762412747,
+  "receipts": [
+   {
+    "txHash": "0x89c69a9b9edea5614a200a95557ac6a26364f9450f00528030cd88ba4852c621",
+    "blockHash": "0xd41aa55cc255ec760dad3e8eb34e87c8e863a3a8a30e4145bef980e6aca79f84",
+    "nonce": 0,
+    "direction": "mint",
+    "verified": {
+     "grossUsdc": 459738816,
+     "returnedUsdc": 213,
+     "netUsdc": 459738603,
+     "underlyingSats": 1030421,
+     "srReceived": 45896933279,
+     "srFee": 0,
+     "srProtocolShare": 0,
+     "drBefore": 1088685287602166668,
+     "oraclePriceWad": 44541923426940000000000
+    }
+   },
+   {
+    "txHash": "0xbc0401a61efa020dff45bac7d40448982afcab699057f80b889877623f066082",
+    "blockHash": "0x4f3066c83bda261f924d1692b7eb0f4565f21b8fd844fb1f4e7cae61c2f024ba",
+    "nonce": 1,
+    "direction": "mint",
+    "verified": {
+     "grossUsdc": 318191528,
+     "returnedUsdc": 3397693,
+     "netUsdc": 314793835,
+     "underlyingSats": 706561,
+     "srReceived": 31504111539,
+     "srFee": 0,
+     "srProtocolShare": 0,
+     "drBefore": 1068167616100812397,
+     "oraclePriceWad": 44587957361170000000000
+    }
+   },
+   {
+    "txHash": "0x85888de6257b67c644f3d0652662934814f8f650f46057fe1cab44b3f3759b41",
+    "blockHash": "0x9457b293d07c94c14c828ed76fc407514d452c9908dbf523dd41bda468489652",
+    "nonce": 2,
+    "direction": "mint",
+    "verified": {
+     "grossUsdc": 459656909,
+     "returnedUsdc": 37,
+     "netUsdc": 459656872,
+     "underlyingSats": 1004753,
+     "srReceived": 45943919231,
+     "srFee": 0,
+     "srProtocolShare": 0,
+     "drBefore": 1089437596304367890,
+     "oraclePriceWad": 45742771527020000000000
+    }
+   }
+  ],
+  "genesis": "0x98bbbc9fea321a4d14891744f6d279562803d25a2053561927366270c5afb39a"
+ }
+}

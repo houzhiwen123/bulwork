@@ -1,0 +1,13 @@
+{
+  "alertCounts": {},
+  "deploymentId": "local-anvil-e2e",
+  "lastCycleAt": 1796109517,
+  "lastEvent": "receipt_confirmed",
+  "lastEventAt": 1796109517,
+  "lastHardErrorCount": 0,
+  "lastSuccessAt": 1796109517,
+  "pendingSubmission": false,
+  "schemaVersion": 1,
+  "startedAt": 1796109516,
+  "status": "healthy"
+}

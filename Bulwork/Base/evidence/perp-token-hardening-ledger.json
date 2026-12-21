@@ -1,0 +1,30 @@
+{
+  "classification": "TARGET_CONFIRMED_RESEARCH_MATCH_PRODUCTION_HARDENED_DIVERGENCE",
+  "chainId": 8453,
+  "targetBlock": 54990962,
+  "productionChanged": false,
+  "productionSafetyReduced": false,
+  "verification": {
+    "target": "11/11",
+    "researchCompatibility": "9/9",
+    "productionHardening": "7/7"
+  },
+  "artifacts": {
+    "researchContract": "research/contracts/TargetCompatiblePerpReserveResearch.sol",
+    "deploymentClass": "RESEARCH_ONLY_TARGET_COMPATIBILITY",
+    "researchContractSha256": "3f1889187e7a672aa915ea8b60664dee77c884b8defe69b92d349581bc3952e0",
+    "researchTestSha256": "9195315a80cc7576b5faa709d26ee2e4176f1324c85aea32523c5dc5a53f2bfc",
+    "productionDivergenceTestSha256": "be5ac53fa5085fa42e6db4cb8e3a4e7f65c808e87f0c2878ec51ecf9b3844cee"
+  },
+  "entries": [
+    {"side":"SR","entry":"registerTranche","status":"PRODUCTION_HARDENED_DIVERGENCE"},
+    {"side":"JR","entry":"registerTranche","status":"PRODUCTION_HARDENED_DIVERGENCE"},
+    {"side":"SR","entry":"transferReservesTo","status":"PRODUCTION_HARDENED_DIVERGENCE"},
+    {"side":"JR","entry":"transferReservesTo","status":"PRODUCTION_HARDENED_DIVERGENCE"},
+    {"side":"SR","entry":"handleTransferReservesIn","status":"PRODUCTION_HARDENED_DIVERGENCE"},
+    {"side":"JR","entry":"handleTransferReservesIn","status":"PRODUCTION_HARDENED_DIVERGENCE"},
+    {"side":"SR","entry":"recover","status":"PRODUCTION_HARDENED_DIVERGENCE"},
+    {"side":"JR","entry":"recover","status":"PRODUCTION_HARDENED_DIVERGENCE"},
+    {"side":"JR","entry":"bondDepositsForRollover","status":"PRODUCTION_HARDENED_DIVERGENCE"}
+  ]
+}

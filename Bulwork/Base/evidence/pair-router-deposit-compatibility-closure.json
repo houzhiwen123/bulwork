@@ -1,0 +1,59 @@
+{
+  "phase": "PAIR_ROUTER_DEPOSIT_COMPATIBILITY_CLOSURE",
+  "version": {
+    "chainId": 8453,
+    "pairRouter": "0x97c521D21468022E205d8A57b2fcaeE33d6714d6",
+    "usdVault": "0xe356D1Ed9AD82cCc79E70F50aBCE08057e8d75F3",
+    "jrVault": "0xebEe489B84C1b3408838A87A691A4370aED139DB",
+    "strategy": "0xE0fC0566ADCD6b83149874619A1FAFdF3345144f",
+    "naturalDirectUsdDeposit": {
+      "transactionHash": "0x32132f8b4bac7260ff0f7948c55b2eb6de167777b07ae946a7b2e8e466ced4ac",
+      "blockNumber": 57014359,
+      "transactionIndex": 3,
+      "caller": "0x5d13C850F3E8eB925B8aB73155b8d8b610e16E5a"
+    }
+  },
+  "targetConfirmed": {
+    "staticLayout": {
+      "types": "address,address,address,uint256[12],bool",
+      "word3": "usdIn",
+      "word5": "usdToTrade",
+      "recipientParameter": false,
+      "settlement": "msg.sender"
+    },
+    "directUsdVector": {
+      "usdIn": 14290000,
+      "underlyingIn": 0,
+      "usdToTrade": 13646177,
+      "underlyingBought": 19821,
+      "srUnderlyingIn": 3631,
+      "jrUnderlyingIn": 16189,
+      "usdNotes": "3115505797682734554",
+      "jrNotes": "173340040757196",
+      "underlyingRefund": 1,
+      "usdRefund": 370,
+      "srRefund": 0,
+      "jrRefund": 0
+    },
+    "healthPriority": {
+      "routerHealthCheckTrueWhenFalse": "0xc9f488c6",
+      "routerHealthCheckFalseDownstreamVaultWhenFalse": "0xf0b62b3b",
+      "downstreamError": "OpUnavailable(\"strategy\")"
+    }
+  },
+  "correctedPriorInterpretation": {
+    "word3WasMisreadAs": "recipient",
+    "word5WasMisreadAs": "minUsdFromTrade",
+    "positiveWord5WithZeroWord3": "usdToTrade exceeded usdIn and reverted InvalidParamDefn"
+  },
+  "unknown": {
+    "originalSolidityNameAndSignature": true,
+    "tupleVersusFlatParameters": true
+  },
+  "localCleanroom": {
+    "targetSelectorFallback": "corrected target static layout and caller settlement",
+    "typedDepositParams": "LOCAL_ONLY convenience API retaining recipient/minUsdFromTrade fields",
+    "focusedTests": "21/21 PASS",
+    "naturalForkReplay": "1/1 PASS"
+  }
+}

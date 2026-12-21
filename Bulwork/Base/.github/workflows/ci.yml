@@ -1,0 +1,60 @@
+name: Foundry CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  foundry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - uses: foundry-rs/foundry-toolchain@v1
+        with:
+          version: v1.10.1
+      - name: Build and report contract sizes
+        run: forge build src script --no-dynamic-test-linking --sizes
+      - name: Enforce runtime size limit
+        run: python3 script/check_runtime_sizes.py
+      - name: Enforce Controller storage layout
+        run: python3 script/check_controller_storage_layout.py
+      - name: Check vault storage layouts and vault ABI
+        run: |
+          python3 script/check_usd_vault_storage_layout.py
+          python3 script/check_underlying_perp_vault_storage_layout.py
+          python3 script/check_underlying_perp_vault_abi.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Check runtime snapshot and wallet calculations
+        working-directory: frontend
+        run: |
+          node tests/runtime.mjs
+          node tests/transactions.mjs
+      - name: Check Solidity formatting
+        run: forge fmt --check
+      - name: Run Keeper tests offline
+        run: python3 -m unittest discover -s keeper_tests -v
+
+  solidity-tests:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - uses: foundry-rs/foundry-toolchain@v1
+        with:
+          version: v1.10.1
+      - name: Install the pinned Solidity compiler and build contract dependencies
+        run: forge build src --no-dynamic-test-linking
+      - name: Run discovered test files offline
+        run: python3 script/run_foundry_suites.py --shards 12 --shard ${{ matrix.shard }}

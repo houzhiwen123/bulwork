@@ -1,0 +1,1 @@
+UsdVault storage layout preserves slots 0-10 and appends target management state in slot 11.

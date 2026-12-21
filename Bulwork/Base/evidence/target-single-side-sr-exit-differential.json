@@ -1,0 +1,33 @@
+{
+  "classification": "TARGET-CONFIRMED_SYNTHETIC_FORK_CALLS_OVER_NATURAL_BALANCES",
+  "chain_id": 8453,
+  "block_number": 51820780,
+  "transaction_index": 61,
+  "transaction_hash": "0x69303607f150b7ccd9e3137a1e621cc18437405f7788dfc35dc122537148be44",
+  "natural_holder": "0xd7dAAA0648d72AFd2470e5B68B3Cf1c9Fd88c92b",
+  "notes_redeemed": "11042700000000000000000",
+  "natural_sr_received": "26250405020",
+  "pre_sub_dr": "1048159083687451620",
+  "pre_vm_dr": "996426669652229584",
+  "rows": [
+    {"exit_bps": 100, "sr_input": "262504050", "reserve_value_decrease": "3130", "fee_input_post_sub_dr": "1048544202904524968", "actual_post_sub_dr": "1048544079857359827", "post_vm_dr": "996426669652229584", "target_total_fee_wad": "0", "target_protocol_fee_wad": "0", "cleanroom_exact_match": true},
+    {"exit_bps": 500, "sr_input": "1312520251", "reserve_value_decrease": "15652", "fee_input_post_sub_dr": "1050087267162887297", "actual_post_sub_dr": "1050087143753297034", "post_vm_dr": "996426669652229584", "target_total_fee_wad": "0", "target_protocol_fee_wad": "0", "cleanroom_exact_match": true},
+    {"exit_bps": 1000, "sr_input": "2625040502", "reserve_value_decrease": "31305", "fee_input_post_sub_dr": "1052022557848622707", "actual_post_sub_dr": "1052022433983730287", "post_vm_dr": "996426669652229584", "target_total_fee_wad": "0", "target_protocol_fee_wad": "0", "cleanroom_exact_match": true},
+    {"exit_bps": 2500, "sr_input": "6562601255", "reserve_value_decrease": "78264", "fee_input_post_sub_dr": "1057871343059870885", "actual_post_sub_dr": "1057871343059870885", "post_vm_dr": "996426669652229584", "target_total_fee_wad": "0", "target_protocol_fee_wad": "0", "cleanroom_exact_match": true},
+    {"exit_bps": 5000, "sr_input": "13125202510", "reserve_value_decrease": "156527", "fee_input_post_sub_dr": "1067765273712722570", "actual_post_sub_dr": "1067765146113006062", "post_vm_dr": "996426669652229584", "target_total_fee_wad": "0", "target_protocol_fee_wad": "0", "cleanroom_exact_match": true},
+    {"exit_bps": 7500, "sr_input": "19687803765", "reserve_value_decrease": "234768", "fee_input_post_sub_dr": "1077846021109150058", "actual_post_sub_dr": "1077842900627690259", "post_vm_dr": "996426669652229584", "target_total_fee_wad": "101522514077670", "target_protocol_fee_wad": "0", "cleanroom_exact_match": true},
+    {"exit_bps": 9000, "sr_input": "23625364518", "reserve_value_decrease": "281513", "fee_input_post_sub_dr": "1083986302659325648", "actual_post_sub_dr": "1083955136619256221", "post_vm_dr": "996426669652229584", "target_total_fee_wad": "838688160253290", "target_protocol_fee_wad": "0", "cleanroom_exact_match": true},
+    {"exit_bps": 9500, "sr_input": "24937884769", "reserve_value_decrease": "297046", "fee_input_post_sub_dr": "1086048683424847276", "actual_post_sub_dr": "1086001558992179987", "post_vm_dr": "996426669652229584", "target_total_fee_wad": "1198816107786915", "target_protocol_fee_wad": "0", "cleanroom_exact_match": true},
+    {"exit_bps": 9900, "sr_input": "25987900969", "reserve_value_decrease": "309454", "fee_input_post_sub_dr": "1087704194050370310", "actual_post_sub_dr": "1087641832659950585", "post_vm_dr": "996426669652229584", "target_total_fee_wad": "1518633488887247", "target_protocol_fee_wad": "0", "cleanroom_exact_match": true},
+    {"exit_bps": 10000, "sr_input": "26250405020", "reserve_value_decrease": "312554", "fee_input_post_sub_dr": "1088118926877080827", "actual_post_sub_dr": "1088052410578572914", "post_vm_dr": "996426669652229584", "target_total_fee_wad": "1602597181230650", "target_protocol_fee_wad": "0", "cleanroom_exact_match": true}
+  ],
+  "exact_min_value": "312553",
+  "min_value_plus_one": "312554",
+  "min_value_plus_one_selector": "0xbc3944e7",
+  "min_value_plus_one_atomic": true,
+  "fee_input_rule": "ceil(sr_input * pre_sr_reserve_value / pre_sr_total_supply), then derive theoretical post DR before applying the fee",
+  "unknowns": [
+    "Whether a target historical state matched the local high-vmDR multi-epoch diagnostic",
+    "Large natural single-side SR flashRedeem2 fee curve"
+  ]
+}

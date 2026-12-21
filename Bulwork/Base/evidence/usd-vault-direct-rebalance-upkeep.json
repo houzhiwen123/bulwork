@@ -1,0 +1,59 @@
+{
+  "classification": "SYNTHETIC_FORK_TARGET_IMPLEMENTATION_BEHAVIOR",
+  "chain_id": 8453,
+  "implementation": "0xF85EE52a320F2B8CF4E670cd40D8218519FDaACF",
+  "prestates": {
+    "mint_block": 53526143,
+    "redeem_transaction": "0xf49ebfa4f7833f8dec9ed901eb4edaddfaeed352e84362c6c687d52f17c7568e"
+  },
+  "probe": "evidence/probe-tests/UsdVaultDirectUpkeepProbe.t.sol",
+  "minimum_buy_bps": 9985,
+  "partial_minimum_rule": "ceil(fullMinBuy * actualSell / requestedMaxSell)",
+  "selectors": {
+    "NoOp()": "0x00219cf1",
+    "SlippageTooHigh()": "0x850c6f76",
+    "ObservedMaxFillable()": "0xe453baa5"
+  },
+  "direct_rebalance": {
+    "mint": {
+      "requested_max_sell": 1000000009580,
+      "requested_min_buy": 1244266201,
+      "full_minimum_rounding": "floor",
+      "half_fill": {"fail": 622133100, "success": 622133101},
+      "one_third_fill": {"fail": 414755400, "success": 414755401},
+      "one_unit_sell": {"fail": 0, "success": 1}
+    },
+    "redeem": {
+      "requested_max_sell": 2001421796385,
+      "requested_min_buy": 1546143235063888,
+      "full_minimum_rounding": "floor",
+      "quoted_sell_passed_to_controller": 1000710898192,
+      "actual_controller_underlying": 711398192,
+      "actual_return_threshold": {"fail": 549571061924, "success": 549571061925},
+      "call_order": ["maxFillable", "flashRedeem2", "trade"]
+    }
+  },
+  "upkeep": {
+    "mint_direction": {"success": false, "error": "NoOp()"},
+    "redeem": {
+      "requested_max_sell": 2000000000000,
+      "requested_min_buy": 1545044865461701,
+      "full_minimum_rounding": "ceil",
+      "one_third_threshold": {"fail": 515014955153385, "success": 515014955153386},
+      "controller_called": false,
+      "stored_session_changed": false,
+      "rebalance_event_count": 0
+    }
+  },
+  "verification": {
+    "target_probe": {"passed": 10, "failed": 0, "skipped": 0},
+    "local_execution": {"passed": 22, "failed": 0, "skipped": 0},
+    "full_local": {"passed": 243, "failed": 0, "skipped": 0},
+    "usd_vault_runtime_bytes": 17542,
+    "controller_runtime_bytes": 22475,
+    "storage_layout": "PASS",
+    "format_and_diff": "PASS"
+  },
+  "production_changes": true,
+  "natural_production_reachability": "UNKNOWN"
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "classification": "MIXED: TARGET-CONFIRMED bounded evidence plus LOCAL-CLEANROOM matrix",
+  "safety_protection": {
+    "basket_min_output": {
+      "status": "CLOSED",
+      "interface": "PerpController.redeem2(..., minValOut)",
+      "exact_min": "success",
+      "plus_one": "SlippageExceededLimit() with atomic rollback"
+    },
+    "single_asset_min_output": {
+      "status": "CLOSED",
+      "interface": "UnderlyingSingleAssetRouter.redeemUnderlying(..., minUnderlyingOut)",
+      "exact_min": "success",
+      "plus_one": "SlippageTooHigh() with atomic rollback"
+    }
+  },
+  "local_single_side_sr_basket": [
+    {"exit_bps": 100, "fee_wad": "0", "theoretical_value": "661057", "basket_value": "661056"},
+    {"exit_bps": 1000, "fee_wad": "0", "theoretical_value": "6610578", "basket_value": "6610578"},
+    {"exit_bps": 5000, "fee_wad": "18938140216145137", "theoretical_value": "33052891", "basket_value": "32426931"},
+    {"exit_bps": 10000, "fee_wad": "234391411079961027", "theoretical_value": "66105782", "basket_value": "50611152"}
+  ],
+  "open": [
+    "target historical reachability of the local high-VM reserve composition",
+    "complete single-sided SR exit below a 10 percent per-stage fee ceiling",
+    "external market value or liquidity of returned tranche assets",
+    "a funded, explicitly quoted settlement mechanism for guaranteed single-asset exits"
+  ],
+  "not_implemented": [
+    "fee-curve reduction",
+    "mandatory basket policy",
+    "exit queue",
+    "inventory or market-maker subsidy"
+  ]
+}

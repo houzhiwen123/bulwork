@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "classification": "TARGET-CONFIRMED PUBLIC RENDERED UI",
+  "observedAt": "2026-11-19T14:20:00+08:00",
+  "targetOrigin": "https://app.2factor.finance",
+  "methods": [
+    "Visible Chrome accessibility snapshots",
+    "Fresh-profile headless Chrome rendered-text checks at 1440x1000 and 390x844"
+  ],
+  "sourceBoundary": {
+    "bundlesRead": false,
+    "sourceMapsRead": false,
+    "pageSourceRead": false,
+    "networkPayloadsInspected": false,
+    "targetAssetsCopied": false,
+    "walletConnected": false,
+    "signaturesRequested": false,
+    "transactionsBroadcast": false,
+    "liveActivityRowsStored": false
+  },
+  "routes": [
+    {
+      "path": "/portfolio",
+      "title": "2factor Finance - Portfolio",
+      "publicDisconnectedState": {
+        "heading": "Portfolio",
+        "message": "Connect your wallet to view your portfolio."
+      },
+      "desktop": "OBSERVED",
+      "narrow": "OBSERVED"
+    },
+    {
+      "path": "/keepers",
+      "title": "2factor Finance - Keepers",
+      "tabs": ["Get Started", "Manage Vaults", "Activity"],
+      "intro": "2factor utilizes dynamic market making vaults (keepers) to maintain system health, provide liquidity, and protect depositors from negative yield conditions.",
+      "cards": [
+        {
+          "title": "Both Keepers",
+          "badge": "SUGGESTED",
+          "audience": "You hold cbBTC and want ~1x exposure",
+          "bring": "cbBTC or USDC",
+          "metricLabel": "EXPOSURE",
+          "metric": "~1.00x cbBTC",
+          "capacity": "—"
+        },
+        {
+          "title": "cbBTC-Jr Keeper",
+          "audience": "You hold cbBTC and want more exposure",
+          "bring": "cbBTC",
+          "metricLabel": "EXPOSURE",
+          "metric": "~1.33x cbBTC",
+          "capacity": "—"
+        },
+        {
+          "title": "cbBTC-Sr Keeper",
+          "audience": "You hold dollars and want stable yield",
+          "bring": "USDC",
+          "metricLabel": "YIELD",
+          "metric": "6 – 10% APY",
+          "capacity": "—"
+        }
+      ],
+      "desktop": "OBSERVED",
+      "narrow": "OBSERVED"
+    },
+    {
+      "path": "/keepers/advanced",
+      "title": "2factor Finance - Keepers",
+      "sections": ["cbBTC-Jr Keeper", "cbBTC-Sr Keeper", "Both keepers"],
+      "disconnectedPosition": "YOUR POSITION — Wallet not connected",
+      "visibleControls": ["DEPOSIT", "WITHDRAW", "DUAL DEPOSIT", "DUAL WITHDRAW"],
+      "visibleFields": ["TVL", "EFFECTIVE MULTIPLIER", "CURRENT RATE", "DEPLOYED"],
+      "liveNumericValuesStored": false,
+      "desktop": "OBSERVED",
+      "narrow": "OBSERVED"
+    },
+    {
+      "path": "/keepers/activity",
+      "title": "2factor Finance - Keeper Activity",
+      "desktopColumns": ["ALL ACTIVITY", "KEEPER", "AMOUNT", "WALLET"],
+      "narrowColumns": ["ALL ACTIVITY", "KEEPER", "AMOUNT"],
+      "observedOperationLabels": ["Deposit", "Withdraw", "Deploy", "Recover"],
+      "liveRowsStored": false,
+      "desktop": "OBSERVED",
+      "narrow": "OBSERVED"
+    }
+  ],
+  "unknownStates": [
+    "Connected Portfolio balances and position layout",
+    "Connected Keeper deposit and withdrawal states",
+    "Keeper modal transaction steps after NEXT",
+    "Wallet-specific activity and capacity behavior"
+  ]
+}

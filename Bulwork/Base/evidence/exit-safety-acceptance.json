@@ -1,0 +1,167 @@
+{
+  "audit_gate": {
+    "basket_fee_ceiling_wad": 50000000000000000,
+    "basket_rows_passed": 10,
+    "basket_rows_total": 10,
+    "exact_min_out_succeeds": true,
+    "failure_is_atomic": true,
+    "mandatory_fallback": "PerpController.redeem2 reserve-basket redemption for paired proportional SR/JR positions",
+    "min_out_plus_one_reverts": true,
+    "min_out_plus_one_selector": "0xbc3944e7",
+    "status": "PARTIAL_PAIRED_PASS_SINGLE_SIDE_SR_LOW_FEE_OPEN",
+    "underlying_is_conserved": true
+  },
+  "basket_rows": [
+    {
+      "actual_received_value": 2258844,
+      "effective_fee_wad": 24669912810090246,
+      "exit_bps": 100,
+      "exit_percent": 1.0,
+      "theoretical_value": 2315979,
+      "underlying_conserved": true
+    },
+    {
+      "actual_received_value": 11294018,
+      "effective_fee_wad": 24687777960086011,
+      "exit_bps": 500,
+      "exit_percent": 5.0,
+      "theoretical_value": 11579900,
+      "underlying_conserved": true
+    },
+    {
+      "actual_received_value": 22587441,
+      "effective_fee_wad": 24713511139409185,
+      "exit_bps": 1000,
+      "exit_percent": 10.0,
+      "theoretical_value": 23159801,
+      "underlying_conserved": true
+    },
+    {
+      "actual_received_value": 56463037,
+      "effective_fee_wad": 24809659854771812,
+      "exit_bps": 2500,
+      "exit_percent": 25.0,
+      "theoretical_value": 57899504,
+      "underlying_conserved": true
+    },
+    {
+      "actual_received_value": 112894318,
+      "effective_fee_wad": 25083910475573150,
+      "exit_bps": 5000,
+      "exit_percent": 50.0,
+      "theoretical_value": 115799010,
+      "underlying_conserved": true
+    },
+    {
+      "actual_received_value": 169217891,
+      "effective_fee_wad": 25795407634889682,
+      "exit_bps": 7500,
+      "exit_percent": 75.0,
+      "theoretical_value": 173698515,
+      "underlying_conserved": true
+    },
+    {
+      "actual_received_value": 202754972,
+      "effective_fee_wad": 27265858570783508,
+      "exit_bps": 9000,
+      "exit_percent": 90.0,
+      "theoretical_value": 208438219,
+      "underlying_conserved": true
+    },
+    {
+      "actual_received_value": 213721495,
+      "effective_fee_wad": 28618665589906867,
+      "exit_bps": 9500,
+      "exit_percent": 95.0,
+      "theoretical_value": 220018120,
+      "underlying_conserved": true
+    },
+    {
+      "actual_received_value": 222168868,
+      "effective_fee_wad": 31023677214316481,
+      "exit_bps": 9900,
+      "exit_percent": 99.0,
+      "theoretical_value": 229282040,
+      "underlying_conserved": true
+    },
+    {
+      "actual_received_value": 224164339,
+      "effective_fee_wad": 32097346807639604,
+      "exit_bps": 10000,
+      "exit_percent": 100.0,
+      "theoretical_value": 231598021,
+      "underlying_conserved": true
+    }
+  ],
+  "evidence_classification": "LOCAL CLEANROOM / BNB-DESIGN",
+  "flash_exit": {
+    "boundary_rows_tested": 10,
+    "economic_status": "OPEN",
+    "exact_min_out_succeeds_when_available": true,
+    "min_out_plus_one_is_atomic_when_available": true,
+    "reason": "The same local multi-epoch state can charge roughly 74%-84%; minOut protects execution, but the route is not accepted as the mandatory economic fallback."
+  },
+  "git_revision": "01a9ea00252ad0726f10c27c3088ff4df46eab6d",
+  "schema": "exit-safety-acceptance/v2",
+  "scope_boundary": {
+    "not_proven": [
+      "all reachable production states",
+      "target Controller reachability of the local high-VM state",
+      "liquid market value obtainable from every returned tranche",
+      "a single-sided SR exit schedule that completes at or below a 10% per-stage fee ceiling"
+    ],
+    "state": "82k -> 79k -> 84k -> rollover -> 80k -> rollover"
+  },
+  "single_side_fee_ceiling_survey": {
+    "claim_boundary": "A bounded deterministic survey, not proof that no other schedule can complete.",
+    "global_exit_gate_closed": false,
+    "rows": [
+      {
+        "completed": false,
+        "max_fee_wad": 50000000000000000,
+        "remaining_shares": 1967676352179,
+        "side": "SR",
+        "steps": 64
+      },
+      {
+        "completed": false,
+        "max_fee_wad": 100000000000000000,
+        "remaining_shares": 661053017002,
+        "side": "SR",
+        "steps": 64
+      },
+      {
+        "completed": true,
+        "max_fee_wad": 250000000000000000,
+        "remaining_shares": 0,
+        "side": "SR",
+        "steps": 1
+      },
+      {
+        "completed": true,
+        "max_fee_wad": 50000000000000000,
+        "remaining_shares": 0,
+        "side": "JR",
+        "steps": 1
+      }
+    ],
+    "strategy": "Starting from the full remaining balance, halve until the basket exit succeeds at or below the fee ceiling; repeat for at most 64 stages."
+  },
+  "source": {
+    "curve_json": "evidence/genesis-exit-fee-curve.json",
+    "snapshot_isolation": true,
+    "supporting_tests": [
+      "OperationalEconomicAttackTest.testExtremePriceShockStillAllowsProRataBasketExit",
+      "OperationalEconomicHardeningPhase2Test.testEightEpochExtremePriceRolloverRebalanceAndBasketExit"
+    ],
+    "test_name": "testExitSafetyAcceptance",
+    "test_path": "test/GenesisDeployment.t.sol",
+    "validation": {
+      "exit_acceptance_tests": 1,
+      "full_protocol_stateful_invariant_tests": 5,
+      "single_side_fee_ceiling_tests": 4,
+      "supporting_extreme_exit_tests": 2
+    }
+  },
+  "target_confirmed": false
+}

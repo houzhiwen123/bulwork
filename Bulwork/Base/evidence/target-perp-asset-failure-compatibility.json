@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "classification": "TARGET_CONFIRMED_LOCAL_HARDENED_DIVERGENCE",
+  "chainId": 8453,
+  "blockNumber": 54990962,
+  "baselineCommit": "37e4b8183f1a31f6b84b012812b9ec2a1c1ad639",
+  "researchArtifactBaseline": "d59bbf468dcc4b51fd94eabe0a155505cc3ad824",
+  "target": {
+    "controller": "0x682F3a053B0260daD4EbEee3924B1618B330A200",
+    "bondsManager": "0xe8c13955caED9c009fd2b335A10986407958fde3",
+    "underlying": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf",
+    "perpSr": {
+      "proxy": "0x4be28E7597A928835245a10E9161E0c44687b70b",
+      "implementation": "0x96fC14b136300f9136C0d589Ed7a787B66571574",
+      "proxyCodehash": "0x8e01b75f6fea2f350c20251d68f1da319eb892dc96fcacdcc9c7700af40e82a0",
+      "implementationCodehash": "0x1d57fb7d55c334bb60b1a6cf666790a5e3e95d24ea6044a1a70a5e5762ce1a53"
+    },
+    "perpJr": {
+      "proxy": "0x8cd04668292dC32F519972495C179E4f02C0e8AB",
+      "implementation": "0x8e9ED1138060434E56A5f7965017391C93631529",
+      "proxyCodehash": "0x3c1c15d9fd1529b7c8045877a581eb564b0797bb1d2e21453c140b0338f023b0",
+      "implementationCodehash": "0xa34e6fcb0bf4e6b4ad9978a870df69fd9adb607f572e2cfad291c12c093d0ebb"
+    }
+  },
+  "selectors": {
+    "UnauthorizedCall()": "0x7bf6a16f",
+    "UnexpectedAsset()": "0x59102332",
+    "SafeERC20FailedOperation(address)": "0x5274afe7",
+    "ERC20InsufficientBalance(address,uint256,uint256)": "0xe450d38c",
+    "InvalidBond()": "0x280a887c",
+    "Error(string)": "0x08c379a0"
+  },
+  "entries": [
+    {
+      "entry": "PerpSR/PerpJR.registerTranche",
+      "target": "controller may register zero, EOA, underlying, other Perp, or canonical tranche; returns true",
+      "local": "requires configured-manager canonical tranche",
+      "status": "LOCAL_HARDENED_DIVERGENCE"
+    },
+    {
+      "entry": "PerpSR/PerpJR.transferReservesTo",
+      "target": "auto-registers each supplied token row and delegates validity to SafeERC20/ERC20 calls",
+      "local": "requires canonical identity and positive-outflow registration",
+      "status": "LOCAL_HARDENED_DIVERGENCE"
+    },
+    {
+      "entry": "PerpSR/PerpJR.handleTransferReservesIn",
+      "target": "trusts tranche-reported manager; invalid configured-manager bond surfaces UnexpectedAsset",
+      "local": "requires configured-manager canonical pair before recovery",
+      "status": "LOCAL_HARDENED_DIVERGENCE"
+    },
+    {
+      "entry": "PerpSR/PerpJR.recover",
+      "target": "previously registered arbitrary rows can poison recover; failures remain atomic",
+      "local": "public registration prevents those poisoned states",
+      "status": "LOCAL_HARDENED_DIVERGENCE"
+    },
+    {
+      "entry": "PerpJR.bondDepositsForRollover",
+      "target": "empty arrays ignore manager; non-empty arrays trust supplied manager",
+      "local": "empty arrays ignore manager; non-empty arrays pin configured BondsManager",
+      "status": "LOCAL_HARDENED_DIVERGENCE"
+    }
+  ],
+  "atomicity": {
+    "failedTargetCallsPreserveReserveFingerprint": true,
+    "failedTargetCallsPreservePerpUnderlyingBalance": true,
+    "failedTargetCallsPreserveRecipientUnderlyingBalance": true
+  },
+  "verification": {
+    "targetProbe": "evidence/probe-tests/PerpUnexpectedAssetTargetProbe.t.sol",
+    "targetPassed": 11,
+    "targetFailed": 0,
+    "localRegression": "test/PerpAssetFailureDivergence.t.sol",
+    "localPassed": 7,
+    "localFailed": 0,
+    "affectedProductGroupPassed": 42,
+    "affectedProductGroupFailed": 0
+  },
+  "researchArtifact": {
+    "classification": "RESEARCH_ONLY_TARGET_COMPATIBILITY",
+    "scope": "closed Perp reserve-management and failure matrix only",
+    "contract": "research/contracts/TargetCompatiblePerpReserveResearch.sol",
+    "test": "test/TargetCompatiblePerpReserveResearch.t.sol",
+    "deploymentClass": "RESEARCH_ONLY_TARGET_COMPATIBILITY",
+    "runtimeBytes": 7155,
+    "contractSha256": "3f1889187e7a672aa915ea8b60664dee77c884b8defe69b92d349581bc3952e0",
+    "testSha256": "9195315a80cc7576b5faa709d26ee2e4176f1324c85aea32523c5dc5a53f2bfc",
+    "passed": 9,
+    "failed": 0,
+    "referencedByDeploymentScripts": false
+  },
+  "productionChanged": false,
+  "decision": "retain hardened production behavior and provide a separately named research-only target-compatible artifact"
+}

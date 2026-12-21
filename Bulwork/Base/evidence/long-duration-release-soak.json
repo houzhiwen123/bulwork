@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "classification": "LOCAL-CLEANROOM/BNB-DESIGN/LONG-DURATION-SOAK",
+  "status": "PASS",
+  "repositoryHead": "eb841d2246f05dcef978030fa8a0f7427938ef69",
+  "worktreeState": "UNCOMMITTED-SOAK-HARNESS",
+  "seeds": [20261201, 20261202, 20261203],
+  "faultSuites": {
+    "pairRouter": { "passed": 21, "failed": 0 },
+    "underlyingVaultRealIntegration": { "passed": 6, "failed": 0 },
+    "usdVaultRebalanceExecution": { "passed": 26, "failed": 0 }
+  },
+  "protocolInvariant": {
+    "runsPerSeed": 256,
+    "depthPerRun": 128,
+    "totalCalls": 98304,
+    "failures": 0,
+    "discards": 0
+  },
+  "keeper": {
+    "cyclesPerSeed": 10000,
+    "totalCycles": 30000,
+    "sendAttempts": 2483,
+    "confirmed": 2129,
+    "reverted": 354,
+    "rpcFailovers": 14215,
+    "restarts": 312,
+    "ambiguousSendAttemptsPerSeed": 1
+  },
+  "fullSystemAcceptance": {
+    "repetitions": 2,
+    "deploymentComponentsPerRun": 24,
+    "frontendTransactions": 66,
+    "keeperTransactions": 8
+  },
+  "safetyBoundary": {
+    "loopbackOnly": true,
+    "privateKeysRead": 0,
+    "signaturesRequested": 0,
+    "publicTransactions": 0,
+    "targetConfirmed": false
+  }
+}

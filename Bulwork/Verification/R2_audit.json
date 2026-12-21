@@ -1,0 +1,352 @@
+{
+ "checked": "2026-12-22T02:29:32+08:00",
+ "window": {
+  "due": "2026-12-24T14:21:44+08:00",
+  "end": 1798093304,
+  "opened": "2026-12-21T14:21:44+08:00",
+  "slots": 865,
+  "start": 1797834104,
+  "step": 300
+ },
+ "runnerLocked": false,
+ "boots": [
+  {
+   "epoch": 1797834102.6998816,
+   "pid": 2,
+   "window": {
+    "due": "2026-12-24T14:21:44+08:00",
+    "end": 1798093304,
+    "opened": "2026-12-21T14:21:44+08:00",
+    "slots": 865,
+    "start": 1797834104,
+    "step": 300
+   }
+  },
+  {
+   "epoch": 1797835523.2335074,
+   "pid": 2,
+   "window": {
+    "due": "2026-12-24T14:21:44+08:00",
+    "end": 1798093304,
+    "opened": "2026-12-21T14:21:44+08:00",
+    "slots": 865,
+    "start": 1797834104,
+    "step": 300
+   }
+  },
+  {
+   "epoch": 1797839000.5539198,
+   "pid": 2,
+   "window": {
+    "due": "2026-12-24T14:21:44+08:00",
+    "end": 1798093304,
+    "opened": "2026-12-21T14:21:44+08:00",
+    "slots": 865,
+    "start": 1797834104,
+    "step": 300
+   }
+  }
+ ],
+ "through": 144,
+ "errors": {},
+ "rawMismatch": [],
+ "lanes": {
+  "engine": {
+   "count": 15,
+   "last": 27,
+   "firstAt": "2026-12-21T14:22:00+08:00",
+   "lastAt": "2026-12-21T16:36:54+08:00",
+   "spanSeconds": 8093.26904964447,
+   "strictSeconds": 3594.2901453971863,
+   "missing": [
+    [
+     3,
+     4,
+     "2026-12-21T14:36:44+08:00",
+     "2026-12-21T14:41:44+08:00"
+    ],
+    [
+     6,
+     16,
+     "2026-12-21T14:51:44+08:00",
+     "2026-12-21T15:41:44+08:00"
+    ],
+    [
+     28,
+     144,
+     "2026-12-21T16:41:44+08:00",
+     "2026-12-22T02:21:44+08:00"
+    ]
+   ],
+   "largestInterval": 3600.782249212265,
+   "irregular": [
+    [
+     2,
+     5,
+     898.1966550350189
+    ],
+    [
+     5,
+     17,
+     3600.782249212265
+    ]
+   ],
+   "full72h": false,
+   "nonce": 0,
+   "remaining": 10000000000,
+   "balances": {
+    "jrVault": {
+     "perpJr": 10039999,
+     "perpSr": 0,
+     "underlying": 10039999,
+     "usd": 0
+    },
+    "usdVault": {
+     "perpJr": 0,
+     "perpSr": 0,
+     "underlying": 0,
+     "usd": 2501931233
+    },
+    "worker": {
+     "perpJr": 0,
+     "perpSr": 0,
+     "underlying": 0,
+     "usd": 0
+    }
+   },
+   "counts": {
+    "no_SR_inventory": 15
+   },
+   "totals": {},
+   "receipts": [],
+   "unique": 0,
+   "halted": false,
+   "pending": false,
+   "induced": [],
+   "tipSha": "e8c37ab298af04f696a4f3ef56f37f6ca3a0c1dc8f768b15ebcd4292cfbc3d7a"
+  },
+  "normal": {
+   "count": 15,
+   "last": 27,
+   "firstAt": "2026-12-21T14:22:01+08:00",
+   "lastAt": "2026-12-21T16:36:55+08:00",
+   "spanSeconds": 8093.2141020298,
+   "strictSeconds": 3594.2616777420044,
+   "missing": [
+    [
+     3,
+     4,
+     "2026-12-21T14:36:44+08:00",
+     "2026-12-21T14:41:44+08:00"
+    ],
+    [
+     6,
+     16,
+     "2026-12-21T14:51:44+08:00",
+     "2026-12-21T15:41:44+08:00"
+    ],
+    [
+     28,
+     144,
+     "2026-12-21T16:41:44+08:00",
+     "2026-12-22T02:21:44+08:00"
+    ]
+   ],
+   "largestInterval": 3600.736721754074,
+   "irregular": [
+    [
+     2,
+     5,
+     898.2157025337219
+    ],
+    [
+     5,
+     17,
+     3600.736721754074
+    ]
+   ],
+   "full72h": false,
+   "nonce": 3,
+   "remaining": 8762412747,
+   "balances": {
+    "jrVault": {
+     "perpJr": 10220175,
+     "perpSr": 0,
+     "underlying": 10220175,
+     "usd": 0
+    },
+    "usdVault": {
+     "perpJr": 0,
+     "perpSr": 123344964049,
+     "underlying": 0,
+     "usd": 158958619
+    },
+    "worker": {
+     "perpJr": 0,
+     "perpSr": 0,
+     "underlying": 0,
+     "usd": 0
+    }
+   },
+   "counts": {
+    "cash_below_minimum": 14,
+    "within_band": 1
+   },
+   "totals": {},
+   "receipts": [],
+   "unique": 0,
+   "halted": false,
+   "pending": false,
+   "induced": [],
+   "tipSha": "2385fce26e15100c24f4fa17b9c4cd0cb36a2a4e229c4f30f3e89a1002751b79"
+  },
+  "control": {
+   "count": 15,
+   "last": 27,
+   "firstAt": "2026-12-21T14:22:02+08:00",
+   "lastAt": "2026-12-21T16:36:56+08:00",
+   "spanSeconds": 8093.226820468903,
+   "strictSeconds": 3594.2944655418396,
+   "missing": [
+    [
+     3,
+     4,
+     "2026-12-21T14:36:44+08:00",
+     "2026-12-21T14:41:44+08:00"
+    ],
+    [
+     6,
+     16,
+     "2026-12-21T14:51:44+08:00",
+     "2026-12-21T15:41:44+08:00"
+    ],
+    [
+     28,
+     144,
+     "2026-12-21T16:41:44+08:00",
+     "2026-12-22T02:21:44+08:00"
+    ]
+   ],
+   "largestInterval": 3600.611917734146,
+   "irregular": [
+    [
+     2,
+     5,
+     898.3204371929169
+    ],
+    [
+     5,
+     17,
+     3600.611917734146
+    ]
+   ],
+   "full72h": false,
+   "nonce": 5,
+   "remaining": 7983635430,
+   "balances": {
+    "jrVault": {
+     "perpJr": 10220175,
+     "perpSr": 0,
+     "underlying": 10220175,
+     "usd": 0
+    },
+    "usdVault": {
+     "perpJr": 0,
+     "perpSr": 45494798378,
+     "underlying": 8512,
+     "usd": 933521951
+    },
+    "worker": {
+     "perpJr": 0,
+     "perpSr": 0,
+     "underlying": 0,
+     "usd": 0
+    }
+   },
+   "counts": {
+    "cash_below_minimum": 1,
+    "redeem": 2,
+    "within_band": 8,
+    "capacity_below_minimum": 1,
+    "session_budget": 3
+   },
+   "totals": {
+    "redeem_underlyingSats": 1693565,
+    "redeem_receivedUsdc": 774563332,
+    "redeem_srBurned": 77850165671,
+    "redeem_idleSats": 8512,
+    "redeem_feeSats": 0,
+    "redeem_protocolSats": 0,
+    "redeem_usedWad": 778777316109257607600
+   },
+   "receipts": [
+    "0xb57a87fd59592daa341c90f5815f5b4677d766eb95f86cae61ff505b5d7a1cda",
+    "0x5a3112483fbbb25f5bcf83525e62ac1c078be8cd05317ae257f172e5dbe233fd"
+   ],
+   "unique": 2,
+   "halted": false,
+   "pending": false,
+   "induced": [
+    1
+   ],
+   "tipSha": "414eef39f61a4fab6f51190b5eec35c0db6481bb5bb1070d793af6316849d80a"
+  }
+ },
+ "market": {
+  "count": 15,
+  "last": 27,
+  "firstAt": "2026-12-21T14:21:44+08:00",
+  "lastAt": "2026-12-21T16:36:44+08:00",
+  "spanSeconds": 8099.990045547485,
+  "strictSeconds": 3599.997947692871,
+  "missing": [
+   [
+    3,
+    4,
+    "2026-12-21T14:36:44+08:00",
+    "2026-12-21T14:41:44+08:00"
+   ],
+   [
+    6,
+    16,
+    "2026-12-21T14:51:44+08:00",
+    "2026-12-21T15:41:44+08:00"
+   ],
+   [
+    28,
+    144,
+    "2026-12-21T16:41:44+08:00",
+    "2026-12-22T02:21:44+08:00"
+   ]
+  ],
+  "largestInterval": 3600.000520467758,
+  "irregular": [
+   [
+    2,
+    5,
+    899.9915773868561
+   ],
+   [
+    5,
+    17,
+    3600.000520467758
+   ]
+  ],
+  "full72h": false
+ },
+ "planner": {
+  "pairs": 2,
+  "orders": 4,
+  "errors": 0,
+  "stale": 0,
+  "exact": {
+   "match": 4,
+   "bounds": 4,
+   "notes": 4,
+   "shareMatch": 4,
+   "feeMatch": 4
+  },
+  "unavailable": []
+ },
+ "continuousPass": false
+}

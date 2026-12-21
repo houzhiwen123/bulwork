@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "classification": "TARGET-TO-LOCAL/PRE-SIGNATURE-DIFFERENTIAL",
+  "targetEvidence": "TARGET-CONFIRMED/PUBLIC-LIVE/NATURAL-HOLDER/READ-ONLY/PRE-SIGNATURE",
+  "localEvidence": "SYNTHETIC-LOCAL/PRODUCTION-UI",
+  "safety": {
+    "privateKeyUsed": false,
+    "targetSignatures": 0,
+    "targetBroadcasts": 0
+  },
+  "summary": {
+    "total": 5,
+    "preSignatureMatch": 5,
+    "gaps": 0,
+    "targetPostSignatureUnknown": 5
+  },
+  "rows": [
+    {
+      "id": "fixed-term-redeem",
+      "targetRequest": {
+        "method": "eth_sendTransaction",
+        "to": "0xe8c13955caed9c009fd2b335a10986407958fde3",
+        "from": "0xd7dAAA0648d72AFd2470e5B68B3Cf1c9Fd88c92b",
+        "selector": "0x43027cbf",
+        "value": null,
+        "blockTag": null,
+        "parameterCount": 1,
+        "blocked": true
+      },
+      "local": {
+        "status": "IMPLEMENTED",
+        "selector": "0x43027cbf",
+        "approvals": 0,
+        "target": "0x000000000000000000000000000000000000000a",
+        "browserText": "Redeem Tranches\n×\n\n1 bonds eligible (1 mature, 0 ready to mature)\n\nBond 0x1234 · Mature\n0.00081 cbBTC\nTOTAL REDEMPTION\n0.00081 cbBTC\nEvidence\nTARGET REQUEST / LOCAL EXECUTION\nSelector\n0x43027cbf\nProtection\nFINAL_SIMULATION_NO_ONCHAIN_MIN_OUT\nCANCEL\nCONFIRMED"
+      },
+      "comparison": "PRE_SIGNATURE_MATCH",
+      "postSignature": "TARGET_UNKNOWN"
+    },
+    {
+      "id": "keeper-junior-withdraw",
+      "targetRequest": {
+        "method": "eth_sendTransaction",
+        "to": "0xebEe489B84C1b3408838A87A691A4370aED139DB",
+        "from": "0xd7dAAA0648d72AFd2470e5B68B3Cf1c9Fd88c92b",
+        "selector": "0xdb006a75",
+        "value": null,
+        "blockTag": null,
+        "parameterCount": 1,
+        "blocked": true
+      },
+      "local": {
+        "status": "IMPLEMENTED",
+        "selector": "0xdb006a75",
+        "approvals": 0,
+        "target": "0x0000000000000000000000000000000000000006",
+        "browserText": "Withdraw from cbBTC-Jr Keeper\n×\n\nREVIEW WITHDRAWAL\n\nRedeem\n0.000474271839185754 keeper notes\nReceive\n0 cbBTC + 39.928789 cbBTC-Jr\nExecution\nPROPORTIONAL · NO DEX\nSlippage\nNONE IN VAULT ABI\n\nThe wallet performs one final local simulation before asking you to submit.\n\nBACK\nWITHDRAW"
+      },
+      "comparison": "PRE_SIGNATURE_MATCH",
+      "postSignature": "TARGET_UNKNOWN"
+    },
+    {
+      "id": "keeper-senior-withdraw",
+      "targetRequest": {
+        "method": "eth_sendTransaction",
+        "to": "0xe356D1Ed9AD82cCc79E70F50aBCE08057e8d75F3",
+        "from": "0xd7dAAA0648d72AFd2470e5B68B3Cf1c9Fd88c92b",
+        "selector": "0xdb006a75",
+        "value": null,
+        "blockTag": null,
+        "parameterCount": 1,
+        "blocked": true
+      },
+      "local": {
+        "status": "IMPLEMENTED",
+        "selector": "0xdb006a75",
+        "approvals": 0,
+        "target": "0x0000000000000000000000000000000000000009",
+        "browserText": "Withdraw from cbBTC-Sr Keeper\n×\n\nREVIEW WITHDRAWAL\n\nRedeem\n10.672408 keeper notes\nReceive\n4.376288 USDC + 6.306321 cbBTC-Sr\nExecution\nPROPORTIONAL · NO DEX\nSlippage\nNONE IN VAULT ABI\n\nThe wallet performs one final local simulation before asking you to submit.\n\nBACK\nWITHDRAW"
+      },
+      "comparison": "PRE_SIGNATURE_MATCH",
+      "postSignature": "TARGET_UNKNOWN"
+    },
+    {
+      "id": "junior-perp-redeem",
+      "targetRequest": {
+        "method": "eth_sendTransaction",
+        "to": "0x8cd04668292dC32F519972495C179E4f02C0e8AB",
+        "from": "0x5A42A1667d2E9656e364385fB1b982Fad805cdCa",
+        "selector": "0x095ea7b3",
+        "value": null,
+        "blockTag": null,
+        "parameterCount": 1,
+        "blocked": true
+      },
+      "local": {
+        "status": "IMPLEMENTED",
+        "approvalSelector": "0x095ea7b3",
+        "protocolSelector": "0x6366884c",
+        "approvalToken": "0x0000000000000000000000000000000000000004"
+      },
+      "comparison": "PRE_SIGNATURE_MATCH",
+      "postSignature": "TARGET_CONTROLLER_CALL_UNKNOWN"
+    },
+    {
+      "id": "senior-perp-redeem",
+      "targetRequest": {
+        "method": "eth_sendTransaction",
+        "to": "0x4be28E7597A928835245a10E9161E0c44687b70b",
+        "from": "0x5A42A1667d2E9656e364385fB1b982Fad805cdCa",
+        "selector": "0x095ea7b3",
+        "value": null,
+        "blockTag": null,
+        "parameterCount": 1,
+        "blocked": true
+      },
+      "local": {
+        "status": "IMPLEMENTED",
+        "approvalSelector": "0x095ea7b3",
+        "protocolSelector": "0x6366884c",
+        "approvalToken": "0x0000000000000000000000000000000000000003",
+        "browserText": "REVIEW REQUIRED\nExpected\n0.0013 cbBTC\nMinimum cbBTC to receive\n0.0013\nFees\n0.0000%\nProtocol\n0.0000%\nFlash\n0.0000%\nProtection\nONCHAIN_MIN_OUT\ncbBTC-Sr\n0x0000…0001\n\nMinimum output is enforced by the selected contract call.\n\nCANCEL\nCONFIRM IN WALLET"
+      },
+      "comparison": "PRE_SIGNATURE_MATCH",
+      "postSignature": "TARGET_CONTROLLER_CALL_UNKNOWN"
+    }
+  ]
+}

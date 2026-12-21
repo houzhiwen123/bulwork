@@ -1,0 +1,91 @@
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+import {market} from "./auto-pool.mjs";
+import {allocatePair,pairMinimums} from "../src/base-pair.js";
+import {capacity,feeView,checkFee,manualBudget,vaultStats,indicative,rate,validateMarket,fitsCap} from "../src/keeper-market.js";
+import {currentMarket,feeHtml,previewHtml} from "../src/keeper-display.js";
+const W=10n**18n, BTC=100000000n, USD=1000000n, price=50000n*W;
+const z=[0n,0n,W,0n,2n*W,0n,3n*W,0n];
+const fees=[...z,...z,...z,...z,0n,0n];
+const s=validateMarket({jrFees:fees,srFees:fees,ratio:3n*W,targetDR:W,target:W,vm:W,
+  price,spot:price,srSupply:BTC,jrSupply:3n*BTC,srValue:BTC,jrValue:3n*BTC,
+  cash:0n,sr:BTC,jr:3n*BTC,idle:0n,srIdle:0n,cap:6n*BTC,
+  jrTvl:3n*BTC,usdTvl:50000n*W,jrNotes:W,srNotes:W,paused:0n,pausedJr:0n,pausedSr:0n});
+const input={btc:BTC,usd:0n};
+const base=BTC*W/50n;
+const fee=n=>feeView(input,price,n);
+assert.equal(fee(base-1n).high,false);
+assert.equal(fee(base).high,false);
+assert.equal(fee(base+1n).high,true);
+assert.match(feeHtml(fee(base+1n)),/&gt;2.00%/);
+assert.equal(fee(base).usd,1000n*USD);
+assert.equal(feeView({...input,usd:50000n*USD},price,base*2n).high,false);
+assert.throws(()=>checkFee(null,true));
+assert.throws(()=>checkFee(fee(base+1n),false));
+checkFee(fee(base+1n),true);
+assert.throws(()=>checkFee(fee(base),true,fee(base+1n)));
+assert.throws(()=>checkFee(fee(base+1n),true,fee(base+2n)));
+assert.throws(()=>feeView(input,0n,1n));
+assert.throws(()=>feeView(input,price,null));
+assert.equal(rate([...z,...z,...z,...z,0n,W/50n],[W,W,W,W]),W/50n);
+assert.equal(rate([0n,0n,W,0n,2n*W,W/10n,3n*W,W/10n,...z,...z,...z,0n,0n],[W,2n*W,W,W]),W/20n);
+console.log("PASS fees: below, equal, one raw unit above 2%, missing data, consent, repricing, integrated rate");
+for(const bps of [4999n,0n,10001n,-1n]) assert.throws(()=>manualBudget(bps));
+for(const bps of [5000n,7512n,9999n,10000n]) {
+  const q=indicative(s,{...input,bps});
+  assert.equal(q.jrUsd+q.srUsd,q.fee.gross);
+  assert.equal(q.bps,bps);
+  const a=await allocatePair({...input,bps},s);
+  assert.equal(a.only,bps===10000n?"jr":null);
+  assert.equal(a.srIn,q.allocation.srIn);
+}
+assert.throws(()=>pairMinimums([0n,10n,0n,0n,0n,0n],true));
+assert.equal(pairMinimums([0n,10n,0n,0n,0n,0n],true,{only:"jr"})[0],0n);
+assert.throws(()=>indicative({...s,srNotes:0n},{...input,bps:5000n}));
+assert.equal(indicative({...s,srNotes:0n},{...input,bps:10000n}).srUsd,0n);
+assert.throws(()=>indicative(s,{btc:1n,usd:0n,bps:5000n}));
+assert.throws(()=>validateMarket({...s,spot:0n}));
+assert.throws(()=>validateMarket({...s,price:0n}));
+assert.throws(()=>validateMarket({...s,jrFees:[]}));
+assert.throws(()=>indicative({...s,paused:1n},input));
+console.log("PASS manual: inclusive endpoints, fractional share, invalid ranges, explicit zero leg vs bad quote");
+assert.equal(capacity(s,"both"),100000n*USD);
+assert.equal(capacity({...s,cap:5n*BTC},"both"),50000n*USD);
+assert.equal(capacity(s,"junior"),100000n*USD);
+assert.equal(capacity(s,"senior"),100000n*USD);
+assert.equal(capacity({...s,paused:1n}),0n);
+assert.equal(capacity(null),null);
+const expensive=[...fees.slice(0,33),W/20n];
+assert.equal(capacity({...s,jrFees:expensive},"junior"),0n);
+assert.equal(capacity({...s,jrFees:expensive},"senior"),100000n*USD);
+const rising=[0n,0n,W,0n,2n*W,W/10n,3n*W,W/10n,...fees.slice(8)];
+assert.equal(capacity({...s,jrFees:rising},"junior"),60000n*USD);
+assert.equal(fitsCap({...s,cap:1n,jrValue:4n*BTC},{jrIn:0n,srIn:1n}),true);
+assert.equal(fitsCap({...s,cap:1n,jrValue:4n*BTC},{jrIn:1n,srIn:1n}),false);
+assert.equal(vaultStats(s,"junior").bps,10000n);
+assert.equal(vaultStats({...s,idle:3n*BTC,jrTvl:6n*BTC},"junior").bps,5000n);
+assert.deepEqual(vaultStats({...s,srIdle:BTC,cash:25000n*USD,usdTvl:125000n*W},"senior"),
+  {deployed:50000n*USD,idle:75000n*USD,total:125000n*USD,bps:4000n});
+assert.equal(vaultStats({...s,sr:0n,usdTvl:0n},"senior").bps,null);
+assert.throws(()=>vaultStats({...s,usdTvl:W},"senior"));
+console.log("PASS capacity: changing cap, fee curve, single vs dual, pauses, corrective exception, idle BTC and cash");
+const state={config:{chainId:31337,deploymentId:"x"},keeperMarket:{chain:31337,binding:"x",data:s,start:performance.now(),block:20,capacities:new Map()}};
+assert.match(previewHtml(state,input),/Auto budget · JR 75.00%/);
+state.config.chainId=8453;
+assert.equal(currentMarket(state),null);
+state.config.chainId=31337;
+state.keeperMarket.start-=50000;
+assert.throws(()=>previewHtml(state,input));
+const load=file=>JSON.parse(readFileSync(new URL("../../evidence/"+file,import.meta.url)));
+let n=0, outside=0;
+for(const row of [...load("base-auto-orders-v2.json"),...load("base-auto-orders-dec17.json")]) {
+  const {params,input,dex}=market(row);
+  const a=await allocatePair(input,params,dex);
+  const preview=indicative({...s,...params,cap:25n*BTC},input);
+  assert.equal(preview.share,a.share);
+  if (a.bps<7200n || a.bps>7800n) outside++;
+  n++;
+}
+assert.equal(n,27);
+assert(outside>0);
+console.log("PASS stale and wrong-chain preview rejected, 27 initial splits matched order planner,",outside,"outside old display range");

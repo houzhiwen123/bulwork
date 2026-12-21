@@ -1,0 +1,971 @@
+{
+  "date": "2026-12-17",
+  "scope": "Base public ABI comparison only. New USDC ABI has no verified address binding.",
+  "modules": {
+    "PerpController": {
+      "source": "https://data.2factor.finance/extshared/curators/abis/PerpController.json",
+      "sourceSha256": "dc046cc71c148e39b70853bbe1a57294cb1fb36765ff97b39d2569eb6eb6e4e8",
+      "functions": {
+        "acceptOwnership()": [
+          "nonpayable",
+          []
+        ],
+        "availPerpJrLiquidity()": [
+          "view",
+          [
+            "uint256"
+          ]
+        ],
+        "balancer()": [
+          "view",
+          [
+            "address"
+          ]
+        ],
+        "collectedFeeBal(address)": [
+          "view",
+          [
+            "uint256"
+          ]
+        ],
+        "computeDRs(((uint256,uint256,uint256),(uint256,uint256,uint256)),uint256,uint256)": [
+          "pure",
+          [
+            "uint256",
+            "uint256"
+          ]
+        ],
+        "feePolicy()": [
+          "view",
+          [
+            "address"
+          ]
+        ],
+        "flashMint2(uint256,uint256,uint256,uint256)": [
+          "nonpayable",
+          [
+            "uint256",
+            "uint256",
+            "(uint256,uint256)",
+            "(uint256,uint256)"
+          ]
+        ],
+        "flashRedeem2(uint256,uint256,uint256)": [
+          "nonpayable",
+          [
+            "uint256",
+            "(uint256,uint256)",
+            "(uint256,uint256)"
+          ]
+        ],
+        "init(address,address,address)": [
+          "nonpayable",
+          []
+        ],
+        "issuer()": [
+          "view",
+          [
+            "address"
+          ]
+        ],
+        "keeper()": [
+          "view",
+          [
+            "address"
+          ]
+        ],
+        "lastRebalanceTimestampSec()": [
+          "view",
+          [
+            "uint64"
+          ]
+        ],
+        "latestBondInfo()": [
+          "view",
+          [
+            "(address,bytes32,address,address)"
+          ]
+        ],
+        "minCleanupVal()": [
+          "view",
+          [
+            "uint256"
+          ]
+        ],
+        "minMaturitySec()": [
+          "view",
+          [
+            "uint32"
+          ]
+        ],
+        "mint2((address,uint256),(address,uint256),uint256,uint256)": [
+          "nonpayable",
+          [
+            "uint256",
+            "uint256",
+            "(uint256,uint256)",
+            "(uint256,uint256)"
+          ]
+        ],
+        "owner()": [
+          "view",
+          [
+            "address"
+          ]
+        ],
+        "pauseSystemOps(bool)": [
+          "nonpayable",
+          []
+        ],
+        "pauseUserOps(bool)": [
+          "nonpayable",
+          []
+        ],
+        "pendingOwner()": [
+          "view",
+          [
+            "address"
+          ]
+        ],
+        "perpJr()": [
+          "view",
+          [
+            "address"
+          ]
+        ],
+        "perpJrReservedUnderlyingAmt()": [
+          "view",
+          [
+            "uint256"
+          ]
+        ],
+        "perpJrReservedUnderlyingPerc()": [
+          "view",
+          [
+            "uint64"
+          ]
+        ],
+        "perpSr()": [
+          "view",
+          [
+            "address"
+          ]
+        ],
+        "protocolFeeBals(address)": [
+          "view",
+          [
+            "uint256"
+          ]
+        ],
+        "pullProtocolFees(address,address,uint256)": [
+          "nonpayable",
+          []
+        ],
+        "rebalance()": [
+          "nonpayable",
+          []
+        ],
+        "rebalanceFreqSec()": [
+          "view",
+          [
+            "uint32"
+          ]
+        ],
+        "rebalanceWindow(uint256)": [
+          "view",
+          [
+            "uint64",
+            "uint64"
+          ]
+        ],
+        "rebalanceWindowLengthSec()": [
+          "view",
+          [
+            "uint32"
+          ]
+        ],
+        "rebalanceWindowOffsetSec()": [
+          "view",
+          [
+            "uint32"
+          ]
+        ],
+        "redeem2(uint256,uint256,uint256)": [
+          "nonpayable",
+          [
+            "(uint256,(address,uint256)[])",
+            "(uint256,(address,uint256)[])",
+            "(uint256,uint256)",
+            "(uint256,uint256)"
+          ]
+        ],
+        "renounceOwnership()": [
+          "nonpayable",
+          []
+        ],
+        "reservedPerpJrLiquidity()": [
+          "view",
+          [
+            "uint256"
+          ]
+        ],
+        "resetUnderlyingOracle()": [
+          "nonpayable",
+          []
+        ],
+        "rollover()": [
+          "nonpayable",
+          []
+        ],
+        "setUnderlyingOracle()": [
+          "nonpayable",
+          []
+        ],
+        "systemDeviations()": [
+          "view",
+          [
+            "uint256",
+            "uint256"
+          ]
+        ],
+        "systemOpsPaused()": [
+          "view",
+          [
+            "bool"
+          ]
+        ],
+        "systemReserveState()": [
+          "view",
+          [
+            "((uint256,uint256,uint256),(uint256,uint256,uint256))",
+            "(uint256,((uint256,uint256,uint256,uint256,uint256,bool,uint64,uint64,uint64,bytes32,bool,address,address,address),uint256,uint256)[])",
+            "(uint256,((uint256,uint256,uint256,uint256,uint256,bool,uint64,uint64,uint64,bytes32,bool,address,address,address),uint256,uint256)[])"
+          ]
+        ],
+        "targetPerpJrVM()": [
+          "view",
+          [
+            "uint256"
+          ]
+        ],
+        "targetSystemRatio()": [
+          "view",
+          [
+            "uint256"
+          ]
+        ],
+        "transferOwnership(address)": [
+          "nonpayable",
+          []
+        ],
+        "underlying()": [
+          "view",
+          [
+            "address"
+          ]
+        ],
+        "underlyingOracle()": [
+          "view",
+          [
+            "address"
+          ]
+        ],
+        "updateDRTargets(uint256,uint256)": [
+          "nonpayable",
+          []
+        ],
+        "updateFeePolicy(address)": [
+          "nonpayable",
+          []
+        ],
+        "updateIssuer(address)": [
+          "nonpayable",
+          []
+        ],
+        "updateKeeper(address)": [
+          "nonpayable",
+          []
+        ],
+        "updateLiquidityThresholds(uint256,uint64)": [
+          "nonpayable",
+          []
+        ],
+        "updateMinCleanupVal(uint256)": [
+          "nonpayable",
+          []
+        ],
+        "updatePerpBalancer(address)": [
+          "nonpayable",
+          []
+        ],
+        "updateRebalanceWindow(uint32,uint32,uint32)": [
+          "nonpayable",
+          []
+        ],
+        "updateRolloverEligibility(uint32)": [
+          "nonpayable",
+          []
+        ],
+        "updateValueCap(uint256)": [
+          "nonpayable",
+          []
+        ],
+        "upkeep()": [
+          "nonpayable",
+          []
+        ],
+        "userOpsPaused()": [
+          "view",
+          [
+            "bool"
+          ]
+        ],
+        "valueCap()": [
+          "view",
+          [
+            "uint256"
+          ]
+        ]
+      }
+    },
+    "FeePolicy": {
+      "source": "https://data.2factor.finance/extshared/curators/abis/FeePolicy.json",
+      "sourceSha256": "a6b46944414f5ac2a5ad9060207f5bd0d0ed874c83e5263e53cc62ea6daaf408",
+      "functions": {
+        "acceptOwnership()": [
+          "nonpayable",
+          []
+        ],
+        "computeOpFees((bool,bool,(uint256,uint256,uint256,uint256)))": [
+          "view",
+          [
+            "(uint256,uint256)"
+          ]
+        ],
+        "computeRebalanceVal(uint256,uint256,uint256)": [
+          "view",
+          [
+            "uint256",
+            "bool"
+          ]
+        ],
+        "init()": [
+          "nonpayable",
+          []
+        ],
+        "owner()": [
+          "view",
+          [
+            "address"
+          ]
+        ],
+        "pendingOwner()": [
+          "view",
+          [
+            "address"
+          ]
+        ],
+        "perpJrAUMFeePerc()": [
+          "view",
+          [
+            "uint64"
+          ]
+        ],
+        "perpJrDebasement()": [
+          "view",
+          [
+            "uint64",
+            "(uint256,uint256)"
+          ]
+        ],
+        "perpJrFees()": [
+          "view",
+          [
+            "((uint256,uint256),(uint256,uint256),(uint256,uint256),(uint256,uint256))",
+            "((uint256,uint256),(uint256,uint256),(uint256,uint256),(uint256,uint256))",
+            "((uint256,uint256),(uint256,uint256),(uint256,uint256),(uint256,uint256))",
+            "((uint256,uint256),(uint256,uint256),(uint256,uint256),(uint256,uint256))",
+            "uint64",
+            "uint64"
+          ]
+        ],
+        "perpSrAUMFeePerc()": [
+          "view",
+          [
+            "uint64"
+          ]
+        ],
+        "perpSrDebasement()": [
+          "view",
+          [
+            "uint64",
+            "(uint256,uint256)"
+          ]
+        ],
+        "perpSrFees()": [
+          "view",
+          [
+            "((uint256,uint256),(uint256,uint256),(uint256,uint256),(uint256,uint256))",
+            "((uint256,uint256),(uint256,uint256),(uint256,uint256),(uint256,uint256))",
+            "((uint256,uint256),(uint256,uint256),(uint256,uint256),(uint256,uint256))",
+            "((uint256,uint256),(uint256,uint256),(uint256,uint256),(uint256,uint256))",
+            "uint64",
+            "uint64"
+          ]
+        ],
+        "protocolFeeCollector()": [
+          "view",
+          [
+            "address"
+          ]
+        ],
+        "protocolMaxOpFeePerc()": [
+          "view",
+          [
+            "uint64"
+          ]
+        ],
+        "renounceOwnership()": [
+          "nonpayable",
+          []
+        ],
+        "transferOwnership(address)": [
+          "nonpayable",
+          []
+        ],
+        "updateAumFeePerc(uint64,uint64)": [
+          "nonpayable",
+          []
+        ],
+        "updateFeeParams((((uint256,uint256),(uint256,uint256),(uint256,uint256),(uint256,uint256)),((uint256,uint256),(uint256,uint256),(uint256,uint256),(uint256,uint256)),((uint256,uint256),(uint256,uint256),(uint256,uint256),(uint256,uint256)),((uint256,uint256),(uint256,uint256),(uint256,uint256),(uint256,uint256)),uint64,uint64),(((uint256,uint256),(uint256,uint256),(uint256,uint256),(uint256,uint256)),((uint256,uint256),(uint256,uint256),(uint256,uint256),(uint256,uint256)),((uint256,uint256),(uint256,uint256),(uint256,uint256),(uint256,uint256)),((uint256,uint256),(uint256,uint256),(uint256,uint256),(uint256,uint256)),uint64,uint64))": [
+          "nonpayable",
+          []
+        ],
+        "updateProtocolFeeConfig(uint64,address)": [
+          "nonpayable",
+          []
+        ],
+        "updateRebalanceParams((uint64,(uint256,uint256)),(uint64,(uint256,uint256)))": [
+          "nonpayable",
+          []
+        ]
+      }
+    },
+    "Router": {
+      "source": "https://data.2factor.finance/extshared/curators/abis/Router.json",
+      "sourceSha256": "092b4f9f408eec505a78638b861c3d9345c12e67c8259e552a3830ad2a11ce84",
+      "functions": {
+        "flashMint2(address,uint256,uint256,uint256,uint256,((uint256,uint256),(uint256,uint256)))": [
+          "nonpayable",
+          [
+            "uint256",
+            "uint256",
+            "(uint256,uint256)",
+            "(uint256,uint256)"
+          ]
+        ],
+        "flashRedeem2(address,uint256,uint256,uint256,((uint256,uint256),(uint256,uint256)))": [
+          "nonpayable",
+          [
+            "uint256",
+            "(uint256,uint256)",
+            "(uint256,uint256)"
+          ]
+        ],
+        "mint2(address,(address,uint256),(address,uint256),uint256,uint256,((uint256,uint256),(uint256,uint256)))": [
+          "nonpayable",
+          [
+            "uint256",
+            "uint256",
+            "(uint256,uint256)",
+            "(uint256,uint256)"
+          ]
+        ],
+        "redeem2(address,uint256,uint256,uint256,((uint256,uint256),(uint256,uint256)))": [
+          "nonpayable",
+          [
+            "(uint256,(address,uint256)[])",
+            "(uint256,(address,uint256)[])",
+            "(uint256,uint256)",
+            "(uint256,uint256)"
+          ]
+        ],
+        "redeem3(address,uint256,uint256,uint256,((uint256,uint256),(uint256,uint256)))": [
+          "nonpayable",
+          [
+            "uint256",
+            "(address,uint256)[]"
+          ]
+        ],
+        "trancheAndMint(address,uint256,uint256,uint256,bool,bool,bool,((uint256,uint256),(uint256,uint256)))": [
+          "nonpayable",
+          [
+            "uint256",
+            "uint256",
+            "(address,uint256)",
+            "(address,uint256)"
+          ]
+        ]
+      }
+    },
+    "BaseUsdRouter": {
+      "source": "https://data.2factor.finance/extshared/curators/abis/UsdPerpSrVaultRouter.json",
+      "sourceSha256": "0698c66805f17682930fe301d8be555f55f20180cb14051259428577830a75df",
+      "functions": {
+        "depositUsd(address,address,uint256,uint256,uint256,bool,((uint256,uint256),(uint256,uint256)))": [
+          "nonpayable",
+          [
+            "uint256"
+          ]
+        ],
+        "redeemUsd(address,address,uint256,uint256,bool,bool,((uint256,uint256),(uint256,uint256)))": [
+          "nonpayable",
+          [
+            "uint256"
+          ]
+        ]
+      },
+      "named": [
+        {
+          "inputs": [
+            {
+              "name": "vault",
+              "type": "address"
+            },
+            {
+              "name": "strategy",
+              "type": "address"
+            },
+            {
+              "name": "usdAmtIn",
+              "type": "uint256"
+            },
+            {
+              "name": "minNotesOut",
+              "type": "uint256"
+            },
+            {
+              "name": "maxIters",
+              "type": "uint256"
+            },
+            {
+              "name": "healthCheck",
+              "type": "bool"
+            },
+            {
+              "components": [
+                {
+                  "components": [
+                    {
+                      "name": "lower",
+                      "type": "uint256"
+                    },
+                    {
+                      "name": "upper",
+                      "type": "uint256"
+                    }
+                  ],
+                  "name": "subDR",
+                  "type": "tuple"
+                },
+                {
+                  "components": [
+                    {
+                      "name": "lower",
+                      "type": "uint256"
+                    },
+                    {
+                      "name": "upper",
+                      "type": "uint256"
+                    }
+                  ],
+                  "name": "vmDR",
+                  "type": "tuple"
+                }
+              ],
+              "name": "drSlippage",
+              "type": "tuple"
+            }
+          ],
+          "name": "depositUsd",
+          "outputs": [
+            {
+              "name": "notesMinted",
+              "type": "uint256"
+            }
+          ],
+          "stateMutability": "nonpayable",
+          "type": "function"
+        },
+        {
+          "inputs": [
+            {
+              "name": "vault",
+              "type": "address"
+            },
+            {
+              "name": "strategy",
+              "type": "address"
+            },
+            {
+              "name": "notesAmtIn",
+              "type": "uint256"
+            },
+            {
+              "name": "minUsdOut",
+              "type": "uint256"
+            },
+            {
+              "name": "execUpkeep",
+              "type": "bool"
+            },
+            {
+              "name": "healthCheck",
+              "type": "bool"
+            },
+            {
+              "components": [
+                {
+                  "components": [
+                    {
+                      "name": "lower",
+                      "type": "uint256"
+                    },
+                    {
+                      "name": "upper",
+                      "type": "uint256"
+                    }
+                  ],
+                  "name": "subDR",
+                  "type": "tuple"
+                },
+                {
+                  "components": [
+                    {
+                      "name": "lower",
+                      "type": "uint256"
+                    },
+                    {
+                      "name": "upper",
+                      "type": "uint256"
+                    }
+                  ],
+                  "name": "vmDR",
+                  "type": "tuple"
+                }
+              ],
+              "name": "drSlippage",
+              "type": "tuple"
+            }
+          ],
+          "name": "redeemUsd",
+          "outputs": [
+            {
+              "name": "usdAmtOut",
+              "type": "uint256"
+            }
+          ],
+          "stateMutability": "nonpayable",
+          "type": "function"
+        }
+      ],
+      "selectors": [
+        "ad550cf2",
+        "ee31b016"
+      ]
+    },
+    "IBasePairRouter": {
+      "source": "https://sourcify.dev/server/v2/contract/8453/0x97c521D21468022E205d8A57b2fcaeE33d6714d6?fields=abi,runtimeBytecode.onchainBytecode",
+      "address": "0x97c521D21468022E205d8A57b2fcaeE33d6714d6",
+      "verifiedAt": "2026-12-16T08:39:44Z",
+      "runtimeCodehash": "0x487610478a620be27092ff42bf2dea6bfc08275af635abdc27245329f9801218",
+      "functions": {
+        "deposit(address,address,address,(uint256,uint256,uint256,uint256,uint256,uint256),(uint256,uint256,((uint256,uint256),(uint256,uint256)),bool))": [
+          "nonpayable",
+          [
+            "(uint256,uint256,(uint256,uint256,uint256,uint256))"
+          ]
+        ],
+        "redeem(address,address,address,(uint256,uint256,uint256,uint256,bool),(uint256,uint256,((uint256,uint256),(uint256,uint256)),bool))": [
+          "nonpayable",
+          [
+            "uint256",
+            "uint256"
+          ]
+        ]
+      },
+      "named": [
+        {
+          "name": "deposit",
+          "type": "function",
+          "inputs": [
+            {
+              "name": "usdVault",
+              "type": "address"
+            },
+            {
+              "name": "jrVault",
+              "type": "address"
+            },
+            {
+              "name": "strategy",
+              "type": "address"
+            },
+            {
+              "name": "order",
+              "type": "tuple",
+              "components": [
+                {
+                  "name": "usdAmtIn",
+                  "type": "uint256"
+                },
+                {
+                  "name": "underlyingAmtIn",
+                  "type": "uint256"
+                },
+                {
+                  "name": "usdAmtToSwap",
+                  "type": "uint256"
+                },
+                {
+                  "name": "underlyingAmtToSwap",
+                  "type": "uint256"
+                },
+                {
+                  "name": "underlyingAmtIntoPerpSr",
+                  "type": "uint256"
+                },
+                {
+                  "name": "underlyingAmtIntoPerpJr",
+                  "type": "uint256"
+                }
+              ]
+            },
+            {
+              "name": "limits",
+              "type": "tuple",
+              "components": [
+                {
+                  "name": "minUsdVaultNotesAmtOut",
+                  "type": "uint256"
+                },
+                {
+                  "name": "minJrVaultNotesAmtOut",
+                  "type": "uint256"
+                },
+                {
+                  "name": "drSlippage",
+                  "type": "tuple",
+                  "components": [
+                    {
+                      "name": "subDR",
+                      "type": "tuple",
+                      "components": [
+                        {
+                          "name": "lower",
+                          "type": "uint256"
+                        },
+                        {
+                          "name": "upper",
+                          "type": "uint256"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "vmDR",
+                      "type": "tuple",
+                      "components": [
+                        {
+                          "name": "lower",
+                          "type": "uint256"
+                        },
+                        {
+                          "name": "upper",
+                          "type": "uint256"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "healthCheck",
+                  "type": "bool"
+                }
+              ]
+            }
+          ],
+          "outputs": [
+            {
+              "name": "result",
+              "type": "tuple",
+              "components": [
+                {
+                  "name": "usdVaultNotesAmtOut",
+                  "type": "uint256"
+                },
+                {
+                  "name": "jrVaultNotesAmtOut",
+                  "type": "uint256"
+                },
+                {
+                  "name": "refund",
+                  "type": "tuple",
+                  "components": [
+                    {
+                      "name": "underlyingAmt",
+                      "type": "uint256"
+                    },
+                    {
+                      "name": "usdAmt",
+                      "type": "uint256"
+                    },
+                    {
+                      "name": "perpSrAmt",
+                      "type": "uint256"
+                    },
+                    {
+                      "name": "perpJrAmt",
+                      "type": "uint256"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "stateMutability": "nonpayable"
+        },
+        {
+          "name": "redeem",
+          "type": "function",
+          "inputs": [
+            {
+              "name": "usdVault",
+              "type": "address"
+            },
+            {
+              "name": "jrVault",
+              "type": "address"
+            },
+            {
+              "name": "strategy",
+              "type": "address"
+            },
+            {
+              "name": "order",
+              "type": "tuple",
+              "components": [
+                {
+                  "name": "usdVaultNotesAmtIn",
+                  "type": "uint256"
+                },
+                {
+                  "name": "jrVaultNotesAmtIn",
+                  "type": "uint256"
+                },
+                {
+                  "name": "usdAmtToKeep",
+                  "type": "uint256"
+                },
+                {
+                  "name": "underlyingAmtToSwap",
+                  "type": "uint256"
+                },
+                {
+                  "name": "execUpkeep",
+                  "type": "bool"
+                }
+              ]
+            },
+            {
+              "name": "limits",
+              "type": "tuple",
+              "components": [
+                {
+                  "name": "minUsdAmtOut",
+                  "type": "uint256"
+                },
+                {
+                  "name": "minUnderlyingAmtOut",
+                  "type": "uint256"
+                },
+                {
+                  "name": "drSlippage",
+                  "type": "tuple",
+                  "components": [
+                    {
+                      "name": "subDR",
+                      "type": "tuple",
+                      "components": [
+                        {
+                          "name": "lower",
+                          "type": "uint256"
+                        },
+                        {
+                          "name": "upper",
+                          "type": "uint256"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "vmDR",
+                      "type": "tuple",
+                      "components": [
+                        {
+                          "name": "lower",
+                          "type": "uint256"
+                        },
+                        {
+                          "name": "upper",
+                          "type": "uint256"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "healthCheck",
+                  "type": "bool"
+                }
+              ]
+            }
+          ],
+          "outputs": [
+            {
+              "name": "usdAmtOut",
+              "type": "uint256"
+            },
+            {
+              "name": "underlyingAmtOut",
+              "type": "uint256"
+            }
+          ],
+          "stateMutability": "nonpayable"
+        }
+      ],
+      "selectors": [
+        "0176cb45",
+        "b2a72016"
+      ]
+    },
+    "UnderlyingSingleAssetRouter": {
+      "source": "https://sourcify.dev/server/v2/contract/8453/0xbf0f2aa8784a1a459C7E2eB87CF25E5cABF4d296?fields=abi,runtimeBytecode.onchainBytecode",
+      "address": "0xbf0f2aa8784a1a459C7E2eB87CF25E5cABF4d296",
+      "verifiedAt": "2026-10-10T10:20:24Z",
+      "runtimeCodehash": "0xefe9f9c0563e83464998417f8bf820d3f7b9e47205cb836bee3679cb8f02ac59",
+      "functions": {
+        "depositUnderlying(address,uint256,uint256,uint256)": [
+          "nonpayable",
+          [
+            "uint256"
+          ]
+        ],
+        "redeemUnderlying(address,uint256,uint256)": [
+          "nonpayable",
+          [
+            "uint256"
+          ]
+        ]
+      }
+    }
+  }
+}

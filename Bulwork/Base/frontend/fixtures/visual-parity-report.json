@@ -1,0 +1,537 @@
+{
+  "schemaVersion": 1,
+  "classification": "TARGET-LIVE-VS-LOCAL-CLEANROOM/VISUAL-STRUCTURAL-DIFFERENTIAL",
+  "target": {
+    "source": "https://app.2factor.finance",
+    "observedAt": "2026-11-29T12:59:12.314Z",
+    "browser": "Chrome/158.0.8127.88",
+    "routes": 16
+  },
+  "local": {
+    "classification": "LOCAL-CLEANROOM/BNB-DESIGN",
+    "routes": 16
+  },
+  "result": "SHELL_AND_PUBLIC_ROUTE_STRUCTURE_MATCH",
+  "scope": "Public disconnected state. Own brand, own contract data, and clean-room charts are intentionally not pixel-identical.",
+  "shellDeltas": [
+    {
+      "id": "markets",
+      "viewport": "desktop",
+      "navX": 0,
+      "navY": 0,
+      "navWidth": 0,
+      "topX": 0,
+      "topY": 0,
+      "topWidth": 0,
+      "topHeight": 1
+    },
+    {
+      "id": "markets",
+      "viewport": "narrow",
+      "navX": 0,
+      "navY": 0,
+      "navWidth": 0,
+      "topX": -1,
+      "topY": 0,
+      "topWidth": 1,
+      "topHeight": 1
+    },
+    {
+      "id": "junior",
+      "viewport": "desktop",
+      "navX": 0,
+      "navY": 0,
+      "navWidth": 0,
+      "topX": 0,
+      "topY": 0,
+      "topWidth": 0,
+      "topHeight": 1
+    },
+    {
+      "id": "junior",
+      "viewport": "narrow",
+      "navX": 0,
+      "navY": 0,
+      "navWidth": 0,
+      "topX": -1,
+      "topY": 0,
+      "topWidth": 1,
+      "topHeight": 1
+    },
+    {
+      "id": "senior",
+      "viewport": "desktop",
+      "navX": 0,
+      "navY": 0,
+      "navWidth": 0,
+      "topX": 0,
+      "topY": 0,
+      "topWidth": 0,
+      "topHeight": 1
+    },
+    {
+      "id": "senior",
+      "viewport": "narrow",
+      "navX": 0,
+      "navY": 0,
+      "navWidth": 0,
+      "topX": -1,
+      "topY": 0,
+      "topWidth": 1,
+      "topHeight": 1
+    },
+    {
+      "id": "portfolio",
+      "viewport": "desktop",
+      "navX": 0,
+      "navY": 0,
+      "navWidth": 0,
+      "topX": 0,
+      "topY": 0,
+      "topWidth": 0,
+      "topHeight": 1
+    },
+    {
+      "id": "portfolio",
+      "viewport": "narrow",
+      "navX": 0,
+      "navY": 0,
+      "navWidth": 0,
+      "topX": -1,
+      "topY": 0,
+      "topWidth": 1,
+      "topHeight": 1
+    },
+    {
+      "id": "dashboard",
+      "viewport": "desktop",
+      "navX": 0,
+      "navY": 0,
+      "navWidth": 0,
+      "topX": 0,
+      "topY": 0,
+      "topWidth": 0,
+      "topHeight": 1
+    },
+    {
+      "id": "dashboard",
+      "viewport": "narrow",
+      "navX": 0,
+      "navY": 0,
+      "navWidth": 0,
+      "topX": -1,
+      "topY": 0,
+      "topWidth": 1,
+      "topHeight": 1
+    },
+    {
+      "id": "keepers",
+      "viewport": "desktop",
+      "navX": 0,
+      "navY": 0,
+      "navWidth": 0,
+      "topX": 0,
+      "topY": 0,
+      "topWidth": 0,
+      "topHeight": 1
+    },
+    {
+      "id": "keepers",
+      "viewport": "narrow",
+      "navX": 0,
+      "navY": 0,
+      "navWidth": 0,
+      "topX": -1,
+      "topY": 0,
+      "topWidth": 1,
+      "topHeight": 1
+    },
+    {
+      "id": "keepers-advanced",
+      "viewport": "desktop",
+      "navX": 0,
+      "navY": 0,
+      "navWidth": 0,
+      "topX": 0,
+      "topY": 0,
+      "topWidth": 0,
+      "topHeight": 1
+    },
+    {
+      "id": "keepers-advanced",
+      "viewport": "narrow",
+      "navX": 0,
+      "navY": 0,
+      "navWidth": 0,
+      "topX": -1,
+      "topY": 0,
+      "topWidth": 1,
+      "topHeight": 1
+    },
+    {
+      "id": "keepers-activity",
+      "viewport": "desktop",
+      "navX": 0,
+      "navY": 0,
+      "navWidth": 0,
+      "topX": 0,
+      "topY": 0,
+      "topWidth": 0,
+      "topHeight": 1
+    },
+    {
+      "id": "keepers-activity",
+      "viewport": "narrow",
+      "navX": 0,
+      "navY": 0,
+      "navWidth": 0,
+      "topX": -1,
+      "topY": 0,
+      "topWidth": 1,
+      "topHeight": 1
+    }
+  ],
+  "routeChecks": [
+    {
+      "id": "markets",
+      "localId": "markets",
+      "viewport": "desktop",
+      "targetScreenshot": "target-live-visual/markets-desktop.png",
+      "localScreenshot": "local-visual/markets-desktop.png",
+      "labels": [
+        {
+          "label": "Markets",
+          "present": true
+        },
+        {
+          "label": "VIEW ASSET",
+          "present": true
+        }
+      ],
+      "shellAligned": true,
+      "dataPolicy": "TARGET LAYOUT / LOCAL CLEAN-ROOM DATA"
+    },
+    {
+      "id": "markets",
+      "localId": "markets",
+      "viewport": "narrow",
+      "targetScreenshot": "target-live-visual/markets-narrow.png",
+      "localScreenshot": "local-visual/markets-narrow.png",
+      "labels": [
+        {
+          "label": "Markets",
+          "present": true
+        },
+        {
+          "label": "VIEW ASSET",
+          "present": true
+        }
+      ],
+      "shellAligned": true,
+      "dataPolicy": "TARGET LAYOUT / LOCAL CLEAN-ROOM DATA"
+    },
+    {
+      "id": "junior",
+      "localId": "junior",
+      "viewport": "desktop",
+      "targetScreenshot": "target-live-visual/junior-desktop.png",
+      "localScreenshot": "local-visual/junior-desktop.png",
+      "labels": [
+        {
+          "label": "cbBTC Junior",
+          "present": true
+        },
+        {
+          "label": "ENTER AN AMOUNT",
+          "present": true
+        }
+      ],
+      "shellAligned": true,
+      "dataPolicy": "TARGET LAYOUT / LOCAL CLEAN-ROOM DATA"
+    },
+    {
+      "id": "junior",
+      "localId": "junior",
+      "viewport": "narrow",
+      "targetScreenshot": "target-live-visual/junior-narrow.png",
+      "localScreenshot": "local-visual/junior-narrow.png",
+      "labels": [
+        {
+          "label": "cbBTC Junior",
+          "present": true
+        },
+        {
+          "label": "ENTER AN AMOUNT",
+          "present": true
+        }
+      ],
+      "shellAligned": true,
+      "dataPolicy": "TARGET LAYOUT / LOCAL CLEAN-ROOM DATA"
+    },
+    {
+      "id": "senior",
+      "localId": "senior",
+      "viewport": "desktop",
+      "targetScreenshot": "target-live-visual/senior-desktop.png",
+      "localScreenshot": "local-visual/senior-desktop.png",
+      "labels": [
+        {
+          "label": "cbBTC Senior",
+          "present": true
+        },
+        {
+          "label": "ENTER AN AMOUNT",
+          "present": true
+        }
+      ],
+      "shellAligned": true,
+      "dataPolicy": "TARGET LAYOUT / LOCAL CLEAN-ROOM DATA"
+    },
+    {
+      "id": "senior",
+      "localId": "senior",
+      "viewport": "narrow",
+      "targetScreenshot": "target-live-visual/senior-narrow.png",
+      "localScreenshot": "local-visual/senior-narrow.png",
+      "labels": [
+        {
+          "label": "cbBTC Senior",
+          "present": true
+        },
+        {
+          "label": "ENTER AN AMOUNT",
+          "present": true
+        }
+      ],
+      "shellAligned": true,
+      "dataPolicy": "TARGET LAYOUT / LOCAL CLEAN-ROOM DATA"
+    },
+    {
+      "id": "portfolio",
+      "localId": "portfolio-disconnected",
+      "viewport": "desktop",
+      "targetScreenshot": "target-live-visual/portfolio-desktop.png",
+      "localScreenshot": "local-visual/portfolio-disconnected-desktop.png",
+      "labels": [
+        {
+          "label": "Portfolio",
+          "present": true
+        }
+      ],
+      "shellAligned": true,
+      "dataPolicy": "TARGET LAYOUT / LOCAL CLEAN-ROOM DATA"
+    },
+    {
+      "id": "portfolio",
+      "localId": "portfolio-disconnected",
+      "viewport": "narrow",
+      "targetScreenshot": "target-live-visual/portfolio-narrow.png",
+      "localScreenshot": "local-visual/portfolio-disconnected-narrow.png",
+      "labels": [
+        {
+          "label": "Portfolio",
+          "present": true
+        }
+      ],
+      "shellAligned": true,
+      "dataPolicy": "TARGET LAYOUT / LOCAL CLEAN-ROOM DATA"
+    },
+    {
+      "id": "dashboard",
+      "localId": "dashboard",
+      "viewport": "desktop",
+      "targetScreenshot": "target-live-visual/dashboard-desktop.png",
+      "localScreenshot": "local-visual/dashboard-desktop.png",
+      "labels": [
+        {
+          "label": "Dashboard",
+          "present": true
+        }
+      ],
+      "shellAligned": true,
+      "dataPolicy": "TARGET LAYOUT / LOCAL CLEAN-ROOM DATA"
+    },
+    {
+      "id": "dashboard",
+      "localId": "dashboard",
+      "viewport": "narrow",
+      "targetScreenshot": "target-live-visual/dashboard-narrow.png",
+      "localScreenshot": "local-visual/dashboard-narrow.png",
+      "labels": [
+        {
+          "label": "Dashboard",
+          "present": true
+        }
+      ],
+      "shellAligned": true,
+      "dataPolicy": "TARGET LAYOUT / LOCAL CLEAN-ROOM DATA"
+    },
+    {
+      "id": "keepers",
+      "localId": "keepers-get-started",
+      "viewport": "desktop",
+      "targetScreenshot": "target-live-visual/keepers-desktop.png",
+      "localScreenshot": "local-visual/keepers-get-started-desktop.png",
+      "labels": [
+        {
+          "label": "Keepers",
+          "present": true
+        },
+        {
+          "label": "Get Started",
+          "present": true
+        },
+        {
+          "label": "Manage Vaults",
+          "present": true
+        },
+        {
+          "label": "Activity",
+          "present": true
+        }
+      ],
+      "shellAligned": true,
+      "dataPolicy": "TARGET LAYOUT / LOCAL CLEAN-ROOM DATA"
+    },
+    {
+      "id": "keepers",
+      "localId": "keepers-get-started",
+      "viewport": "narrow",
+      "targetScreenshot": "target-live-visual/keepers-narrow.png",
+      "localScreenshot": "local-visual/keepers-get-started-narrow.png",
+      "labels": [
+        {
+          "label": "Keepers",
+          "present": true
+        },
+        {
+          "label": "Get Started",
+          "present": true
+        },
+        {
+          "label": "Manage Vaults",
+          "present": true
+        },
+        {
+          "label": "Activity",
+          "present": true
+        }
+      ],
+      "shellAligned": true,
+      "dataPolicy": "TARGET LAYOUT / LOCAL CLEAN-ROOM DATA"
+    },
+    {
+      "id": "keepers-advanced",
+      "localId": "keepers-manage-vaults",
+      "viewport": "desktop",
+      "targetScreenshot": "target-live-visual/keepers-advanced-desktop.png",
+      "localScreenshot": "local-visual/keepers-manage-vaults-desktop.png",
+      "labels": [
+        {
+          "label": "Keepers",
+          "present": true
+        },
+        {
+          "label": "Manage Vaults",
+          "present": true
+        },
+        {
+          "label": "DEPOSIT",
+          "present": true
+        },
+        {
+          "label": "WITHDRAW",
+          "present": true
+        }
+      ],
+      "shellAligned": true,
+      "dataPolicy": "TARGET LAYOUT / LOCAL CLEAN-ROOM DATA"
+    },
+    {
+      "id": "keepers-advanced",
+      "localId": "keepers-manage-vaults",
+      "viewport": "narrow",
+      "targetScreenshot": "target-live-visual/keepers-advanced-narrow.png",
+      "localScreenshot": "local-visual/keepers-manage-vaults-narrow.png",
+      "labels": [
+        {
+          "label": "Keepers",
+          "present": true
+        },
+        {
+          "label": "Manage Vaults",
+          "present": true
+        },
+        {
+          "label": "DEPOSIT",
+          "present": true
+        },
+        {
+          "label": "WITHDRAW",
+          "present": true
+        }
+      ],
+      "shellAligned": true,
+      "dataPolicy": "TARGET LAYOUT / LOCAL CLEAN-ROOM DATA"
+    },
+    {
+      "id": "keepers-activity",
+      "localId": "keepers-activity",
+      "viewport": "desktop",
+      "targetScreenshot": "target-live-visual/keepers-activity-desktop.png",
+      "localScreenshot": "local-visual/keepers-activity-desktop.png",
+      "labels": [
+        {
+          "label": "Keepers",
+          "present": true
+        },
+        {
+          "label": "Activity",
+          "present": true
+        },
+        {
+          "label": "KEEPER",
+          "present": true
+        },
+        {
+          "label": "AMOUNT",
+          "present": true
+        }
+      ],
+      "shellAligned": true,
+      "dataPolicy": "TARGET LAYOUT / LOCAL CLEAN-ROOM DATA"
+    },
+    {
+      "id": "keepers-activity",
+      "localId": "keepers-activity",
+      "viewport": "narrow",
+      "targetScreenshot": "target-live-visual/keepers-activity-narrow.png",
+      "localScreenshot": "local-visual/keepers-activity-narrow.png",
+      "labels": [
+        {
+          "label": "Keepers",
+          "present": true
+        },
+        {
+          "label": "Activity",
+          "present": true
+        },
+        {
+          "label": "KEEPER",
+          "present": true
+        },
+        {
+          "label": "AMOUNT",
+          "present": true
+        }
+      ],
+      "shellAligned": true,
+      "dataPolicy": "TARGET LAYOUT / LOCAL CLEAN-ROOM DATA"
+    }
+  ],
+  "openVisualDifferences": [
+    "Brand wordmark and icons are original clean-room assets, not copied target assets.",
+    "Chart paths use local clean-room fixture data rather than target production series.",
+    "Connected wallet, modal, approval and post-signature states remain outside this public-disconnected capture."
+  ]
+}

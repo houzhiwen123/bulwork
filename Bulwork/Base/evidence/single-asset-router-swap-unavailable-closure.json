@@ -1,0 +1,40 @@
+{
+  "classification": "TARGET-CONFIRMED_AND_LOCAL-CLEANROOM",
+  "chainId": 8453,
+  "forkBlock": 54990962,
+  "target": {
+    "address": "0x8e868c1f8f82b84a6b0d19d235d50c47b253559f",
+    "runtimeCodehash": "0x33f265f8c51da59240326566d89a19548bf6ebeb9bb225cb1ab8079d701d71bf",
+    "error": "SwapUnavailable()",
+    "errorSelector": "0xc9f488c6"
+  },
+  "vectors": [
+    {
+      "entry": "depositUsd(address,address,uint256,uint256,uint256,bool)",
+      "selector": "0xce999bb0",
+      "healthCheck": true,
+      "strategyHealthy": false,
+      "vaultUsable": false,
+      "returndata": "0xc9f488c6",
+      "vaultCallReached": false,
+      "match": true
+    },
+    {
+      "entry": "redeemUsd(address,address,uint256,uint256,bool,bool)",
+      "selector": "0xbc944eae",
+      "runUpkeep": true,
+      "healthCheck": true,
+      "strategyHealthy": false,
+      "vaultUsable": false,
+      "returndata": "0xc9f488c6",
+      "vaultCallReached": false,
+      "match": true
+    }
+  ],
+  "localChange": {
+    "abiErrorDeclared": true,
+    "typedErrorUsed": true,
+    "callOrderChanged": false,
+    "successPathChanged": false
+  }
+}

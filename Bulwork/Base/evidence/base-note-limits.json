@@ -1,0 +1,1033 @@
+{
+  "chainId": 8453,
+  "router": "0x97c521d21468022e205d8a57b2fcaee33d6714d6",
+  "limits": [
+    {
+      "block": "71418971",
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "100000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "13872",
+        "underlyingAmtIntoPerpSr": "8134",
+        "underlyingAmtIntoPerpJr": "77993"
+      },
+      "out": [
+        "9748995005651116873",
+        "975908593408531"
+      ],
+      "minimum": [
+        "9700250030622861288",
+        "971029050441488"
+      ]
+    },
+    {
+      "block": "71419466",
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "100000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "17664",
+        "underlyingAmtIntoPerpSr": "10343",
+        "underlyingAmtIntoPerpJr": "71992"
+      },
+      "out": [
+        "12396709972179035666",
+        "900819451237665"
+      ],
+      "minimum": [
+        "12334726422318140487",
+        "896315353981476"
+      ]
+    },
+    {
+      "block": "71419463",
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "100000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "15769",
+        "underlyingAmtIntoPerpSr": "9238",
+        "underlyingAmtIntoPerpJr": "74992"
+      },
+      "out": [
+        "11072253241355295139",
+        "938357765914176"
+      ],
+      "minimum": [
+        "11016891975148518663",
+        "933665977084605"
+      ]
+    },
+    {
+      "block": "71419464",
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "100000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "13877",
+        "underlyingAmtIntoPerpSr": "8129",
+        "underlyingAmtIntoPerpJr": "77993"
+      },
+      "out": [
+        "9743002530053305564",
+        "975908593408531"
+      ],
+      "minimum": [
+        "9694287517403039036",
+        "971029050441488"
+      ]
+    },
+    {
+      "block": "71419531",
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "1000000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "138800",
+        "underlyingAmtIntoPerpSr": "81264",
+        "underlyingAmtIntoPerpJr": "779935"
+      },
+      "out": [
+        "97402333076207283821",
+        "9759066390713691"
+      ],
+      "minimum": [
+        "96915321410826247401",
+        "9710271058760122"
+      ]
+    },
+    {
+      "block": "71421702",
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "1750000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "264677",
+        "underlyingAmtIntoPerpSr": "155210",
+        "underlyingAmtIntoPerpJr": "1330113"
+      },
+      "out": [
+        "185699590563486167592",
+        "16636177214438814"
+      ],
+      "minimum": [
+        "184771092610668736754",
+        "16552996328366619"
+      ]
+    },
+    {
+      "block": "71421673",
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "225000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "38318",
+        "underlyingAmtIntoPerpSr": "22449",
+        "underlyingAmtIntoPerpJr": "164232"
+      },
+      "out": [
+        "26876860385673716516",
+        "2055505859327062"
+      ],
+      "minimum": [
+        "26742476083745347933",
+        "2045228330030426"
+      ]
+    },
+    {
+      "block": "71421702",
+      "order": {
+        "usdAmtIn": "100000000",
+        "underlyingAmtIn": "0",
+        "usdAmtToSwap": "87400369",
+        "underlyingAmtToSwap": "0",
+        "underlyingAmtIntoPerpSr": "16508",
+        "underlyingAmtIntoPerpJr": "178699"
+      },
+      "out": [
+        "19764037633081222707",
+        "2236553950288918"
+      ],
+      "minimum": [
+        "19665217444915816593",
+        "2225371180537473"
+      ]
+    },
+    {
+      "block": "71421671",
+      "order": {
+        "usdAmtIn": "17300000",
+        "underlyingAmtIn": "0",
+        "usdAmtToSwap": "14791636",
+        "underlyingAmtToSwap": "0",
+        "underlyingAmtIntoPerpSr": "3284",
+        "underlyingAmtIntoPerpJr": "29752"
+      },
+      "out": [
+        "3931685924728222814",
+        "372401420726883"
+      ],
+      "minimum": [
+        "3912027495104581699",
+        "370539413623248"
+      ]
+    },
+    {
+      "block": "71421702",
+      "order": {
+        "usdAmtIn": "4500000",
+        "underlyingAmtIn": "200000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "24387",
+        "underlyingAmtIntoPerpSr": "20182",
+        "underlyingAmtIntoPerpJr": "155430"
+      },
+      "out": [
+        "24163101766457200823",
+        "1945351230452358"
+      ],
+      "minimum": [
+        "24042286257624914818",
+        "1935624474300096"
+      ]
+    },
+    {
+      "block": "71419530",
+      "order": {
+        "usdAmtIn": "5000000",
+        "underlyingAmtIn": "0",
+        "usdAmtToSwap": "4117242",
+        "underlyingAmtToSwap": "0",
+        "underlyingAmtIntoPerpSr": "1154",
+        "underlyingAmtIntoPerpJr": "8038"
+      },
+      "out": [
+        "1382744749711672775",
+        "100577657806641"
+      ],
+      "minimum": [
+        "1375831025963114411",
+        "100074769517607"
+      ]
+    },
+    {
+      "block": "71419530",
+      "order": {
+        "usdAmtIn": "5000000",
+        "underlyingAmtIn": "100000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "6360",
+        "underlyingAmtIntoPerpSr": "10265",
+        "underlyingAmtIntoPerpJr": "83374"
+      },
+      "out": [
+        "12303218455222047253",
+        "1043239817261222"
+      ],
+      "minimum": [
+        "12241702362945937016",
+        "1038023618174915"
+      ]
+    },
+    {
+      "block": "71419506",
+      "order": {
+        "usdAmtIn": "50000000",
+        "underlyingAmtIn": "0",
+        "usdAmtToSwap": "42118044",
+        "underlyingAmtToSwap": "0",
+        "underlyingAmtIntoPerpSr": "10309",
+        "underlyingAmtIntoPerpJr": "83721"
+      },
+      "out": [
+        "12355957183611193435",
+        "1047581749017597"
+      ],
+      "minimum": [
+        "12294177397693137467",
+        "1042343840272509"
+      ]
+    },
+    {
+      "block": "71419506",
+      "order": {
+        "usdAmtIn": "50000000",
+        "underlyingAmtIn": "0",
+        "usdAmtToSwap": "43063878",
+        "underlyingAmtToSwap": "0",
+        "underlyingAmtIntoPerpSr": "9072",
+        "underlyingAmtIntoPerpJr": "87069"
+      },
+      "out": [
+        "10873285256245695694",
+        "1089474508268327"
+      ],
+      "minimum": [
+        "10818918829964467215",
+        "1084027135726985"
+      ]
+    },
+    {
+      "block": "71419506",
+      "order": {
+        "usdAmtIn": "50000000",
+        "underlyingAmtIn": "100000",
+        "usdAmtToSwap": "36853390",
+        "underlyingAmtToSwap": "0",
+        "underlyingAmtIntoPerpSr": "17201",
+        "underlyingAmtIntoPerpJr": "165075"
+      },
+      "out": [
+        "20616730971398026501",
+        "2065545767714923"
+      ],
+      "minimum": [
+        "20513647316541036368",
+        "2055218038876348"
+      ]
+    },
+    {
+      "block": "71421673",
+      "order": {
+        "usdAmtIn": "70700000",
+        "underlyingAmtIn": "41657",
+        "usdAmtToSwap": "56626306",
+        "underlyingAmtToSwap": "0",
+        "underlyingAmtIntoPerpSr": "18439",
+        "underlyingAmtIntoPerpJr": "149692"
+      },
+      "out": [
+        "22076247844772131877",
+        "1873541114215526"
+      ],
+      "minimum": [
+        "21965866605548271217",
+        "1864173408644448"
+      ]
+    },
+    {
+      "block": "71426065",
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "2100000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "370063",
+        "underlyingAmtIntoPerpSr": "216993",
+        "underlyingAmtIntoPerpJr": "1512944"
+      },
+      "out": [
+        "259852445336230416457",
+        "18864185068711339"
+      ],
+      "minimum": [
+        "258553183109549264374",
+        "18769864143367782"
+      ]
+    },
+    {
+      "block": "71426064",
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "335000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "52749",
+        "underlyingAmtIntoPerpSr": "30907",
+        "underlyingAmtIntoPerpJr": "251344"
+      },
+      "out": [
+        "37038593003073302545",
+        "3136193237256184"
+      ],
+      "minimum": [
+        "36853400038057936032",
+        "3120512271069903"
+      ]
+    },
+    {
+      "block": "71426069",
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "410000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "59390",
+        "underlyingAmtIntoPerpSr": "34800",
+        "underlyingAmtIntoPerpJr": "315810"
+      },
+      "out": [
+        "41702237400020979617",
+        "3940431878537949"
+      ],
+      "minimum": [
+        "41493726213020874718",
+        "3920729719145259"
+      ]
+    },
+    {
+      "block": "71426066",
+      "order": {
+        "usdAmtIn": "10000000",
+        "underlyingAmtIn": "1000000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "119274",
+        "underlyingAmtIntoPerpSr": "83003",
+        "underlyingAmtIntoPerpJr": "797723"
+      },
+      "out": [
+        "99438735373830294764",
+        "9950571105679068"
+      ],
+      "minimum": [
+        "98941541696961143290",
+        "9900818250150672"
+      ]
+    },
+    {
+      "block": "71426071",
+      "order": {
+        "usdAmtIn": "1000000000",
+        "underlyingAmtIn": "0",
+        "usdAmtToSwap": "842825184",
+        "underlyingAmtToSwap": "0",
+        "underlyingAmtIntoPerpSr": "205902",
+        "underlyingAmtIntoPerpJr": "1674907"
+      },
+      "out": [
+        "246547751808613316776",
+        "20881661267806123"
+      ],
+      "minimum": [
+        "245315013049570250192",
+        "20777252961467092"
+      ]
+    },
+    {
+      "block": "71426061",
+      "order": {
+        "usdAmtIn": "135000000",
+        "underlyingAmtIn": "0",
+        "usdAmtToSwap": "112913735",
+        "underlyingAmtToSwap": "0",
+        "underlyingAmtIntoPerpSr": "28909",
+        "underlyingAmtIntoPerpJr": "223074"
+      },
+      "out": [
+        "34644870729769833379",
+        "2783494808688057"
+      ],
+      "minimum": [
+        "34471646376120984212",
+        "2769577334644616"
+      ]
+    },
+    {
+      "block": "71426068",
+      "order": {
+        "usdAmtIn": "200000000",
+        "underlyingAmtIn": "0",
+        "usdAmtToSwap": "169798362",
+        "underlyingAmtToSwap": "0",
+        "underlyingAmtIntoPerpSr": "39534",
+        "underlyingAmtIntoPerpJr": "339394"
+      },
+      "out": [
+        "47374979775857673717",
+        "4234636416070162"
+      ],
+      "minimum": [
+        "47138104876978385348",
+        "4213463233989811"
+      ]
+    },
+    {
+      "block": "71426062",
+      "order": {
+        "usdAmtIn": "33000000",
+        "underlyingAmtIn": "100000",
+        "usdAmtToSwap": "21248404",
+        "underlyingAmtToSwap": "0",
+        "underlyingAmtIntoPerpSr": "15381",
+        "underlyingAmtIntoPerpJr": "132038"
+      },
+      "out": [
+        "18433819373574784364",
+        "1647644414773707"
+      ],
+      "minimum": [
+        "18341650276706910442",
+        "1639406192699838"
+      ]
+    },
+    {
+      "block": "71435397",
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "100000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "15751",
+        "underlyingAmtIntoPerpSr": "9240",
+        "underlyingAmtIntoPerpJr": "75009"
+      },
+      "out": [
+        "11067880268604801480",
+        "937614952807815"
+      ],
+      "minimum": [
+        "11012540867261777472",
+        "932926878043775"
+      ]
+    },
+    {
+      "block": "71435392",
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "25000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "3942",
+        "underlyingAmtIntoPerpSr": "2309",
+        "underlyingAmtIntoPerpJr": "18748"
+      },
+      "out": [
+        "2765496051317078891",
+        "234358331176149"
+      ],
+      "minimum": [
+        "2751668571060493496",
+        "233186539520268"
+      ]
+    },
+    {
+      "block": "71435392",
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "40000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "6308",
+        "underlyingAmtIntoPerpSr": "3695",
+        "underlyingAmtIntoPerpJr": "29996"
+      },
+      "out": [
+        "4425849712059221130",
+        "374960860513507"
+      ],
+      "minimum": [
+        "4403720463498925024",
+        "373086056210939"
+      ]
+    },
+    {
+      "block": "71435395",
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "50000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "7874",
+        "underlyingAmtIntoPerpSr": "4619",
+        "underlyingAmtIntoPerpJr": "37497"
+      },
+      "out": [
+        "5532596472275414140",
+        "468724018242908"
+      ],
+      "minimum": [
+        "5504933489914037069",
+        "466380398151693"
+      ]
+    },
+    {
+      "block": "71435395",
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "65000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "10237",
+        "underlyingAmtIntoPerpSr": "6005",
+        "underlyingAmtIntoPerpJr": "48758"
+      },
+      "out": [
+        "7192926406009774239",
+        "609485959418602"
+      ],
+      "minimum": [
+        "7156961773979725367",
+        "606438529621508"
+      ]
+    },
+    {
+      "block": "71435397",
+      "order": {
+        "usdAmtIn": "20000000",
+        "underlyingAmtIn": "0",
+        "usdAmtToSwap": "16853019",
+        "underlyingAmtToSwap": "0",
+        "underlyingAmtIntoPerpSr": "4121",
+        "underlyingAmtIntoPerpJr": "33450"
+      },
+      "out": [
+        "4936308141112246981",
+        "418136265610355"
+      ],
+      "minimum": [
+        "4911626600406685746",
+        "416045584282303"
+      ]
+    },
+    {
+      "block": "71436168",
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "34560",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "6106",
+        "underlyingAmtIntoPerpSr": "3574",
+        "underlyingAmtIntoPerpJr": "24879"
+      },
+      "out": [
+        "4280866679296530440",
+        "310997439520041"
+      ],
+      "minimum": [
+        "4259462345900047787",
+        "309442452322440"
+      ]
+    },
+    {
+      "block": "71436168",
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "48500",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "7650",
+        "underlyingAmtIntoPerpSr": "4479",
+        "underlyingAmtIntoPerpJr": "36370"
+      },
+      "out": [
+        "5364840580200606987",
+        "454636471924950"
+      ],
+      "minimum": [
+        "5338016377299603952",
+        "452363289565325"
+      ]
+    },
+    {
+      "block": "71436170",
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "56000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "8116",
+        "underlyingAmtIntoPerpSr": "4757",
+        "underlyingAmtIntoPerpJr": "43127"
+      },
+      "out": [
+        "5697946219570993441",
+        "539098970752737"
+      ],
+      "minimum": [
+        "5669456488473138473",
+        "536403475898973"
+      ]
+    },
+    {
+      "block": "71436170",
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "62500",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "10635",
+        "underlyingAmtIntoPerpSr": "6234",
+        "underlyingAmtIntoPerpJr": "45631"
+      },
+      "out": [
+        "7467338046560722711",
+        "570398800678232"
+      ],
+      "minimum": [
+        "7430001356327919097",
+        "567546806674840"
+      ]
+    },
+    {
+      "block": "71436172",
+      "order": {
+        "usdAmtIn": "24000000",
+        "underlyingAmtIn": "0",
+        "usdAmtToSwap": "20374229",
+        "underlyingAmtToSwap": "0",
+        "underlyingAmtIntoPerpSr": "4748",
+        "underlyingAmtIntoPerpJr": "40717"
+      },
+      "out": [
+        "5687166516392694516",
+        "508974047920578"
+      ],
+      "minimum": [
+        "5658730683810731043",
+        "506429177680975"
+      ]
+    },
+    {
+      "block": "71436172",
+      "order": {
+        "usdAmtIn": "6500000",
+        "underlyingAmtIn": "30100",
+        "usdAmtToSwap": "2972327",
+        "underlyingAmtToSwap": "0",
+        "underlyingAmtIntoPerpSr": "4614",
+        "underlyingAmtIntoPerpJr": "32117"
+      },
+      "out": [
+        "5526616206526355593",
+        "401473629961045"
+      ],
+      "minimum": [
+        "5498983125493723815",
+        "399466261811239"
+      ]
+    },
+    {
+      "block": "71437181",
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "52750",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "7984",
+        "underlyingAmtIntoPerpSr": "4679",
+        "underlyingAmtIntoPerpJr": "40086"
+      },
+      "out": [
+        "5604487193930945714",
+        "501086553966203"
+      ],
+      "minimum": [
+        "5576464757961290985",
+        "498581121196371"
+      ]
+    },
+    {
+      "block": "71437182",
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "91000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "14905",
+        "underlyingAmtIntoPerpSr": "8745",
+        "underlyingAmtIntoPerpJr": "67350"
+      },
+      "out": [
+        "10474774153100403014",
+        "841880976440141"
+      ],
+      "minimum": [
+        "10422400282334900998",
+        "837671571557940"
+      ]
+    },
+    {
+      "block": "71437184",
+      "order": {
+        "usdAmtIn": "48500000",
+        "underlyingAmtIn": "0",
+        "usdAmtToSwap": "40258962",
+        "underlyingAmtToSwap": "0",
+        "underlyingAmtIntoPerpSr": "10792",
+        "underlyingAmtIntoPerpJr": "78967"
+      },
+      "out": [
+        "12927108557623859245",
+        "987087795375455"
+      ],
+      "minimum": [
+        "12862473014835739948",
+        "982152356398577"
+      ]
+    },
+    {
+      "block": "71437185",
+      "order": {
+        "usdAmtIn": "8750000",
+        "underlyingAmtIn": "62800",
+        "usdAmtToSwap": "3406105",
+        "underlyingAmtToSwap": "0",
+        "underlyingAmtIntoPerpSr": "6998",
+        "underlyingAmtIntoPerpJr": "63396"
+      },
+      "out": [
+        "8382316898176042841",
+        "792457459639185"
+      ],
+      "minimum": [
+        "8340405313685162626",
+        "788495172340989"
+      ]
+    }
+  ],
+  "extra": [
+    {
+      "block": "71437181",
+      "input": {
+        "usd": "0",
+        "btc": "52750",
+        "bps": "7600"
+      },
+      "state": {
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117170043331293070960000",
+        "jrTvl": "379163307",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "price": "44841439628000000000000",
+        "srSupply": "6251022550421",
+        "srValue": "141956196",
+        "srVm": "0",
+        "jrSupply": "44937622348471",
+        "jrValue": "426618180",
+        "vm": "1332747648025688919",
+        "spot": "44829601037374247141200",
+        "ratio": "2847475019000000000",
+        "target": "1333333333000000000"
+      },
+      "quotes": {
+        "7980": "3575608",
+        "7983": "3576953",
+        "7984": "3577401"
+      },
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "52750",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "7984",
+        "underlyingAmtIntoPerpSr": "4679",
+        "underlyingAmtIntoPerpJr": "40086"
+      },
+      "expected": {
+        "usdVaultNotes": "5604487193930945714",
+        "jrVaultNotes": "501086553966203",
+        "refund": {
+          "underlyingAmt": "1",
+          "usdAmt": "4320",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "10",
+        "jrShare": "760031394703778176",
+        "targetSubDR": null,
+        "preSubDR": "1055419424491667968",
+        "postSubDR": "1055483804398853621"
+      },
+      "iterations": 1,
+      "firstMint": {
+        "srInput": "4679",
+        "jrInput": "40086",
+        "postVmDr": "999537289186412273",
+        "srRate": "901974544430854",
+        "consumedUsd": "3573081"
+      },
+      "holdout": true,
+      "series": "confirmation"
+    },
+    {
+      "block": "71437182",
+      "input": {
+        "usd": "0",
+        "btc": "91000",
+        "bps": "7400"
+      },
+      "state": {
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117170043331293070960000",
+        "jrTvl": "379163307",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "price": "44841439628000000000000",
+        "srSupply": "6251022550421",
+        "srValue": "141956196",
+        "srVm": "0",
+        "jrSupply": "44937622348471",
+        "jrValue": "426618180",
+        "vm": "1332747648025688919",
+        "spot": "44829601037374247141200",
+        "ratio": "2847475019000000000",
+        "target": "1333333333000000000"
+      },
+      "quotes": {
+        "14897": "6674676",
+        "14904": "6677814",
+        "14905": "6678263",
+        "14914": "6682297",
+        "14921": "6685435",
+        "14922": "6685884"
+      },
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "91000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "14905",
+        "underlyingAmtIntoPerpSr": "8745",
+        "underlyingAmtIntoPerpJr": "67350"
+      },
+      "expected": {
+        "usdVaultNotes": "10474774153100403014",
+        "jrVaultNotes": "841880976440141",
+        "refund": {
+          "underlyingAmt": "0",
+          "usdAmt": "319",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "0",
+        "jrShare": "740069477822022656",
+        "targetSubDR": null,
+        "preSubDR": "1055419424491667968",
+        "postSubDR": "1055521019231441140"
+      },
+      "iterations": 3,
+      "firstMint": {
+        "srInput": "8745",
+        "jrInput": "67332",
+        "postVmDr": "999521354984793390",
+        "srRate": "917908746049737",
+        "consumedUsd": "6677944"
+      },
+      "holdout": true,
+      "series": "confirmation"
+    },
+    {
+      "block": "71437184",
+      "input": {
+        "usd": "48500000",
+        "btc": "0",
+        "bps": "7300"
+      },
+      "state": {
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117170043331293070960000",
+        "jrTvl": "379163307",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "price": "44841439628000000000000",
+        "srSupply": "6251022550421",
+        "srValue": "141956196",
+        "srVm": "0",
+        "jrSupply": "44937622348471",
+        "jrValue": "426618180",
+        "vm": "1332747648025688919",
+        "spot": "44829601037374247141200",
+        "ratio": "2847475019000000000",
+        "target": "1333333333000000000"
+      },
+      "quotes": {
+        "40246121": "89730",
+        "40258962": "89759"
+      },
+      "order": {
+        "usdAmtIn": "48500000",
+        "underlyingAmtIn": "0",
+        "usdAmtToSwap": "40258962",
+        "underlyingAmtToSwap": "0",
+        "underlyingAmtIntoPerpSr": "10792",
+        "underlyingAmtIntoPerpJr": "78967"
+      },
+      "expected": {
+        "usdVaultNotes": "12927108557623859245",
+        "jrVaultNotes": "987087795375455",
+        "refund": {
+          "underlyingAmt": "0",
+          "usdAmt": "0",
+          "perpSrAmt": "47",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "0",
+        "jrShare": "730100756130072576",
+        "targetSubDR": null,
+        "preSubDR": "1055419424491667968",
+        "postSubDR": "1055534537186171249"
+      },
+      "iterations": 3,
+      "firstMint": {
+        "srInput": "10792",
+        "jrInput": "78937",
+        "postVmDr": "999514568683206022",
+        "srRate": "924695047637105",
+        "consumedUsd": "8241038"
+      },
+      "holdout": true,
+      "series": "confirmation"
+    },
+    {
+      "block": "71437185",
+      "input": {
+        "usd": "8750000",
+        "btc": "62800",
+        "bps": "7700"
+      },
+      "state": {
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117170043331293070960000",
+        "jrTvl": "379163307",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "price": "44841439628000000000000",
+        "srSupply": "6251022550421",
+        "srValue": "141956196",
+        "srVm": "0",
+        "jrSupply": "44937622348471",
+        "jrValue": "426618180",
+        "vm": "1332747648025688919",
+        "spot": "44829601037374247141200",
+        "ratio": "2847475019000000000",
+        "target": "1333333333000000000"
+      },
+      "quotes": {
+        "3400146": "7580",
+        "3406105": "7594"
+      },
+      "order": {
+        "usdAmtIn": "8750000",
+        "underlyingAmtIn": "62800",
+        "usdAmtToSwap": "3406105",
+        "underlyingAmtToSwap": "0",
+        "underlyingAmtIntoPerpSr": "6998",
+        "underlyingAmtIntoPerpJr": "63396"
+      },
+      "expected": {
+        "usdVaultNotes": "8382316898176042841",
+        "jrVaultNotes": "792457459639185",
+        "refund": {
+          "underlyingAmt": "0",
+          "usdAmt": "0",
+          "perpSrAmt": "3",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "0",
+        "jrShare": "770066241378818176",
+        "targetSubDR": null,
+        "preSubDR": "1055419424491667968",
+        "postSubDR": "1055524227080928597"
+      },
+      "iterations": 3,
+      "firstMint": {
+        "srInput": "6998",
+        "jrInput": "63381",
+        "postVmDr": "999523665510869308",
+        "srRate": "915598219973819",
+        "consumedUsd": "5343895"
+      },
+      "holdout": true,
+      "series": "confirmation"
+    }
+  ]
+}

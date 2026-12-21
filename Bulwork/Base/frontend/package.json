@@ -1,0 +1,42 @@
+{
+  "name": "factor-cleanroom-production-ui",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:walletconnect": "esbuild src/walletconnect-runtime.js --bundle --format=esm --platform=browser --target=es2022 --legal-comments=external --outfile=vendor/walletconnect-runtime.js",
+    "dev": "node server.mjs",
+    "fixtures": "node scripts/generate-quote-fixtures.mjs",
+    "target-observe": "node scripts/observe-target-public-routes.mjs",
+    "target-visual-capture": "node scripts/capture-target-visual-baseline.mjs",
+    "target-connected-data-observe": "node scripts/observe-target-connected-data.mjs",
+    "target-chart-analyze": "node scripts/analyze-target-chart-semantics.mjs",
+    "target-portfolio-analyze": "node scripts/analyze-target-natural-portfolio.mjs",
+    "target-partial-tranche-boundary": "node scripts/probe-target-partial-tranche-boundary.mjs",
+    "target-natural-actions": "node scripts/probe-target-natural-action-flows.mjs",
+    "natural-action-diff": "node scripts/build-natural-action-local-differential.mjs",
+    "inventory-check": "node scripts/fixed-term-inventory-regression.mjs",
+    "transaction-journal-check": "node scripts/transaction-journal-regression.mjs",
+    "visual-check": "node scripts/visual-parity-regression.mjs",
+    "browser-check": "node scripts/browser-regression.mjs",
+    "failure-check": "node scripts/failure-state-regression.mjs",
+    "route-check": "node scripts/public-route-regression.mjs",
+    "production-check": "node scripts/production-wallet-regression.mjs",
+    "walletconnect-browser-check": "node scripts/walletconnect-browser-regression.mjs",
+    "protocol-wallet-check": "node scripts/local-protocol-wallet-lifecycle.mjs",
+    "router-dex-check": "node scripts/local-router-dex-lifecycle.mjs",
+    "direct-vault-wallet-check": "node scripts/local-direct-vault-wallet-matrix.mjs",
+    "wallet-readiness-check": "npm run build:walletconnect && node tests/wallet-provider.mjs && node tests/walletconnect-runtime.mjs && npm run walletconnect-browser-check && node tests/wallet-acceptance.mjs",
+    "rc-manifest": "node scripts/build-release-candidate.mjs",
+    "rc-check": "node scripts/run-release-candidate.mjs",
+    "check": "node --check src/model.js && node --check src/chart-data.js && node --check src/transaction-journal.js && node --check src/wallet-acceptance.js && node --check src/wallet-provider.js && node --check src/walletconnect-runtime.js && node --check src/wallet.js && node --check src/app.js && node --check src/pair-panel.js && node --check src/base-pair.js && node --check runtime.mjs && node --check server.mjs && node --check inventory-checkpoint.mjs && node --check scripts/generate-quote-fixtures.mjs && node --check scripts/observe-target-public-routes.mjs && node --check scripts/capture-target-visual-baseline.mjs && node --check scripts/observe-target-connected-data.mjs && node --check scripts/observe-target-apy-rpc.mjs && node --check scripts/probe-target-apy-rounding.mjs && node --check scripts/probe-target-chart-formulas.mjs && node --check scripts/probe-target-range-boundaries.mjs && node --check scripts/scan-target-natural-portfolio.mjs && node --check scripts/observe-target-natural-portfolio.mjs && node --check scripts/analyze-target-chart-semantics.mjs && node --check scripts/analyze-target-natural-portfolio.mjs && node --check scripts/probe-target-partial-tranche-boundary.mjs && node --check scripts/probe-target-natural-action-flows.mjs && node --check scripts/build-natural-action-local-differential.mjs && node --check scripts/fixed-term-inventory-regression.mjs && node --check scripts/transaction-journal-regression.mjs && node --check scripts/visual-parity-regression.mjs && node --check scripts/browser-regression.mjs && node --check scripts/failure-state-regression.mjs && node --check scripts/public-route-regression.mjs && node --check scripts/production-wallet-regression.mjs && node --check scripts/walletconnect-browser-regression.mjs && node --check scripts/run-release-candidate.mjs && node --check scripts/local-protocol-wallet-lifecycle.mjs && node --check scripts/local-router-dex-lifecycle.mjs && node --check scripts/local-direct-vault-wallet-matrix.mjs && node --check scripts/build-release-candidate.mjs && node --check tests/wallet-acceptance.mjs && node --check tests/desktop-wallet-acceptance.mjs && node --check tests/wallet-provider.mjs && node --check tests/walletconnect-runtime.mjs && node --check tests/local-direct-vault-wallet-matrix-report.mjs && node tests/smoke.mjs && node tests/runtime.mjs && node tests/inventory-checkpoint.mjs && node tests/chart-data.mjs && node tests/transaction-journal.mjs && node tests/transactions.mjs && node tests/base-pair.mjs && node tests/base-execution.mjs && node tests/keeper-market.mjs && node tests/keeper-live.mjs && node tests/keeper-orders.mjs && node tests/keeper-p0.mjs && node tests/keeper-simulation.mjs && node tests/wallet-provider.mjs && node tests/walletconnect-runtime.mjs && node tests/wallet-acceptance.mjs && node tests/desktop-wallet-acceptance.mjs && node tests/fixtures.mjs && node tests/abi-lock.mjs && node tests/target-route-evidence.mjs && node tests/target-connected-data-evidence.mjs && node tests/target-metric-portfolio-evidence.mjs && node tests/target-natural-action-evidence.mjs && node tests/natural-action-differential.mjs && node tests/fixed-term-inventory-report.mjs && node tests/transaction-journal-report.mjs && node tests/browser-report.mjs && node tests/failure-report.mjs && node tests/public-route-report.mjs && node tests/visual-parity-report.mjs && node tests/production-wallet-report.mjs && node tests/local-protocol-wallet-lifecycle-report.mjs && node tests/local-router-dex-lifecycle-report.mjs && node tests/local-direct-vault-wallet-matrix-report.mjs && node tests/release-candidate.mjs"
+  },
+  "dependencies": {
+    "@noble/hashes": "1.7.0",
+    "@walletconnect/universal-provider": "2.26.1",
+    "qrcode-generator": "2.0.4"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

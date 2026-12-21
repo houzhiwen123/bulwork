@@ -1,0 +1,52 @@
+{
+  "chainId": 31337,
+  "classification": "LOCAL-CLEANROOM/BNB-DESIGN",
+  "deployment": {
+    "canonicalBalancer": "0x1149058B0e105250B6794f2fd7Cb04530Af52122",
+    "controller": "0x00490D1AE862AAa4a202AB920d709905738eA519",
+    "dexPool": "0x2a30B4E402a9F4Ea430a2BdF7f822635dfCc335b",
+    "dexStrategy": "0xCBCF3F98B8Db46A307031a985B5541f9E08a5C5a",
+    "feePolicy": "0xd740B8DB0f9eB73CD9D22f7b78D36439B9b701d1",
+    "firstBondJr": "0x801eA55226500767c17f2ECad781874D36c58f63",
+    "firstBondSr": "0xB3A67d91E4fc0f498AB220CE2dd33ef9c6fc9930",
+    "genesisSeeder": "0xf4464c454197b9B8D894E0d7928F4B29243c0316",
+    "inventory": "0x59e12df999B77599415308237e60a07e89642876",
+    "issuer": "0xa999Af8FC10d8392764630Da244306A2629f3932",
+    "jrVault": "0x6335066390B13fF33463010d95651F091FA6f6eE",
+    "manager": "0x0C7F7040BBfc098538fF17E05c1863f213d11978",
+    "pairRouter": "0xf757C3061436CBf27C391376C40A1e55e6614890",
+    "perpJr": "0x76E3BE981B98A2de7e83622a2E696C778ba98429",
+    "perpSr": "0x22fe506a68E8965F6e3f4FD9ff0F39d093a27B53",
+    "rolloverPlanGuard": "0x069f18E8C27A01E6a70d46Ee1C8F4657E20f09Ea",
+    "srVault": "0x0A0a92aEFB45C1578A6f9639b81406272057cE52",
+    "underlying": "0x6b182f1488E8EfEb2Eb298155ed5Bd7FF8A14042",
+    "underlyingOracle": "0x55EB3F05725579313D96873983F9d1b00196629c",
+    "underlyingRouter": "0x96F9b5372905A2B38789B095a19C42B3F2078F23",
+    "usd": "0x8839162925f57841cC9720586eF3245D36d32d0D",
+    "usdOracle": "0x09183Cc06796Ba9A76D06094FcbB5885B31ddCbF",
+    "usdRouter": "0x858Ae8CbFD7058732a2a4B36B29d2D5680f32019",
+    "usdVault": "0x28Be439dAad5EC89eD8bD759168D443a9EC733F4"
+  },
+  "dryRunTask": "controller_rebalance",
+  "idleAfterRebalance": true,
+  "productChecks": null,
+  "rpcFailovers": 1,
+  "submitted": [
+    {
+      "task": "controller_rebalance",
+      "txHash": "0xaa57587570477366cf965f53be388a7f2bc733ba557df95cc025296263f0cd38"
+    },
+    {
+      "task": "controller_upkeep",
+      "txHash": "0xf9dbf206532233bdef6ce23a797e60f7e3417d8bfe91068fe2e82336b96638e5"
+    },
+    {
+      "task": "controller_upkeep",
+      "txHash": "0xdc3a7cf19dbcc83a9b64abdfcc2e4d432d65c93da52b9e1e8cb73bb0e425b425"
+    },
+    {
+      "task": "controller_rollover",
+      "txHash": "0x30244b219f358a2cfea7f5e43c25c73f851440011e8b7ada8d95c06956cdfa39"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "classification": "TARGET-BEHAVIOR-CONFIRMED_SIGNATURE-NAME-UNKNOWN",
+  "versionLock": {
+    "chainId": 8453,
+    "blockNumber": 57015384,
+    "targetRouter": "0x97c521D21468022E205d8A57b2fcaeE33d6714d6",
+    "runtimeCodehash": "0x487610478a620be27092ff42bf2dea6bfc08275af635abdc27245329f9801218",
+    "selector": "0xb2a72016"
+  },
+  "entry": {
+    "calldataWords": 15,
+    "returnWords": 2,
+    "decodedLayoutConfirmed": true,
+    "originalSolidityName": "UNKNOWN",
+    "compatibilityFallback": true
+  },
+  "stateChangingUpkeep": {
+    "targetImplementationBehaviorConfirmed": true,
+    "naturalProductionReachability": "UNKNOWN",
+    "calls": 1,
+    "callOrder": [
+      "usdVault.upkeep",
+      "usdVault.redeem",
+      "underlyingVault.redeem",
+      "controller.flashRedeem2",
+      "strategy.trade"
+    ],
+    "returnedUsd": 420,
+    "returnedUnderlying": 20,
+    "targetLocalMatch": true,
+    "tolerance": 0,
+    "routerDust": 0
+  },
+  "publicSelectorSearch": {
+    "date": "2026-11-27",
+    "fourByteDirectoryResults": 0,
+    "openChainResult": null
+  },
+  "verification": {
+    "targetAndDifferential": "6/6",
+    "localPairRouter": "20/20",
+    "productionChange": false
+  }
+}

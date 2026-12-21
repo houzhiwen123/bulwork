@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 1,
+  "classification": "LOCAL-CLEANROOM/BNB-DESIGN",
+  "evidenceClass": "SYNTHETIC-LOCAL",
+  "purpose": "Repeatable real-browser read-only Vault quote and responsive-layout regression",
+  "browser": "HeadlessChrome/158.0.8127.0",
+  "abiLockSha256": "9f9fd1e96ba240c51d0dd584e98782476cb986df89413e647ae29029907c266f",
+  "quoteFixtureSha256": "6bf91853cf404e312b98f1790fd4ccad75b95d24643c8d83dfb76b71eb5cf25c",
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "screenshot": "browser-desktop.png",
+      "screenshotSha256": "22ed803d2373a93fb1bd92689765c6ecbe63b5813e7708a92ecdf4bede3cf3d9",
+      "scenarios": [
+        {
+          "id": "junior-underlying-limited",
+          "product": "junior",
+          "expectedLeg": "UNDERLYING",
+          "title": "junior · Factor Cleanroom",
+          "output": "0.001",
+          "note": "实际使用 0.001 cbBTC，并需要 0.001 Perp；Perp 上限 0.002；限制腿 UNDERLYING；余额 SUFFICIENT。",
+          "calldata": "0x33bce7f700000000000000000000000000000000000000000000000000000000000186a00000000000000000000000000000000000000000000000000000000000030d40",
+          "selector": "0x33bce7f7",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "documentWidth": 1425,
+          "horizontalOverflow": false,
+          "card": {
+            "left": 893,
+            "right": 1243,
+            "top": 196,
+            "bottom": 796,
+            "width": 350,
+            "height": 600
+          },
+          "amountInput": {
+            "left": 913,
+            "right": 1107.359375,
+            "top": 247,
+            "bottom": 301,
+            "width": 194.359375,
+            "height": 54
+          },
+          "perpInput": {
+            "left": 913,
+            "right": 1090.765625,
+            "top": 409,
+            "bottom": 463,
+            "width": 177.765625,
+            "height": 54
+          },
+          "controlsInsideViewport": true,
+          "safetyLabels": true,
+          "stableDomIds": true
+        },
+        {
+          "id": "senior-perp-limited",
+          "product": "senior",
+          "expectedLeg": "PERP",
+          "title": "senior · Factor Cleanroom",
+          "output": "0.001",
+          "note": "实际使用 0.001 cbBTC，并需要 0.001 Perp；Perp 上限 0.001；限制腿 PERP；余额 SUFFICIENT。",
+          "calldata": "0x33bce7f70000000000000000000000000000000000000000000000000000000000030d4000000000000000000000000000000000000000000000000000000000000186a0",
+          "selector": "0x33bce7f7",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "documentWidth": 1425,
+          "horizontalOverflow": false,
+          "card": {
+            "left": 893,
+            "right": 1243,
+            "top": 196,
+            "bottom": 796,
+            "width": 350,
+            "height": 600
+          },
+          "amountInput": {
+            "left": 913,
+            "right": 1107.359375,
+            "top": 247,
+            "bottom": 301,
+            "width": 194.359375,
+            "height": 54
+          },
+          "perpInput": {
+            "left": 913,
+            "right": 1087.46875,
+            "top": 409,
+            "bottom": 463,
+            "width": 174.46875,
+            "height": 54
+          },
+          "controlsInsideViewport": true,
+          "safetyLabels": true,
+          "stableDomIds": true
+        },
+        {
+          "id": "junior-zero-boundary",
+          "product": "junior",
+          "expectedLeg": "ZERO",
+          "title": "junior · Factor Cleanroom",
+          "output": "0",
+          "note": "实际使用 0 cbBTC，并需要 0 Perp；Perp 上限 0.001；限制腿 ZERO；余额 SUFFICIENT。",
+          "calldata": "0x33bce7f7000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000186a0",
+          "selector": "0x33bce7f7",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "documentWidth": 1425,
+          "horizontalOverflow": false,
+          "card": {
+            "left": 893,
+            "right": 1243,
+            "top": 196,
+            "bottom": 796,
+            "width": 350,
+            "height": 600
+          },
+          "amountInput": {
+            "left": 913,
+            "right": 1107.359375,
+            "top": 247,
+            "bottom": 301,
+            "width": 194.359375,
+            "height": 54
+          },
+          "perpInput": {
+            "left": 913,
+            "right": 1090.765625,
+            "top": 409,
+            "bottom": 463,
+            "width": 177.765625,
+            "height": 54
+          },
+          "controlsInsideViewport": true,
+          "safetyLabels": true,
+          "stableDomIds": true
+        }
+      ]
+    },
+    {
+      "name": "narrow",
+      "width": 390,
+      "height": 844,
+      "screenshot": "browser-narrow.png",
+      "screenshotSha256": "ce7abe4cabeb64bfa9de751a84fd920f3c9ece4188d1a41539e009f647d60477",
+      "scenarios": [
+        {
+          "id": "junior-underlying-limited",
+          "product": "junior",
+          "expectedLeg": "UNDERLYING",
+          "title": "junior · Factor Cleanroom",
+          "output": "0.001",
+          "note": "实际使用 0.001 cbBTC，并需要 0.001 Perp；Perp 上限 0.002；限制腿 UNDERLYING；余额 SUFFICIENT。",
+          "calldata": "0x33bce7f700000000000000000000000000000000000000000000000000000000000186a00000000000000000000000000000000000000000000000000000000000030d40",
+          "selector": "0x33bce7f7",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "documentWidth": 375,
+          "horizontalOverflow": false,
+          "card": {
+            "left": 20,
+            "right": 355,
+            "top": 178,
+            "bottom": 738,
+            "width": 335,
+            "height": 560
+          },
+          "amountInput": {
+            "left": 40,
+            "right": 219.359375,
+            "top": 229,
+            "bottom": 283,
+            "width": 179.359375,
+            "height": 54
+          },
+          "perpInput": {
+            "left": 40,
+            "right": 202.765625,
+            "top": 391,
+            "bottom": 445,
+            "width": 162.765625,
+            "height": 54
+          },
+          "controlsInsideViewport": true,
+          "safetyLabels": true,
+          "stableDomIds": true
+        },
+        {
+          "id": "senior-perp-limited",
+          "product": "senior",
+          "expectedLeg": "PERP",
+          "title": "senior · Factor Cleanroom",
+          "output": "0.001",
+          "note": "实际使用 0.001 cbBTC，并需要 0.001 Perp；Perp 上限 0.001；限制腿 PERP；余额 SUFFICIENT。",
+          "calldata": "0x33bce7f70000000000000000000000000000000000000000000000000000000000030d4000000000000000000000000000000000000000000000000000000000000186a0",
+          "selector": "0x33bce7f7",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "documentWidth": 375,
+          "horizontalOverflow": false,
+          "card": {
+            "left": 20,
+            "right": 355,
+            "top": 178,
+            "bottom": 738,
+            "width": 335,
+            "height": 560
+          },
+          "amountInput": {
+            "left": 40,
+            "right": 219.359375,
+            "top": 229,
+            "bottom": 283,
+            "width": 179.359375,
+            "height": 54
+          },
+          "perpInput": {
+            "left": 40,
+            "right": 199.46875,
+            "top": 391,
+            "bottom": 445,
+            "width": 159.46875,
+            "height": 54
+          },
+          "controlsInsideViewport": true,
+          "safetyLabels": true,
+          "stableDomIds": true
+        },
+        {
+          "id": "junior-zero-boundary",
+          "product": "junior",
+          "expectedLeg": "ZERO",
+          "title": "junior · Factor Cleanroom",
+          "output": "0",
+          "note": "实际使用 0 cbBTC，并需要 0 Perp；Perp 上限 0.001；限制腿 ZERO；余额 SUFFICIENT。",
+          "calldata": "0x33bce7f7000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000186a0",
+          "selector": "0x33bce7f7",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "documentWidth": 375,
+          "horizontalOverflow": false,
+          "card": {
+            "left": 20,
+            "right": 355,
+            "top": 178,
+            "bottom": 738,
+            "width": 335,
+            "height": 560
+          },
+          "amountInput": {
+            "left": 40,
+            "right": 219.359375,
+            "top": 229,
+            "bottom": 283,
+            "width": 179.359375,
+            "height": 54
+          },
+          "perpInput": {
+            "left": 40,
+            "right": 202.765625,
+            "top": 391,
+            "bottom": 445,
+            "width": 162.765625,
+            "height": 54
+          },
+          "controlsInsideViewport": true,
+          "safetyLabels": true,
+          "stableDomIds": true
+        }
+      ]
+    }
+  ]
+}

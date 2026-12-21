@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "classification": "LOCAL-CLEANROOM/READ-ONLY-RC",
+  "release": "frontend-read-only-rc1",
+  "repositoryHead": "cf3f53f58f29d7f795177fb31d852f6baaa6dd1f",
+  "worktreeState": "UNCOMMITTED-RESEARCH-CANDIDATE",
+  "observedThrough": "2026-11-19T14:20:00+08:00",
+  "implementedRoutes": [
+    "/",
+    "/junior",
+    "/senior",
+    "/portfolio",
+    "/dash",
+    "/keepers",
+    "/keepers/advanced",
+    "/keepers/activity"
+  ],
+  "transport": {
+    "endpoints": [
+      {
+        "method": "GET",
+        "path": "/api/config"
+      },
+      {
+        "method": "GET",
+        "path": "/api/runtime"
+      },
+      {
+        "method": "POST",
+        "path": "/api/quote"
+      }
+    ],
+    "rpcMethods": [
+      "eth_chainId",
+      "eth_blockNumber",
+      "eth_call"
+    ],
+    "loopbackOnly": true,
+    "signing": false,
+    "broadcast": false
+  },
+  "httpBoundary": {
+    "bind": "127.0.0.1",
+    "contentSecurityPolicy": "default-src 'self'; connect-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'",
+    "permissionsPolicy": "camera=(), geolocation=(), microphone=()",
+    "referrerPolicy": "no-referrer",
+    "xContentTypeOptions": "nosniff",
+    "xFrameOptions": "DENY",
+    "runtimePostStatus": 405,
+    "quoteGetStatus": 405
+  },
+  "capabilityAudit": [
+    {
+      "capability": "eth_sendTransaction",
+      "present": false
+    },
+    {
+      "capability": "eth_sendRawTransaction",
+      "present": false
+    },
+    {
+      "capability": "personal_sign",
+      "present": false
+    },
+    {
+      "capability": "eth_signTransaction",
+      "present": false
+    },
+    {
+      "capability": "wallet_requestPermissions",
+      "present": false
+    },
+    {
+      "capability": "wallet_switchEthereumChain",
+      "present": false
+    },
+    {
+      "capability": "window.ethereum",
+      "present": false
+    }
+  ],
+  "evidence": {
+    "quoteViewports": 2,
+    "quoteScenarios": 6,
+    "failureViewports": 2,
+    "failureStates": 10,
+    "routeViewports": 2,
+    "routeStates": 16,
+    "targetPublicRoutes": 4
+  },
+  "unknownStates": [
+    "Connected Portfolio balances and position layout",
+    "Connected Keeper deposit and withdrawal states",
+    "Keeper modal transaction steps after NEXT",
+    "Wallet-specific activity and capacity behavior"
+  ],
+  "sourceHashes": {
+    "abi/read-only-abi.lock.json": "b79b464211e1eb441d218d9a70c6c54bf4b48c9edca270c6fc46eeb1d11f1fb1",
+    "fixtures/local-browser-layout.json": "5afdc9cfcab63f1634b8203044a68301320a2e48d780af9e041716163ff6031d",
+    "fixtures/local-failure-state-matrix.json": "cd6b91de7b20a2ea84f48bb5fd6aea59c9030592f0e3aec8e2bb9573e5734c02",
+    "fixtures/local-public-route-matrix.json": "b9f30be6f8ad9209375e7d5bbbd2f078e1c1ad21a05a9c9b7621ae74c9f5b635",
+    "fixtures/local-vault-pair-quotes.json": "6bf91853cf404e312b98f1790fd4ccad75b95d24643c8d83dfb76b71eb5cf25c",
+    "fixtures/target-public-route-observations.json": "ee53036a2f2d4301ea621347d070adb81394b44d26b87bc120a38b751acbbef5",
+    "src/app.js": "ad13a5f55b3f81cde583d7319e63e48b2753c002cf7324fbde19c2b8743b17c4",
+    "src/model.js": "cb92d683be09add38461468f2d14b4ff7c1d1300a478b0d8b03b8b828baeb646",
+    "runtime.mjs": "f591813502e0d30f537b7e619bed3ab2f2e73dc1577c668a99b86852be81bb38",
+    "server.mjs": "8a73f866e52fcab93339d101d2dc69cbc5d31a434172b4430224af19e5a48577",
+    "styles.css": "393cd75e7c4b32e1a5503ee04b0042b61dc70c70d9aa08fb33c16996ddb4e57b",
+    "package.json": "ead938d19db049a105cfa2065d0221ed6787d53caa7894fd72c9a360e8733ba2",
+    "README.md": "2b2dd1777950d66f1e3ed078e2b5503a9d48d7542978117a2ea6b1253442f70a"
+  }
+}

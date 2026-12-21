@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "classification": "TARGET-BLACK-BOX/SYNTHETIC-PUBLIC-API-RESPONSES/READ-ONLY-FEEPOLICY/NO-SOURCE",
+  "observedAt": "2026-11-29T15:00:33.274Z",
+  "browser": "Chrome/158.0.8127.88",
+  "targetSystemRatio": "2847475019000000000",
+  "constraints": {
+    "sourceRead": false,
+    "bundleRead": false,
+    "walletUsed": false,
+    "signatureRequested": false,
+    "transactionBroadcast": false,
+    "serverStateMutation": false,
+    "responsesModifiedOnlyInsideLocalBrowser": true
+  },
+  "observations": [
+    {
+      "id": "positive-below-half",
+      "srReserveValue": "100000000",
+      "jrReserveValue": "299789900",
+      "targetFundingAmount": "23271",
+      "targetIsPerpSrPayer": false,
+      "rawPercent36525": 8.499732750000002,
+      "rawPercent365": 8.493915000000001,
+      "compoundedPercent36525": 8.870339159426187,
+      "compoundedPercent365": 8.864006276321224,
+      "compoundedFormatted36525": "8.87%",
+      "compoundedFormatted365": "8.86%",
+      "mathRound36525": "8.00%",
+      "mathRound365": "8.00%",
+      "observed": {
+        "current": "8.87%",
+        "sevenDay": "9.62%"
+      }
+    },
+    {
+      "id": "positive-above-half",
+      "srReserveValue": "100000000",
+      "jrReserveValue": "299790000",
+      "targetFundingAmount": "23272",
+      "targetIsPerpSrPayer": false,
+      "rawPercent36525": 8.500098000000001,
+      "rawPercent365": 8.49428,
+      "compoundedPercent36525": 8.870736716554916,
+      "compoundedPercent365": 8.86440353822675,
+      "compoundedFormatted36525": "8.87%",
+      "compoundedFormatted365": "8.86%",
+      "mathRound36525": "9.00%",
+      "mathRound365": "8.00%",
+      "observed": {
+        "current": "8.87%",
+        "sevenDay": "9.62%"
+      }
+    },
+    {
+      "id": "negative-beyond-half",
+      "srReserveValue": "100000000",
+      "jrReserveValue": "269705000",
+      "targetFundingAmount": "23272",
+      "targetIsPerpSrPayer": true,
+      "rawPercent36525": -8.500098000000001,
+      "rawPercent365": -8.49428,
+      "compoundedPercent36525": -8.149770183833693,
+      "compoundedPercent365": -8.14442556006485,
+      "compoundedFormatted36525": "-8.15%",
+      "compoundedFormatted365": "-8.14%",
+      "mathRound36525": "-9.00%",
+      "mathRound365": "-8.00%",
+      "observed": {
+        "current": "-8.15%",
+        "sevenDay": "9.62%"
+      }
+    },
+    {
+      "id": "negative-inside-half",
+      "srReserveValue": "100000000",
+      "jrReserveValue": "269706000",
+      "targetFundingAmount": "23270",
+      "targetIsPerpSrPayer": true,
+      "rawPercent36525": -8.499367499999998,
+      "rawPercent365": -8.493549999999999,
+      "compoundedPercent36525": -8.149099059276566,
+      "compoundedPercent365": -8.143754855844143,
+      "compoundedFormatted36525": "-8.15%",
+      "compoundedFormatted365": "-8.14%",
+      "mathRound36525": "-8.00%",
+      "mathRound365": "-8.00%",
+      "observed": {
+        "current": "-8.15%",
+        "sevenDay": "9.62%"
+      }
+    },
+    {
+      "id": "balanced-zero",
+      "srReserveValue": "100000000",
+      "jrReserveValue": "284747502",
+      "targetFundingAmount": "0",
+      "targetIsPerpSrPayer": false,
+      "rawPercent36525": 0,
+      "rawPercent365": 0,
+      "compoundedPercent36525": 0,
+      "compoundedPercent365": 0,
+      "compoundedFormatted36525": "0.00%",
+      "compoundedFormatted365": "0.00%",
+      "mathRound36525": "0.00%",
+      "mathRound365": "0.00%",
+      "observed": {
+        "current": "0.00%",
+        "sevenDay": "9.62%"
+      }
+    },
+    {
+      "id": "positive-whole-state",
+      "srReserveValue": "100000000",
+      "jrReserveValue": "300000000",
+      "targetFundingAmount": "23596",
+      "targetIsPerpSrPayer": false,
+      "rawPercent36525": 8.618439,
+      "rawPercent365": 8.612540000000001,
+      "compoundedPercent36525": 8.999621478951902,
+      "compoundedPercent365": 8.993192539360773,
+      "compoundedFormatted36525": "9.00%",
+      "compoundedFormatted365": "8.99%",
+      "mathRound36525": "9.00%",
+      "mathRound365": "9.00%",
+      "observed": {
+        "current": "9.00%",
+        "sevenDay": "9.62%"
+      }
+    },
+    {
+      "id": "negative-whole-state",
+      "srReserveValue": "100000000",
+      "jrReserveValue": "270000000",
+      "targetFundingAmount": "22815",
+      "targetIsPerpSrPayer": true,
+      "rawPercent36525": -8.333178749999998,
+      "rawPercent365": -8.327475,
+      "compoundedPercent36525": -7.996291044665749,
+      "compoundedPercent365": -7.991042634704404,
+      "compoundedFormatted36525": "-8.00%",
+      "compoundedFormatted365": "-7.99%",
+      "mathRound36525": "-8.00%",
+      "mathRound365": "-8.00%",
+      "observed": {
+        "current": "-8.00%",
+        "sevenDay": "9.62%"
+      }
+    }
+  ]
+}

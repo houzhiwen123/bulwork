@@ -1,0 +1,287 @@
+--- a/frontend/fixtures/production-release-candidate.json
++++ b/frontend/fixtures/production-release-candidate.json
+@@ -271,7 +271,7 @@
+     "src/app.js": "71ad15f276688020b6595c3cc2065c8c50e2cba77e3b7cd119b9059168cc2977",
+     "src/base-pair.js": "55be5b5bc0b2bad5c3158763564c8b66744e8e71a2826e4e1f2020f86a023309",
+     "src/base-settlement.js": "c4f3e84f12ccc2760ac0f462c57fba010f8c48acad03bf0668c550b408e989f4",
+-    "src/pair-panel.js": "c164200254938c18911318f94c91e6a1e735984b598cf2ad413e761d7b78cc0b",
++    "src/pair-panel.js": "dfec59fe1ad65e82b9afc160baf10d3e20585af478df514e9a94c065c4ca63b4",
+     "src/keeper-display.js": "8b7add998e4432f7766ee39df3ef62bbe7bfd8c5bf3129895852102fa38ff71c",
+     "src/keeper-live.js": "f4d02eb9bb7d33ea07bbeaa943479f5ce67ee22b25fee20cc48c9bb6f741609c",
+     "src/keeper-cost.js": "500530846de08d22cd51f05d8fafa81ee4ee8eb7db783f13e24d7e3b58f4c24f",
+--- a/frontend/src/pair-panel.js
++++ b/frontend/src/pair-panel.js
+@@ -54,7 +54,7 @@
+         ${form.basket.price===null ? '<p role="alert">BTC price unavailable. You can review separate withdrawals below. JR and SR conversion must wait for a fresh price. Check again before approving.</p>' : ""}
+         ${form.basket.choices.map(leg=>{
+           const sr=leg.product==="usd", name=sr?"USD":"JR";
+-          return leg.available ? `<p>${name} vault · ${units(leg.base,sr?6:8)} ${sr?"USDC":"cbBTC"} + ${units(leg.perp,8)} ${sr?"SR":"JR"} · ${units(leg.remaining,18)} notes left in this vault</p>
++          return leg.available ? `<p>${name} vault · ${units(leg.base,sr?6:8)} ${sr?"USDC":"cbBTC"} · ${leg.perp>0n ? '<strong role="alert">Unconverted · '+units(leg.perp,8)+(sr?" SR":" JR")+' · Settlement pending</strong>' : "No residual tokens"} · ${units(leg.remaining,18)} notes left in this vault</p>
+            <button data-action="pair-direct" data-key="${leg.product}" ${disabled}>REVIEW ${name} VAULT</button>` :
+            `<p role="alert">${name} vault · Could not verify an exit. No withdrawal submitted.</p>`;
+         }).join("")}</div>`:""}` : "";
+@@ -275,7 +275,7 @@
+             (form.deposit ? "" : " You can preview separate withdrawals now. JR and SR may need to be held.");
+         }
+         if (!form.deposit && action==="pair-quote" && /0x07380a2e|OpDisabled/i.test(detail)) {
+-          current.error="The protocol cannot convert all of these notes now. Try a smaller amount or preview separate withdrawals. You may receive SR and JR tokens.";
++          current.error="The protocol cannot convert all of these notes now. Preview separate withdrawals. A smaller conversion may round to zero. Do not accept a zero minimum. SR and JR may remain unconverted.";
+         }
+       }
+     } finally {
+--- /dev/null
++++ b/keeper/local_event.py
+@@ -0,0 +1,21 @@
++"""Extra attestation for the exact local BaseInventory versions emitting a final event."""
++from .settlement import INVENTORY_REDEEMED
++INVENTORY_SETTLED="0x9fa0324b812ba9336a97e6b13a30f3c2323c394845172d6deeede07a3b9a1fe1"
++
++def verify_inventory_event(receipt,inventory,side,nonce,amounts):
++    if side=="mint":
++        topic=INVENTORY_SETTLED
++        values=[amounts[k] for k in ("grossUsdc","netUsdc","underlyingSats")]
++    elif side=="redeem":
++        topic=INVENTORY_REDEEMED
++        values=[amounts[k] for k in ("underlyingSats","receivedUsdc")]
++    else:
++        raise ValueError("unknown fill side")
++    events=[e for e in receipt["logs"] if e["address"].lower()==inventory.lower()]
++    if len(events)!=1:
++        raise ValueError("missing or duplicate local inventory event")
++    event=events[0]
++    if (event.get("removed") or event["topics"]!=[topic,f"0x{nonce:064x}"] or
++        event["data"]!="0x"+"".join(f"{v:064x}" for v in values) or
++        any(event[k]!=receipt[k] for k in ("transactionHash","blockHash","blockNumber"))):
++        raise ValueError("local inventory nonce or amount mismatch")
+--- /dev/null
++++ b/local18/LocalExit.sol
+@@ -0,0 +1,229 @@
++// SPDX-License-Identifier: MIT
++pragma solidity 0.8.24;
++
++import {IERC20} from "@openzeppelin/contracts/token/ERC20/IERC20.sol";
++import {SafeERC20} from "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol";
++import {ReentrancyGuard} from "@openzeppelin/contracts/utils/ReentrancyGuard.sol";
++import {Math} from "@openzeppelin/contracts/utils/math/Math.sol";
++
++interface INotes is IERC20 {
++    function redeem(uint256 amt) external returns (uint256, uint256);
++}
++
++interface ILocalCtrl {
++    struct Tranche {
++        address token;
++        uint256 amount;
++    }
++
++    struct Basket {
++        uint256 amount;
++        Tranche[] tranches;
++    }
++
++    struct Fee {
++        uint256 total;
++        uint256 protocol;
++    }
++    function redeem2(uint256, uint256, uint256) external returns (Basket memory, Basket memory, Fee memory, Fee memory);
++    function userOpsPaused() external view returns (bool);
++    function systemOpsPaused() external view returns (bool);
++}
++
++interface IBondLocal {
++    function redeemMature(bytes32 id, bool sr, uint256 n) external returns (uint256);
++    function maturityDate(bytes32 id) external view returns (uint256);
++}
++
++/// Fixed to the R1/R2 mock deployments only. Not part of the protocol or its public routers.
++/// A separate optional pre-funded bid purchases the exact residual tokens, never protocol reserves.
++contract LocalExit is ReentrancyGuard {
++    using SafeERC20 for IERC20;
++    INotes constant U = INotes(0x5bD7187A61aBbFA0305a406721E20D2a2A5672fa);
++    INotes constant J = INotes(0x4aB56f1551cA5C363a46AFD6a1e078bD60Ab11A6);
++    IERC20 constant USD = IERC20(0x73e4Ea4161a844B8b857D9ffa8f8498324905121);
++    IERC20 constant BTC = IERC20(0x6b182f1488E8EfEb2Eb298155ed5Bd7FF8A14042);
++    IERC20 constant SR = IERC20(0x22fe506a68E8965F6e3f4FD9ff0F39d093a27B53);
++    IERC20 constant JR = IERC20(0x76E3BE981B98A2de7e83622a2E696C778ba98429);
++    IERC20 constant TJ = IERC20(0x801eA55226500767c17f2ECad781874D36c58f63);
++    ILocalCtrl constant C = ILocalCtrl(0x00490D1AE862AAa4a202AB920d709905738eA519);
++    IBondLocal constant M = IBondLocal(0x0C7F7040BBfc098538fF17E05c1863f213d11978);
++    bytes32 constant ID = 0x2c7a20f8df29c58c87cf1328c3b2c419278b76f01c272c809514560a046158df;
++
++    struct Bid {
++        address buyer;
++        address seller;
++        uint256 sr;
++        uint256 jr;
++        uint256 sats;
++        uint256 until;
++    }
++
++    struct Order {
++        uint256 usdNotes;
++        uint256 jrNotes;
++        uint256 minCash;
++        uint256 minSats;
++        uint256 until;
++    }
++
++    struct Output {
++        uint256 usd;
++        uint256 btc;
++        uint256 sr;
++        uint256 jr;
++    }
++    mapping(uint256 => Bid) public bids;
++    uint256 public serial;
++    error Invalid();
++    error Insufficient();
++    error WrongAsset();
++    event Funded(
++        uint256 indexed id,
++        address indexed buyer,
++        address indexed seller,
++        uint256 sr,
++        uint256 jr,
++        uint256 sats,
++        uint256 until
++    );
++    event Refunded(uint256 indexed id);
++    event Paid(address indexed seller, uint256 indexed id, uint256 usd, uint256 sats, uint256 lockedJr);
++
++    constructor() {
++        if (block.chainid != 31337) revert Invalid();
++    }
++    modifier allowed() {
++        if (block.chainid != 31337 || C.userOpsPaused() || C.systemOpsPaused()) revert Invalid();
++        _;
++    }
++
++    function _move(IERC20 t, address from, address to, uint256 n) private {
++        if (n == 0) return;
++        uint256 a = t.balanceOf(from);
++        uint256 b = t.balanceOf(to);
++        if (from == address(this)) t.safeTransfer(to, n);
++        else t.safeTransferFrom(from, to, n);
++        if (t.balanceOf(from) + n != a || t.balanceOf(to) != b + n) revert Insufficient();
++    }
++
++    function fund(address seller, uint256 sr, uint256 jr, uint256 sats, uint256 until)
++        external
++        nonReentrant
++        allowed
++        returns (uint256 id)
++    {
++        if (
++            seller == address(0) || seller == msg.sender || seller == address(this) || (sr == 0 && jr == 0) || sats == 0
++                || until <= block.timestamp || until > block.timestamp + 1 hours
++        ) revert Invalid();
++        _move(BTC, msg.sender, address(this), sats);
++        id = ++serial;
++        bids[id] = Bid(msg.sender, seller, sr, jr, sats, until);
++        emit Funded(id, msg.sender, seller, sr, jr, sats, until);
++    }
++
++    // Never lock refunds behind a pause.
++    function refund(uint256 id) external nonReentrant {
++        Bid memory b = bids[id];
++        if (msg.sender != b.buyer || block.timestamp <= b.until) revert Invalid();
++        delete bids[id];
++        _move(BTC, address(this), b.buyer, b.sats);
++        emit Refunded(id);
++    }
++
++    function _pull(INotes token, uint256 n, IERC20 asset, IERC20 perp) private returns (uint256 a, uint256 p) {
++        uint256 beforeN = token.balanceOf(address(this));
++        uint256 beforeA = asset.balanceOf(address(this));
++        uint256 beforeP = perp.balanceOf(address(this));
++        _move(IERC20(address(token)), msg.sender, address(this), n);
++        (a, p) = token.redeem(n);
++        if (
++            token.balanceOf(address(this)) != beforeN || asset.balanceOf(address(this)) != beforeA + a
++                || perp.balanceOf(address(this)) != beforeP + p
++        ) revert Insufficient();
++    }
++
++    function _split(Order calldata o) private returns (Output memory z) {
++        if (block.timestamp > o.until || o.usdNotes == 0 || o.jrNotes == 0 || o.minCash == 0 || o.minSats == 0) {
++            revert Invalid();
++        }
++        (z.usd, z.sr) = _pull(U, o.usdNotes, USD, SR);
++        (z.btc, z.jr) = _pull(J, o.jrNotes, BTC, JR);
++        if (z.usd < o.minCash) revert Insufficient();
++    }
++
++    /// Ceil the pro rata reserve value of each leg. This is NOT an external market price.
++    function floorSats(uint256 sr, uint256 jr) public view returns (uint256 floor) {
++        (bool ok, bytes memory blob) = address(C).staticcall(abi.encodeWithSignature("systemReserveState()"));
++        if (!ok || blob.length < 192) revert Invalid();
++        (uint256 ss, uint256 sv,, uint256 js, uint256 jv,) =
++            abi.decode(blob, (uint256, uint256, uint256, uint256, uint256, uint256));
++        if (sr > 0) {
++            if (sv == 0 || ss < sr) revert Invalid();
++            floor = Math.mulDiv(sr, sv, ss, Math.Rounding.Ceil);
++        }
++        if (jr > 0) {
++            if (jv == 0 || js < jr) revert Invalid();
++            floor += Math.mulDiv(jr, jv, js, Math.Rounding.Ceil);
++        }
++    }
++
++    function cashOut(Order calldata o, uint256 id) external nonReentrant allowed {
++        Bid memory b = bids[id];
++        if (b.seller != msg.sender || block.timestamp > b.until) revert Invalid();
++        delete bids[id];
++        Output memory z = _split(o);
++        if (z.jr != b.jr || z.sr != b.sr) revert WrongAsset();
++        if (b.sats < floorSats(z.sr, z.jr) || z.btc + b.sats < o.minSats) revert Insufficient();
++        _move(SR, address(this), b.buyer, z.sr);
++        _move(JR, address(this), b.buyer, z.jr);
++        _move(USD, address(this), msg.sender, z.usd);
++        _move(BTC, address(this), msg.sender, z.btc + b.sats);
++        emit Paid(msg.sender, id, z.usd, z.btc + b.sats, 0);
++    }
++
++    /// Explicit two-stage option for R1 crash inventory only. Unknown tranche sets revert.
++    function takeBasket(Order calldata o, uint256 minLocked, uint256 maxFeeWad) external nonReentrant allowed {
++        if (minLocked == 0 || maxFeeWad >= 1e18) revert Invalid();
++        Output memory z = _split(o);
++        if (z.sr != 0 || z.jr == 0) revert WrongAsset();
++        uint256 p = JR.balanceOf(address(this));
++        uint256 a = BTC.balanceOf(address(this));
++        uint256 t = TJ.balanceOf(address(this));
++        JR.forceApprove(address(C), z.jr);
++        (ILocalCtrl.Basket memory s, ILocalCtrl.Basket memory j,, ILocalCtrl.Fee memory fee) = C.redeem2(0, z.jr, 1);
++        JR.forceApprove(address(C), 0);
++        if (
++            fee.total > maxFeeWad || s.amount != 0 || s.tranches.length != 1 || s.tranches[0].amount != 0
++                || s.tranches[0].token != 0xB3A67d91E4fc0f498AB220CE2dd33ef9c6fc9930 || j.tranches.length != 1
++                || j.tranches[0].token != address(TJ)
++        ) revert WrongAsset();
++        uint256 locked = j.tranches[0].amount;
++        if (
++            locked < minLocked || z.btc + j.amount < o.minSats || p != JR.balanceOf(address(this)) + z.jr
++                || a + j.amount != BTC.balanceOf(address(this)) || t + locked != TJ.balanceOf(address(this))
++        ) revert Insufficient();
++        _move(TJ, address(this), msg.sender, locked);
++        _move(USD, address(this), msg.sender, z.usd);
++        _move(BTC, address(this), msg.sender, z.btc + j.amount);
++        emit Paid(msg.sender, 0, z.usd, z.btc + j.amount, locked);
++    }
++
++    function collectMature(uint256 n, uint256 minSats, uint256 until) external nonReentrant allowed {
++        if (n == 0 || minSats == 0 || block.timestamp < M.maturityDate(ID) || block.timestamp > until) {
++            revert Invalid();
++        }
++        uint256 t = TJ.balanceOf(address(this));
++        uint256 a = BTC.balanceOf(address(this));
++        _move(TJ, msg.sender, address(this), n);
++        TJ.forceApprove(address(M), n);
++        uint256 paid = M.redeemMature(ID, false, n);
++        TJ.forceApprove(address(M), 0);
++        if (paid < minSats || BTC.balanceOf(address(this)) != a + paid || TJ.balanceOf(address(this)) != t) {
++            revert Insufficient();
++        }
++        _move(BTC, address(this), msg.sender, paid);
++        emit Paid(msg.sender, 0, 0, paid, 0);
++    }
++}

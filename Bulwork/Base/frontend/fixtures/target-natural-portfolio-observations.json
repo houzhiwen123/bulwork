@@ -1,0 +1,1019 @@
+{
+  "schemaVersion": 1,
+  "classification": "TARGET-PUBLIC-LIVE/NATURAL-HOLDER/READ-ONLY/NO-SIGNATURE",
+  "observedAt": "2026-11-29T15:21:45.044Z",
+  "browser": "Chrome/158.0.8127.88",
+  "constraints": {
+    "naturalPublicAddresses": true,
+    "privateKeyUsed": false,
+    "signatureRequested": false,
+    "transactionBroadcast": false,
+    "storageMutation": false,
+    "targetSourceRead": false,
+    "targetBundleRead": false
+  },
+  "connect": {
+    "connectFound": false,
+    "walletFound": false,
+    "alreadyConnected": true
+  },
+  "observations": [
+    {
+      "id": "perp-holder",
+      "address": "0x5A42a1667D2e9656e364385fB1B982faD805cdCa",
+      "observation": {
+        "path": "/portfolio",
+        "bodyText": "Live on BASE Network\n(\njoin the telegram)\n 2·factor\n0X5A42...CDCA\nAsk Claude\nPortfolio\n$655.55\nTOTAL USD VALUE\n0.01095 BTC\nTOTAL BTC CLAIMS\n\tCLASS\tBALANCE\tBTC CLAIM\tUSD VALUE\n\n\tcbBTC-Jr\t85.24\t0.00089 BTC\t$53.33\n\n\tcbBTC-Sr\t80.80\t0.00140 BTC\t$84.08\nKeepers\n\nYour claim is valued in cbBTC. Withdraw it as a single asset, or split it across the keeper's two legs at the current ratio — shown under each keeper.\n\n\tKEEPER\tNOTES\tBTC CLAIM\tUSD VALUE\n\n\t\ncbBTC Senior Keeper\n46.00 USDC\n+ 62.43918 cbBTC-Sr\n\t108.32\t0.00185 BTC\t$110.98\n\n\t\ncbBTC Junior Keeper\n0.00000 cbBTC\n+ 650.77713 cbBTC-Jr\n\t0.01\t0.00680 BTC\t$407.16\nFixed-term Tranches\n\nThe table below displays maturing fixed-term tranches. They automatically mature into the underlying collateral over time. Fixed-term tranches typically only appear when you have used the advanced interface to redeem.\n\n\tCLASS\tMATURITY\tID\tBALANCE\tBTC CLAIM\tUSD VALUE\nNo fixed-term tranches",
+        "tables": [
+          [
+            [
+              "",
+              "CLASS",
+              "BALANCE",
+              "BTC CLAIM",
+              "USD VALUE",
+              "BTC Claim"
+            ],
+            [
+              "",
+              "cbBTC-Jr",
+              "85.24",
+              "0.00089 BTC",
+              "$53.33",
+              "0.00089 BTC"
+            ],
+            [
+              "",
+              "cbBTC-Sr",
+              "80.80",
+              "0.00140 BTC",
+              "$84.08",
+              "0.00140 BTC"
+            ]
+          ],
+          [
+            [
+              "",
+              "KEEPER",
+              "NOTES",
+              "BTC CLAIM",
+              "USD VALUE",
+              "BTC Claim"
+            ],
+            [
+              "",
+              "cbBTC Senior Keeper\n46.00 USDC\n+ 62.43918 cbBTC-Sr",
+              "108.32",
+              "0.00185 BTC",
+              "$110.98",
+              "0.00185 BTC"
+            ],
+            [
+              "",
+              "cbBTC Junior Keeper\n0.00000 cbBTC\n+ 650.77713 cbBTC-Jr",
+              "0.01",
+              "0.00680 BTC",
+              "$407.16",
+              "0.00680 BTC"
+            ]
+          ],
+          [
+            [
+              "",
+              "CLASS",
+              "MATURITY",
+              "ID",
+              "BALANCE",
+              "BTC CLAIM",
+              "USD VALUE",
+              "BTC Claim"
+            ]
+          ]
+        ],
+        "cards": [],
+        "labels": [
+          "(\njoin the telegram)",
+          "0X5A42...CDCA",
+          "Ask Claude",
+          "Portfolio",
+          "BTC",
+          "USD",
+          "Balance",
+          "CLASS",
+          "BALANCE",
+          "BTC CLAIM",
+          "USD VALUE",
+          "BTC Claim",
+          "Keepers",
+          "KEEPER",
+          "NOTES",
+          "BTC CLAIM",
+          "USD VALUE",
+          "BTC Claim",
+          "Fixed-term Tranches",
+          "CLASS",
+          "MATURITY",
+          "ID",
+          "BALANCE",
+          "BTC CLAIM",
+          "USD VALUE",
+          "BTC Claim"
+        ]
+      },
+      "screenshot": "target-natural-portfolio/perp-holder.png",
+      "screenshotSha256": "209ed2a2c7083cde9fc7ff40a4fa13376a041542ead6b4e0473ce1a1e7b2f4dd"
+    },
+    {
+      "id": "tranche-holder",
+      "address": "0xd7dAAA0648d72AFd2470e5B68B3Cf1c9Fd88c92b",
+      "observation": {
+        "path": "/portfolio",
+        "bodyText": "Live on BASE Network\n(\njoin the telegram)\n 2·factor\n0XD7DA...C92B\nAsk Claude\nPortfolio\n$84.59\nTOTAL USD VALUE\n0.00141 BTC\nTOTAL BTC CLAIMS\n\tCLASS\tBALANCE\tBTC CLAIM\tUSD VALUE\n\n\tcbBTC-Jr\t0.00\t-\t-\n\n\tcbBTC-Sr\t0.00\t-\t-\nKeepers\n\nYour claim is valued in cbBTC. Withdraw it as a single asset, or split it across the keeper's two legs at the current ratio — shown under each keeper.\n\n\tKEEPER\tNOTES\tBTC CLAIM\tUSD VALUE\n\n\t\ncbBTC Senior Keeper\n4.53 USDC\n+ 6.15190 cbBTC-Sr\n\t10.67\t0.00018 BTC\t$10.93\n\n\t\ncbBTC Junior Keeper\n0.00000 cbBTC\n+ 39.92879 cbBTC-Jr\n\t0.00\t0.00042 BTC\t$24.98\nFixed-term Tranches\nREDEEM FIXED TRANCHES\n\nThe table below displays maturing fixed-term tranches. They automatically mature into the underlying collateral over time. Fixed-term tranches typically only appear when you have used the advanced interface to redeem.\n\n\tCLASS\tMATURITY\tID\tBALANCE\tBTC CLAIM\tUSD VALUE\n\n\tcbBTC-Srt\tNow\t\ncbBTC-SR-0xb442\n\t0.00\t-\t-\n\n\tcbBTC-Jrt\tNow\t\ncbBTC-JR-0x43a0\n\t0.03\t-\t-\n\n\tcbBTC-Jrt\tNow\t\ncbBTC-JR-0x083e\n\t0.01\t-\t-\n\n\tcbBTC-Jrt\tNow\t\ncbBTC-JR-0xb557\n\t70.81\t0.00081 BTC\t$48.67",
+        "tables": [
+          [
+            [
+              "",
+              "CLASS",
+              "BALANCE",
+              "BTC CLAIM",
+              "USD VALUE",
+              "BTC Claim"
+            ],
+            [
+              "",
+              "cbBTC-Jr",
+              "0.00",
+              "-",
+              "-",
+              "0.00000 BTC"
+            ],
+            [
+              "",
+              "cbBTC-Sr",
+              "0.00",
+              "-",
+              "-",
+              "0.00000 BTC"
+            ]
+          ],
+          [
+            [
+              "",
+              "KEEPER",
+              "NOTES",
+              "BTC CLAIM",
+              "USD VALUE",
+              "BTC Claim"
+            ],
+            [
+              "",
+              "cbBTC Senior Keeper\n4.53 USDC\n+ 6.15190 cbBTC-Sr",
+              "10.67",
+              "0.00018 BTC",
+              "$10.93",
+              "0.00018 BTC"
+            ],
+            [
+              "",
+              "cbBTC Junior Keeper\n0.00000 cbBTC\n+ 39.92879 cbBTC-Jr",
+              "0.00",
+              "0.00042 BTC",
+              "$24.98",
+              "0.00042 BTC"
+            ]
+          ],
+          [
+            [
+              "",
+              "CLASS",
+              "MATURITY",
+              "ID",
+              "BALANCE",
+              "BTC CLAIM",
+              "USD VALUE",
+              "BTC Claim"
+            ],
+            [
+              "",
+              "cbBTC-Srt",
+              "Now",
+              "cbBTC-SR-0xb442",
+              "0.00",
+              "-",
+              "-",
+              "0.00000 BTC"
+            ],
+            [
+              "",
+              "cbBTC-Jrt",
+              "Now",
+              "cbBTC-JR-0x43a0",
+              "0.03",
+              "-",
+              "-",
+              "0.00000 BTC"
+            ],
+            [
+              "",
+              "cbBTC-Jrt",
+              "Now",
+              "cbBTC-JR-0x083e",
+              "0.01",
+              "-",
+              "-",
+              "0.00000 BTC"
+            ],
+            [
+              "",
+              "cbBTC-Jrt",
+              "Now",
+              "cbBTC-JR-0xb557",
+              "70.81",
+              "0.00081 BTC",
+              "$48.67",
+              "0.00081 BTC"
+            ]
+          ]
+        ],
+        "cards": [],
+        "labels": [
+          "(\njoin the telegram)",
+          "0XD7DA...C92B",
+          "Ask Claude",
+          "Portfolio",
+          "BTC",
+          "USD",
+          "Balance",
+          "CLASS",
+          "BALANCE",
+          "BTC CLAIM",
+          "USD VALUE",
+          "BTC Claim",
+          "Keepers",
+          "KEEPER",
+          "NOTES",
+          "BTC CLAIM",
+          "USD VALUE",
+          "BTC Claim",
+          "Fixed-term Tranches",
+          "REDEEM FIXED TRANCHES",
+          "CLASS",
+          "MATURITY",
+          "ID",
+          "BALANCE",
+          "BTC CLAIM",
+          "USD VALUE",
+          "BTC Claim",
+          "cbBTC-Srt",
+          "cbBTC-SR-0xb442",
+          "cbBTC-Jrt",
+          "cbBTC-JR-0x43a0",
+          "cbBTC-Jrt",
+          "cbBTC-JR-0x083e",
+          "cbBTC-Jrt",
+          "cbBTC-JR-0xb557"
+        ]
+      },
+      "screenshot": "target-natural-portfolio/tranche-holder.png",
+      "screenshotSha256": "52a0290ae2c13211de586983adafd0ccb05c102cd37483831d3b886d13ce3da6"
+    }
+  ],
+  "providerCalls": [
+    {
+      "method": "eth_accounts",
+      "parameterCount": 0
+    },
+    {
+      "method": "eth_accounts",
+      "parameterCount": 0
+    },
+    {
+      "method": "eth_chainId",
+      "parameterCount": 0
+    },
+    {
+      "method": "eth_accounts",
+      "parameterCount": 0
+    },
+    {
+      "method": "eth_accounts",
+      "parameterCount": 0
+    },
+    {
+      "method": "eth_chainId",
+      "parameterCount": 0
+    },
+    {
+      "method": "eth_chainId",
+      "parameterCount": 0
+    },
+    {
+      "method": "eth_accounts",
+      "parameterCount": 0
+    }
+  ],
+  "publicBefore": {
+    "observedAt": "2026-11-29T15:21:34.842Z",
+    "tokens": {
+      "perpJr": {
+        "totalSupply": "34171518437061",
+        "reserveValue": "357150648",
+        "underlyingBalance": "265731591",
+        "pricePerShare": "10451705523645",
+        "volatilityMultiplier": "1333333333333333333",
+        "underlyingPrice": "58345601603980000000000"
+      },
+      "perpSr": {
+        "totalSupply": "6848196748577",
+        "reserveValue": "119050216",
+        "underlyingBalance": "0",
+        "pricePerShare": "17384169931265",
+        "volatilityMultiplier": "0",
+        "underlyingPrice": "58345601603980000000000"
+      }
+    },
+    "bonds": [
+      {
+        "id": "0x92dc0f117985844636891d18a744494f48c02e2e866f5d95034d501f1037a8c0",
+        "maturityDate": "1798138800",
+        "isMature": false,
+        "openPrice": "60354514929670000000000",
+        "closePrice": null,
+        "srTrancheRatio": "500000000000000000",
+        "srClaim": "0",
+        "jrClaim": "0",
+        "srSupply": "686275255671",
+        "jrSupply": "686275255674",
+        "underlyingBalance": "22741472",
+        "seniorTranche": {
+          "id": "0xe5c69df3973d3dc79f5a87f556721b66f68d7706",
+          "symbol": "cbBTC-SR-0xa8c0",
+          "name": "Coinbase Wrapped BTC Senior 1798138800 0xa8c0"
+        },
+        "juniorTranche": {
+          "id": "0x514f904df004aa0799a838a88a3eb8fe0f0fd185",
+          "symbol": "cbBTC-JR-0xa8c0",
+          "name": "Coinbase Wrapped BTC Junior 1798138800 0xa8c0"
+        }
+      },
+      {
+        "id": "0x6f684a033f0ace68335d6e23e0b315c02b1f8b8ab61ca0e7423997f3800b81b1",
+        "maturityDate": "1797534000",
+        "isMature": false,
+        "openPrice": "62972603961500000000000",
+        "closePrice": null,
+        "srTrancheRatio": "500000000000000000",
+        "srClaim": "0",
+        "jrClaim": "0",
+        "srSupply": "3392619736239",
+        "jrSupply": "3392619736240",
+        "underlyingBalance": "107749070",
+        "seniorTranche": {
+          "id": "0x2bfb76801369a2f639ad231e5a3d2074ddf095d1",
+          "symbol": "cbBTC-SR-0x81b1",
+          "name": "Coinbase Wrapped BTC Senior 1797534000 0x81b1"
+        },
+        "juniorTranche": {
+          "id": "0x00d0a111729d1ec8e401ea6965963b602ec2f159",
+          "symbol": "cbBTC-JR-0x81b1",
+          "name": "Coinbase Wrapped BTC Junior 1797534000 0x81b1"
+        }
+      },
+      {
+        "id": "0xbc28dcade84b4673c073efff982231f5feaca81104cb35dd6ab1ca89d995de9a",
+        "maturityDate": "1796929200",
+        "isMature": false,
+        "openPrice": "71698096869210000000000",
+        "closePrice": null,
+        "srTrancheRatio": "500000000000000000",
+        "srClaim": "0",
+        "jrClaim": "0",
+        "srSupply": "2867161149089",
+        "jrSupply": "2867161149093",
+        "underlyingBalance": "79978731",
+        "seniorTranche": {
+          "id": "0x0af82a3839bfad7248643e1d0c8164c949ae44fc",
+          "symbol": "cbBTC-SR-0xde9a",
+          "name": "Coinbase Wrapped BTC Senior 1796929200 0xde9a"
+        },
+        "juniorTranche": {
+          "id": "0x4f74f96b83d515ddf896d9727c9c1351b9e7f117",
+          "symbol": "cbBTC-JR-0xde9a",
+          "name": "Coinbase Wrapped BTC Junior 1796929200 0xde9a"
+        }
+      },
+      {
+        "id": "0x93dcba573477147233c33c344a994ff99eedbe3ac9c31c2c5198f72add177ca8",
+        "maturityDate": "1796324400",
+        "isMature": false,
+        "openPrice": "75941640373000000000000",
+        "closePrice": null,
+        "srTrancheRatio": "500000000000000000",
+        "srClaim": "0",
+        "jrClaim": "0",
+        "srSupply": "0",
+        "jrSupply": "0",
+        "underlyingBalance": "0",
+        "seniorTranche": {
+          "id": "0x2b97045571ec78ae1010df47b3e275ecdae53300",
+          "symbol": "cbBTC-SR-0x7ca8",
+          "name": "Coinbase Wrapped BTC Senior 1796324400 0x7ca8"
+        },
+        "juniorTranche": {
+          "id": "0x0bc26651b2fbc4230f5c34a9ed186c28aea48414",
+          "symbol": "cbBTC-JR-0x7ca8",
+          "name": "Coinbase Wrapped BTC Junior 1796324400 0x7ca8"
+        }
+      },
+      {
+        "id": "0x342b85e9d38918a8718c6ea642ea0df75e75c938bc45a6efde8c1dbaa3ef108d",
+        "maturityDate": "1795719600",
+        "isMature": true,
+        "openPrice": "80733507551340000000000",
+        "closePrice": "60354514929670000000000",
+        "srTrancheRatio": "500000000000000000",
+        "srClaim": "0",
+        "jrClaim": "0",
+        "srSupply": "0",
+        "jrSupply": "0",
+        "underlyingBalance": "0",
+        "seniorTranche": {
+          "id": "0x15a5ff3b2d9c05301f31daf788aa72380ba34a68",
+          "symbol": "cbBTC-SR-0x108d",
+          "name": "Coinbase Wrapped BTC Senior 1795719600 0x108d"
+        },
+        "juniorTranche": {
+          "id": "0x73d500c3fe50c320b6e0db0db3c34ff9a2af3582",
+          "symbol": "cbBTC-JR-0x108d",
+          "name": "Coinbase Wrapped BTC Junior 1795719600 0x108d"
+        }
+      },
+      {
+        "id": "0x845535d5c774b4204fe67ddcdd33292c39defdaa7092f1d562bdb50a3b102963",
+        "maturityDate": "1795114800",
+        "isMature": true,
+        "openPrice": "81145332071360000000000",
+        "closePrice": "62972603961500000000000",
+        "srTrancheRatio": "500000000000000000",
+        "srClaim": "0",
+        "jrClaim": "0",
+        "srSupply": "0",
+        "jrSupply": "0",
+        "underlyingBalance": "0",
+        "seniorTranche": {
+          "id": "0x7c82fd6dca95554b8ad5b3207ea5aeb6028cf91b",
+          "symbol": "cbBTC-SR-0x2963",
+          "name": "Coinbase Wrapped BTC Senior 1795114800 0x2963"
+        },
+        "juniorTranche": {
+          "id": "0xf012e0fc76306ae1374b577483cf6b79de8cf9b1",
+          "symbol": "cbBTC-JR-0x2963",
+          "name": "Coinbase Wrapped BTC Junior 1795114800 0x2963"
+        }
+      },
+      {
+        "id": "0x72b690a18bb8c7b31702dbfa82d4ad74ca207bd7e71cd58992753279b4e4b22f",
+        "maturityDate": "1794510000",
+        "isMature": true,
+        "openPrice": "82280985417070000000000",
+        "closePrice": "71698096869210000000000",
+        "srTrancheRatio": "500000000000000000",
+        "srClaim": "0",
+        "jrClaim": "0",
+        "srSupply": "0",
+        "jrSupply": "0",
+        "underlyingBalance": "0",
+        "seniorTranche": {
+          "id": "0x54ee27491142f7dc1bdfb5e1a04db0070408beec",
+          "symbol": "cbBTC-SR-0xb22f",
+          "name": "Coinbase Wrapped BTC Senior 1794510000 0xb22f"
+        },
+        "juniorTranche": {
+          "id": "0x8628e0725d90514193f8a4d34ce25803697b9fc9",
+          "symbol": "cbBTC-JR-0xb22f",
+          "name": "Coinbase Wrapped BTC Junior 1794510000 0xb22f"
+        }
+      },
+      {
+        "id": "0x84f60d0dc3828f212a6e6c487e97a7104612f745432c8e13e5afceab4b7322f2",
+        "maturityDate": "1793905200",
+        "isMature": true,
+        "openPrice": "81455750475980000000000",
+        "closePrice": "75941640373000000000000",
+        "srTrancheRatio": "500000000000000000",
+        "srClaim": "0",
+        "jrClaim": "0",
+        "srSupply": "0",
+        "jrSupply": "0",
+        "underlyingBalance": "0",
+        "seniorTranche": {
+          "id": "0xa8ca376ff951c82aea30b34016da6224be04c17e",
+          "symbol": "cbBTC-SR-0x22f2",
+          "name": "Coinbase Wrapped BTC Senior 1793905200 0x22f2"
+        },
+        "juniorTranche": {
+          "id": "0x22c3e105173d2c33142b25d9f6d3de5cd2582af7",
+          "symbol": "cbBTC-JR-0x22f2",
+          "name": "Coinbase Wrapped BTC Junior 1793905200 0x22f2"
+        }
+      },
+      {
+        "id": "0x1938afac2e6a27a44ac44d3ec63bb82017389b27cb3e837df3b1784df0a05b7d",
+        "maturityDate": "1793300400",
+        "isMature": true,
+        "openPrice": "84902577086010000000000",
+        "closePrice": "80733507551340000000000",
+        "srTrancheRatio": "500000000000000000",
+        "srClaim": "0",
+        "jrClaim": "0",
+        "srSupply": "0",
+        "jrSupply": "0",
+        "underlyingBalance": "0",
+        "seniorTranche": {
+          "id": "0x3a4c5cdb25636a440d74dd086557ced2354a457c",
+          "symbol": "cbBTC-SR-0x5b7d",
+          "name": "Coinbase Wrapped BTC Senior 1793300400 0x5b7d"
+        },
+        "juniorTranche": {
+          "id": "0x077936685e1daf5a3f39967de8f26727a536d0c7",
+          "symbol": "cbBTC-JR-0x5b7d",
+          "name": "Coinbase Wrapped BTC Junior 1793300400 0x5b7d"
+        }
+      },
+      {
+        "id": "0xd6f5d200f9b26fb7163b213bf6208531e2371eedea92e86d9352fe2677a1b557",
+        "maturityDate": "1792695600",
+        "isMature": true,
+        "openPrice": "84015086985250000000000",
+        "closePrice": "81145332071360000000000",
+        "srTrancheRatio": "500000000000000000",
+        "srClaim": "0",
+        "jrClaim": "81307",
+        "srSupply": "0",
+        "jrSupply": "7081492348",
+        "underlyingBalance": "0",
+        "seniorTranche": {
+          "id": "0xf96a2dcc76431591d50a5076e0af72c86d813563",
+          "symbol": "cbBTC-SR-0xb557",
+          "name": "Coinbase Wrapped BTC Senior 1792695600 0xb557"
+        },
+        "juniorTranche": {
+          "id": "0x1cc60029d6ef7f87ef77cd515267528c562d2b9e",
+          "symbol": "cbBTC-JR-0xb557",
+          "name": "Coinbase Wrapped BTC Junior 1792695600 0xb557"
+        }
+      },
+      {
+        "id": "0x99b002e0352764e6cf90c1cf3d59ef9c8556b167ade6b087fe839ea1c3810832",
+        "maturityDate": "1792695600",
+        "isMature": false,
+        "openPrice": "85039651613370000000000",
+        "closePrice": null,
+        "srTrancheRatio": "500000000000000000",
+        "srClaim": null,
+        "jrClaim": null,
+        "srSupply": "0",
+        "jrSupply": "0",
+        "underlyingBalance": "0",
+        "seniorTranche": {
+          "id": "0xd2e70828bd5cb3c55cb166d1a4e946320ffca32e",
+          "symbol": "cbBTC-SR-0x0832",
+          "name": "Coinbase Wrapped BTC Senior 1792695600 0x0832"
+        },
+        "juniorTranche": {
+          "id": "0x3498ba51fe31d9f67cc507c0d5982402557cff10",
+          "symbol": "cbBTC-JR-0x0832",
+          "name": "Coinbase Wrapped BTC Junior 1792695600 0x0832"
+        }
+      },
+      {
+        "id": "0xfb1228b03f0161a16052ec43817ee64535977a9fc964461e2fa0021328bbb442",
+        "maturityDate": "1792090800",
+        "isMature": false,
+        "openPrice": "84247712045150000000000",
+        "closePrice": null,
+        "srTrancheRatio": "500000000000000000",
+        "srClaim": "0",
+        "jrClaim": "0",
+        "srSupply": "2252837",
+        "jrSupply": "2252837",
+        "underlyingBalance": "54",
+        "seniorTranche": {
+          "id": "0x8eb9d18a2f4e9009a9bf6c8f8842196f6a04fd71",
+          "symbol": "cbBTC-SR-0xb442",
+          "name": "Coinbase Wrapped BTC Senior 1792090800 0xb442"
+        },
+        "juniorTranche": {
+          "id": "0x59becdd7a21d5ac7cd8888f52e611043421e86db",
+          "symbol": "cbBTC-JR-0xb442",
+          "name": "Coinbase Wrapped BTC Junior 1792090800 0xb442"
+        }
+      },
+      {
+        "id": "0xb6bff824c96fff3c6ebff9a2a17fbcb0f9c5ee9d458333ed2c1bffd1cdc4083e",
+        "maturityDate": "1792090800",
+        "isMature": false,
+        "openPrice": "76507970021290000000000",
+        "closePrice": null,
+        "srTrancheRatio": "500000000000000000",
+        "srClaim": "0",
+        "jrClaim": "0",
+        "srSupply": "1006081",
+        "jrSupply": "1006082",
+        "underlyingBalance": "27",
+        "seniorTranche": {
+          "id": "0x36cf585918b8524d304bc19f639416518adabe46",
+          "symbol": "cbBTC-SR-0x083e",
+          "name": "Coinbase Wrapped BTC Senior 1792090800 0x083e"
+        },
+        "juniorTranche": {
+          "id": "0xe37e4b7cd75cdb9fac3ea2723690665ea259494c",
+          "symbol": "cbBTC-JR-0x083e",
+          "name": "Coinbase Wrapped BTC Junior 1792090800 0x083e"
+        }
+      },
+      {
+        "id": "0xea64a6a3f2038147795d6337ea0619c86a6b8c7e8c6ae4c52e72e16c655943a0",
+        "maturityDate": "1791486000",
+        "isMature": false,
+        "openPrice": "77269598943560000000000",
+        "closePrice": null,
+        "srTrancheRatio": "500000000000000000",
+        "srClaim": "0",
+        "jrClaim": "0",
+        "srSupply": "2548674",
+        "jrSupply": "2548675",
+        "underlyingBalance": "66",
+        "seniorTranche": {
+          "id": "0xb6037a9be24e76d9b79cbfbbf79c4ec1a3c78010",
+          "symbol": "cbBTC-SR-0x43a0",
+          "name": "Coinbase Wrapped BTC Senior 1791486000 0x43a0"
+        },
+        "juniorTranche": {
+          "id": "0x375d7faf44027d7b25c09ab0911659a6321651cc",
+          "symbol": "cbBTC-JR-0x43a0",
+          "name": "Coinbase Wrapped BTC Junior 1791486000 0x43a0"
+        }
+      }
+    ]
+  },
+  "publicAfter": {
+    "observedAt": "2026-11-29T15:21:44.796Z",
+    "tokens": {
+      "perpJr": {
+        "totalSupply": "34171518437061",
+        "reserveValue": "357150648",
+        "underlyingBalance": "265731591",
+        "pricePerShare": "10451705523645",
+        "volatilityMultiplier": "1333333333333333333",
+        "underlyingPrice": "58345601603980000000000"
+      },
+      "perpSr": {
+        "totalSupply": "6848196748577",
+        "reserveValue": "119050216",
+        "underlyingBalance": "0",
+        "pricePerShare": "17384169931265",
+        "volatilityMultiplier": "0",
+        "underlyingPrice": "58345601603980000000000"
+      }
+    },
+    "bonds": [
+      {
+        "id": "0x92dc0f117985844636891d18a744494f48c02e2e866f5d95034d501f1037a8c0",
+        "maturityDate": "1798138800",
+        "isMature": false,
+        "openPrice": "60354514929670000000000",
+        "closePrice": null,
+        "srTrancheRatio": "500000000000000000",
+        "srClaim": "0",
+        "jrClaim": "0",
+        "srSupply": "686275255671",
+        "jrSupply": "686275255674",
+        "underlyingBalance": "22741472",
+        "seniorTranche": {
+          "id": "0xe5c69df3973d3dc79f5a87f556721b66f68d7706",
+          "symbol": "cbBTC-SR-0xa8c0",
+          "name": "Coinbase Wrapped BTC Senior 1798138800 0xa8c0"
+        },
+        "juniorTranche": {
+          "id": "0x514f904df004aa0799a838a88a3eb8fe0f0fd185",
+          "symbol": "cbBTC-JR-0xa8c0",
+          "name": "Coinbase Wrapped BTC Junior 1798138800 0xa8c0"
+        }
+      },
+      {
+        "id": "0x6f684a033f0ace68335d6e23e0b315c02b1f8b8ab61ca0e7423997f3800b81b1",
+        "maturityDate": "1797534000",
+        "isMature": false,
+        "openPrice": "62972603961500000000000",
+        "closePrice": null,
+        "srTrancheRatio": "500000000000000000",
+        "srClaim": "0",
+        "jrClaim": "0",
+        "srSupply": "3392619736239",
+        "jrSupply": "3392619736240",
+        "underlyingBalance": "107749070",
+        "seniorTranche": {
+          "id": "0x2bfb76801369a2f639ad231e5a3d2074ddf095d1",
+          "symbol": "cbBTC-SR-0x81b1",
+          "name": "Coinbase Wrapped BTC Senior 1797534000 0x81b1"
+        },
+        "juniorTranche": {
+          "id": "0x00d0a111729d1ec8e401ea6965963b602ec2f159",
+          "symbol": "cbBTC-JR-0x81b1",
+          "name": "Coinbase Wrapped BTC Junior 1797534000 0x81b1"
+        }
+      },
+      {
+        "id": "0xbc28dcade84b4673c073efff982231f5feaca81104cb35dd6ab1ca89d995de9a",
+        "maturityDate": "1796929200",
+        "isMature": false,
+        "openPrice": "71698096869210000000000",
+        "closePrice": null,
+        "srTrancheRatio": "500000000000000000",
+        "srClaim": "0",
+        "jrClaim": "0",
+        "srSupply": "2867161149089",
+        "jrSupply": "2867161149093",
+        "underlyingBalance": "79978731",
+        "seniorTranche": {
+          "id": "0x0af82a3839bfad7248643e1d0c8164c949ae44fc",
+          "symbol": "cbBTC-SR-0xde9a",
+          "name": "Coinbase Wrapped BTC Senior 1796929200 0xde9a"
+        },
+        "juniorTranche": {
+          "id": "0x4f74f96b83d515ddf896d9727c9c1351b9e7f117",
+          "symbol": "cbBTC-JR-0xde9a",
+          "name": "Coinbase Wrapped BTC Junior 1796929200 0xde9a"
+        }
+      },
+      {
+        "id": "0x93dcba573477147233c33c344a994ff99eedbe3ac9c31c2c5198f72add177ca8",
+        "maturityDate": "1796324400",
+        "isMature": false,
+        "openPrice": "75941640373000000000000",
+        "closePrice": null,
+        "srTrancheRatio": "500000000000000000",
+        "srClaim": "0",
+        "jrClaim": "0",
+        "srSupply": "0",
+        "jrSupply": "0",
+        "underlyingBalance": "0",
+        "seniorTranche": {
+          "id": "0x2b97045571ec78ae1010df47b3e275ecdae53300",
+          "symbol": "cbBTC-SR-0x7ca8",
+          "name": "Coinbase Wrapped BTC Senior 1796324400 0x7ca8"
+        },
+        "juniorTranche": {
+          "id": "0x0bc26651b2fbc4230f5c34a9ed186c28aea48414",
+          "symbol": "cbBTC-JR-0x7ca8",
+          "name": "Coinbase Wrapped BTC Junior 1796324400 0x7ca8"
+        }
+      },
+      {
+        "id": "0x342b85e9d38918a8718c6ea642ea0df75e75c938bc45a6efde8c1dbaa3ef108d",
+        "maturityDate": "1795719600",
+        "isMature": true,
+        "openPrice": "80733507551340000000000",
+        "closePrice": "60354514929670000000000",
+        "srTrancheRatio": "500000000000000000",
+        "srClaim": "0",
+        "jrClaim": "0",
+        "srSupply": "0",
+        "jrSupply": "0",
+        "underlyingBalance": "0",
+        "seniorTranche": {
+          "id": "0x15a5ff3b2d9c05301f31daf788aa72380ba34a68",
+          "symbol": "cbBTC-SR-0x108d",
+          "name": "Coinbase Wrapped BTC Senior 1795719600 0x108d"
+        },
+        "juniorTranche": {
+          "id": "0x73d500c3fe50c320b6e0db0db3c34ff9a2af3582",
+          "symbol": "cbBTC-JR-0x108d",
+          "name": "Coinbase Wrapped BTC Junior 1795719600 0x108d"
+        }
+      },
+      {
+        "id": "0x845535d5c774b4204fe67ddcdd33292c39defdaa7092f1d562bdb50a3b102963",
+        "maturityDate": "1795114800",
+        "isMature": true,
+        "openPrice": "81145332071360000000000",
+        "closePrice": "62972603961500000000000",
+        "srTrancheRatio": "500000000000000000",
+        "srClaim": "0",
+        "jrClaim": "0",
+        "srSupply": "0",
+        "jrSupply": "0",
+        "underlyingBalance": "0",
+        "seniorTranche": {
+          "id": "0x7c82fd6dca95554b8ad5b3207ea5aeb6028cf91b",
+          "symbol": "cbBTC-SR-0x2963",
+          "name": "Coinbase Wrapped BTC Senior 1795114800 0x2963"
+        },
+        "juniorTranche": {
+          "id": "0xf012e0fc76306ae1374b577483cf6b79de8cf9b1",
+          "symbol": "cbBTC-JR-0x2963",
+          "name": "Coinbase Wrapped BTC Junior 1795114800 0x2963"
+        }
+      },
+      {
+        "id": "0x72b690a18bb8c7b31702dbfa82d4ad74ca207bd7e71cd58992753279b4e4b22f",
+        "maturityDate": "1794510000",
+        "isMature": true,
+        "openPrice": "82280985417070000000000",
+        "closePrice": "71698096869210000000000",
+        "srTrancheRatio": "500000000000000000",
+        "srClaim": "0",
+        "jrClaim": "0",
+        "srSupply": "0",
+        "jrSupply": "0",
+        "underlyingBalance": "0",
+        "seniorTranche": {
+          "id": "0x54ee27491142f7dc1bdfb5e1a04db0070408beec",
+          "symbol": "cbBTC-SR-0xb22f",
+          "name": "Coinbase Wrapped BTC Senior 1794510000 0xb22f"
+        },
+        "juniorTranche": {
+          "id": "0x8628e0725d90514193f8a4d34ce25803697b9fc9",
+          "symbol": "cbBTC-JR-0xb22f",
+          "name": "Coinbase Wrapped BTC Junior 1794510000 0xb22f"
+        }
+      },
+      {
+        "id": "0x84f60d0dc3828f212a6e6c487e97a7104612f745432c8e13e5afceab4b7322f2",
+        "maturityDate": "1793905200",
+        "isMature": true,
+        "openPrice": "81455750475980000000000",
+        "closePrice": "75941640373000000000000",
+        "srTrancheRatio": "500000000000000000",
+        "srClaim": "0",
+        "jrClaim": "0",
+        "srSupply": "0",
+        "jrSupply": "0",
+        "underlyingBalance": "0",
+        "seniorTranche": {
+          "id": "0xa8ca376ff951c82aea30b34016da6224be04c17e",
+          "symbol": "cbBTC-SR-0x22f2",
+          "name": "Coinbase Wrapped BTC Senior 1793905200 0x22f2"
+        },
+        "juniorTranche": {
+          "id": "0x22c3e105173d2c33142b25d9f6d3de5cd2582af7",
+          "symbol": "cbBTC-JR-0x22f2",
+          "name": "Coinbase Wrapped BTC Junior 1793905200 0x22f2"
+        }
+      },
+      {
+        "id": "0x1938afac2e6a27a44ac44d3ec63bb82017389b27cb3e837df3b1784df0a05b7d",
+        "maturityDate": "1793300400",
+        "isMature": true,
+        "openPrice": "84902577086010000000000",
+        "closePrice": "80733507551340000000000",
+        "srTrancheRatio": "500000000000000000",
+        "srClaim": "0",
+        "jrClaim": "0",
+        "srSupply": "0",
+        "jrSupply": "0",
+        "underlyingBalance": "0",
+        "seniorTranche": {
+          "id": "0x3a4c5cdb25636a440d74dd086557ced2354a457c",
+          "symbol": "cbBTC-SR-0x5b7d",
+          "name": "Coinbase Wrapped BTC Senior 1793300400 0x5b7d"
+        },
+        "juniorTranche": {
+          "id": "0x077936685e1daf5a3f39967de8f26727a536d0c7",
+          "symbol": "cbBTC-JR-0x5b7d",
+          "name": "Coinbase Wrapped BTC Junior 1793300400 0x5b7d"
+        }
+      },
+      {
+        "id": "0xd6f5d200f9b26fb7163b213bf6208531e2371eedea92e86d9352fe2677a1b557",
+        "maturityDate": "1792695600",
+        "isMature": true,
+        "openPrice": "84015086985250000000000",
+        "closePrice": "81145332071360000000000",
+        "srTrancheRatio": "500000000000000000",
+        "srClaim": "0",
+        "jrClaim": "81307",
+        "srSupply": "0",
+        "jrSupply": "7081492348",
+        "underlyingBalance": "0",
+        "seniorTranche": {
+          "id": "0xf96a2dcc76431591d50a5076e0af72c86d813563",
+          "symbol": "cbBTC-SR-0xb557",
+          "name": "Coinbase Wrapped BTC Senior 1792695600 0xb557"
+        },
+        "juniorTranche": {
+          "id": "0x1cc60029d6ef7f87ef77cd515267528c562d2b9e",
+          "symbol": "cbBTC-JR-0xb557",
+          "name": "Coinbase Wrapped BTC Junior 1792695600 0xb557"
+        }
+      },
+      {
+        "id": "0x99b002e0352764e6cf90c1cf3d59ef9c8556b167ade6b087fe839ea1c3810832",
+        "maturityDate": "1792695600",
+        "isMature": false,
+        "openPrice": "85039651613370000000000",
+        "closePrice": null,
+        "srTrancheRatio": "500000000000000000",
+        "srClaim": null,
+        "jrClaim": null,
+        "srSupply": "0",
+        "jrSupply": "0",
+        "underlyingBalance": "0",
+        "seniorTranche": {
+          "id": "0xd2e70828bd5cb3c55cb166d1a4e946320ffca32e",
+          "symbol": "cbBTC-SR-0x0832",
+          "name": "Coinbase Wrapped BTC Senior 1792695600 0x0832"
+        },
+        "juniorTranche": {
+          "id": "0x3498ba51fe31d9f67cc507c0d5982402557cff10",
+          "symbol": "cbBTC-JR-0x0832",
+          "name": "Coinbase Wrapped BTC Junior 1792695600 0x0832"
+        }
+      },
+      {
+        "id": "0xfb1228b03f0161a16052ec43817ee64535977a9fc964461e2fa0021328bbb442",
+        "maturityDate": "1792090800",
+        "isMature": false,
+        "openPrice": "84247712045150000000000",
+        "closePrice": null,
+        "srTrancheRatio": "500000000000000000",
+        "srClaim": "0",
+        "jrClaim": "0",
+        "srSupply": "2252837",
+        "jrSupply": "2252837",
+        "underlyingBalance": "54",
+        "seniorTranche": {
+          "id": "0x8eb9d18a2f4e9009a9bf6c8f8842196f6a04fd71",
+          "symbol": "cbBTC-SR-0xb442",
+          "name": "Coinbase Wrapped BTC Senior 1792090800 0xb442"
+        },
+        "juniorTranche": {
+          "id": "0x59becdd7a21d5ac7cd8888f52e611043421e86db",
+          "symbol": "cbBTC-JR-0xb442",
+          "name": "Coinbase Wrapped BTC Junior 1792090800 0xb442"
+        }
+      },
+      {
+        "id": "0xb6bff824c96fff3c6ebff9a2a17fbcb0f9c5ee9d458333ed2c1bffd1cdc4083e",
+        "maturityDate": "1792090800",
+        "isMature": false,
+        "openPrice": "76507970021290000000000",
+        "closePrice": null,
+        "srTrancheRatio": "500000000000000000",
+        "srClaim": "0",
+        "jrClaim": "0",
+        "srSupply": "1006081",
+        "jrSupply": "1006082",
+        "underlyingBalance": "27",
+        "seniorTranche": {
+          "id": "0x36cf585918b8524d304bc19f639416518adabe46",
+          "symbol": "cbBTC-SR-0x083e",
+          "name": "Coinbase Wrapped BTC Senior 1792090800 0x083e"
+        },
+        "juniorTranche": {
+          "id": "0xe37e4b7cd75cdb9fac3ea2723690665ea259494c",
+          "symbol": "cbBTC-JR-0x083e",
+          "name": "Coinbase Wrapped BTC Junior 1792090800 0x083e"
+        }
+      },
+      {
+        "id": "0xea64a6a3f2038147795d6337ea0619c86a6b8c7e8c6ae4c52e72e16c655943a0",
+        "maturityDate": "1791486000",
+        "isMature": false,
+        "openPrice": "77269598943560000000000",
+        "closePrice": null,
+        "srTrancheRatio": "500000000000000000",
+        "srClaim": "0",
+        "jrClaim": "0",
+        "srSupply": "2548674",
+        "jrSupply": "2548675",
+        "underlyingBalance": "66",
+        "seniorTranche": {
+          "id": "0xb6037a9be24e76d9b79cbfbbf79c4ec1a3c78010",
+          "symbol": "cbBTC-SR-0x43a0",
+          "name": "Coinbase Wrapped BTC Senior 1791486000 0x43a0"
+        },
+        "juniorTranche": {
+          "id": "0x375d7faf44027d7b25c09ab0911659a6321651cc",
+          "symbol": "cbBTC-JR-0x43a0",
+          "name": "Coinbase Wrapped BTC Junior 1791486000 0x43a0"
+        }
+      }
+    ]
+  },
+  "publicOracleBefore": {
+    "observedAt": "2026-11-29T15:21:34.719Z",
+    "blockNumber": "63876596",
+    "oracle": "0x636af09c85a5b6c939a2bda70f7f2f5ac3d1682a",
+    "selector": "0x27c17194",
+    "priceWad": "59861022318050000000000"
+  },
+  "publicOracleAfter": {
+    "observedAt": "2026-11-29T15:21:45.044Z",
+    "blockNumber": "63876647",
+    "oracle": "0x636af09c85a5b6c939a2bda70f7f2f5ac3d1682a",
+    "selector": "0x27c17194",
+    "priceWad": "59861022318050000000000"
+  }
+}

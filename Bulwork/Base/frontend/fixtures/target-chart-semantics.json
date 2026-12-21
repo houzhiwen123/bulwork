@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "classification": "TARGET-PUBLIC-DERIVED/NO-SOURCE/NO-WALLET",
+  "observedAt": "2026-11-29T14:19:26.795Z",
+  "evidenceSource": "target-connected-data-observations.json",
+  "evidenceSourceSha256": "fe77fa0fd7638b448d3ae1eea4cc638f1cb067a2c2678bc405abc4d6f8924cc5",
+  "targetDisplay": {
+    "seniorCurrentApy": "9.00%",
+    "seniorSevenDayYield": "9.62%",
+    "juniorCurrentExposure": "1.33x",
+    "juniorSevenDayExposure": "1.33x"
+  },
+  "publicInputs": {
+    "eventCount": 79,
+    "asOfTimestamp": "1795961966",
+    "firstTimestamp": "1789182847",
+    "lastTimestamp": "1795888865",
+    "targetPerpJrVM": "1333333333000000000",
+    "currentPerpSrPrice": "17384169931265",
+    "currentUnderlyingPrice": "58345601603980000000000"
+  },
+  "derived": {
+    "seniorFundingApyCompoundedPercent": 8.99750160292001,
+    "seniorFundingFormatted": "9.00%",
+    "seniorFundingMatchesDisplay": true,
+    "seniorSevenDayEventCount": 8,
+    "seniorSevenDayStartTimestamp": "1795284065",
+    "seniorSevenDayEndTimestamp": "1795888865",
+    "seniorSevenDayCompoundedPercent": 9.619699936667093,
+    "seniorSevenDayFormatted": "9.62%",
+    "seniorSevenDayMatchesDisplay": true,
+    "juniorCurrentExposure": 1.3333595543691377,
+    "juniorSevenDayTimeWeightedExposure": 1.3330345124926055,
+    "juniorCurrentFormatted": "1.33x",
+    "juniorSevenDayFormatted": "1.33x"
+  },
+  "evidenceGrades": {
+    "juniorPerpJrVmMapping": "TARGET-DERIVED/MULTI-POINT-FIELD-MAPPING",
+    "seniorSevenDayYield": "TARGET-DERIVED/EXACT-DISPLAY-MATCH",
+    "seniorCurrentApy": "TARGET-BLACK-BOX/SEVEN-STATE-EXACT",
+    "juniorSevenDayAggregation": "TARGET-BLACK-BOX/FIVE-STATE-TIME-WEIGHTED-EXACT",
+    "rangeBoundaries": "TARGET-BLACK-BOX/THREE-ASOF-INCLUSIVE-CALENDAR"
+  }
+}

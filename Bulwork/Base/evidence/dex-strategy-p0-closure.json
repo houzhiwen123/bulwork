@@ -1,0 +1,102 @@
+{
+  "schema": "dex-strategy-p0-closure/v1",
+  "chain_id": 8453,
+  "classification": [
+    "TARGET-CONFIRMED",
+    "TARGET/LOCAL-EXACT",
+    "SYNTHETIC-FORK"
+  ],
+  "version_lock": {
+    "strategy": "0xE0fC0566ADCD6b83149874619A1FAFdF3345144f",
+    "strategy_codehash": "0x5179730df56d2d569376affd12ff8014ac2c7d9940dca3b78cb9dc22db5d5302",
+    "pool": "0xfBB6Eed8e7aa03B138556eeDaF5D271A5E1e43ef",
+    "transaction_prestate": "0xaf7d86860fa149f0fdddb186f74753dc2b912294c7e4f4b1b8930934fe7144ab",
+    "block": 53243583,
+    "cleanroom_baseline": "36ce5219ce53b4b02c342c37e9bb9b4428215792"
+  },
+  "invalid_pairs": {
+    "pairs": 7,
+    "entries_per_pair": 4,
+    "observations": 28,
+    "exact_matches": 28,
+    "selector": "0x4617192b",
+    "error": "UnsupportedPair()",
+    "entries": [
+      "referencePrice(address,address)",
+      "quote(address,address,uint256)",
+      "maxFillable(address,address,uint256,uint256)",
+      "trade(address,address,uint256)"
+    ],
+    "pair_classes": [
+      "USDC_TO_USDC",
+      "CBBTC_TO_CBBTC",
+      "ZERO_TO_USDC",
+      "USDC_TO_ZERO",
+      "UNKNOWN_TO_CBBTC",
+      "CBBTC_TO_UNKNOWN",
+      "UNKNOWN_TO_UNKNOWN"
+    ]
+  },
+  "quote": {
+    "previous_cross_tick_sized_vectors": 20,
+    "previous_exact_matches": 20,
+    "zero_liquidity": {
+      "is_healthy": false,
+      "positive_input_output": "0",
+      "zero_input_output": "0"
+    }
+  },
+  "max_fillable": {
+    "previous_vectors": 60,
+    "new_deterministic_vectors": 256,
+    "combined_vectors": 316,
+    "combined_exact_matches": 316,
+    "zero_liquidity_positive_max_zero_min": [
+      "1000000",
+      "0"
+    ],
+    "zero_max_positive_min": [
+      "0",
+      "0"
+    ]
+  },
+  "partial_fill": {
+    "classification": "SYNTHETIC-FORK",
+    "uses_deal": false,
+    "uses_store": false,
+    "directions": [
+      {
+        "direction": "USDC_TO_CBBTC",
+        "requested": "1000000",
+        "spent": "400000",
+        "bought": "500",
+        "target_local_match": true
+      },
+      {
+        "direction": "CBBTC_TO_USDC",
+        "requested": "1000",
+        "spent": "400",
+        "bought": "320000",
+        "target_local_match": true
+      }
+    ],
+    "refunds_unspent_input": true
+  },
+  "function_status": {
+    "referencePrice": "EXACT_1_TO_1",
+    "quote": "EXACT_1_TO_1",
+    "maxFillable": "EXACT_1_TO_1",
+    "trade": "EXACT_1_TO_1"
+  },
+  "abi_only_unmapped_errors": [
+    "NoLiquidity()",
+    "UnrecognizedAsset()"
+  ],
+  "verification": {
+    "target_fork_tests": "4/4",
+    "focused_offline_tests": "10/10",
+    "aggregate_tracked_tests": "379/379",
+    "aggregate_basis": "frozen 377-test baseline plus two new passing DEX regressions; no production-contract diff",
+    "fresh_one_process_full_suite": "NOT_COMPLETED_RESOURCE_HEAVY_COMPILATION"
+  }
+}

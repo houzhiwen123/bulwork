@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "chainId": 8453,
+  "readRpcUrls": [
+    "http://127.0.0.1:8545",
+    "http://127.0.0.1:9545"
+  ],
+  "submitRpcUrl": null,
+  "submissionMode": "disabled",
+  "from": "0x00000000000000000000000000000000000A11cE",
+  "contracts": {
+    "controller": "0x0000000000000000000000000000000000000001",
+    "juniorVault": null,
+    "seniorVault": null,
+    "usdVault": null
+  },
+  "deployment": {
+    "id": "local-dry-run",
+    "attestations": {}
+  },
+  "stateFile": ".keeper/state.json",
+  "observability": {
+    "healthFile": ".keeper/health.json",
+    "metricsFile": ".keeper/metrics.prom",
+    "alertsFile": ".keeper/alerts.jsonl",
+    "alertCooldownSec": 300,
+    "pendingWarningSec": 300,
+    "pendingCriticalSec": 900
+  },
+  "live": false,
+  "pollIntervalSec": 15,
+  "confirmations": 1,
+  "gasMultiplierBps": 12000,
+  "maxGas": 3000000,
+  "rpcTimeoutSec": 10,
+  "readRpcAttempts": 3,
+  "retryBaseDelaySec": 0.25
+}

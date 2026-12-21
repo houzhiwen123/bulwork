@@ -1,0 +1,3006 @@
+{
+  "schemaVersion": 2,
+  "classification": "LOCAL-CLEANROOM/BNB-DESIGN",
+  "evidenceClass": "LOCAL-CLEANROOM RENDERED UI",
+  "purpose": "Full route-level regression for every implemented public/read-only surface",
+  "browser": "HeadlessChrome/158.0.8127.0",
+  "httpBoundary": {
+    "bind": "127.0.0.1",
+    "contentSecurityPolicy": "default-src 'self'; connect-src 'self' wss://relay.walletconnect.org https://rpc.walletconnect.org https://verify.walletconnect.org https://verify.walletconnect.com; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'",
+    "permissionsPolicy": "camera=(), geolocation=(), microphone=()",
+    "referrerPolicy": "no-referrer",
+    "xContentTypeOptions": "nosniff",
+    "xFrameOptions": "DENY",
+    "runtimePostStatus": 405,
+    "quoteGetStatus": 405
+  },
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "screenshot": "routes-desktop.png",
+      "screenshotSha256": "18e4cdb8aa68e5ebe774ac3a75ef633af780dc60a92b7025b3ac2eb07dc124bb",
+      "routes": [
+        {
+          "id": "markets",
+          "path": "/",
+          "screenshot": "local-visual/markets-desktop.png",
+          "screenshotSha256": "928bb313cb20d472278b4d6a344a7c9a8a313423cd38a64c9b860dc920850fe2",
+          "title": "Markets · Factor Cleanroom",
+          "url": "http://127.0.0.1:45751/",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "documentWidth": 1425,
+          "horizontalOverflow": false,
+          "archivedDashboardMetric": false,
+          "expectedText": [
+            {
+              "value": "Markets",
+              "present": true
+            },
+            {
+              "value": "cbBTC Junior",
+              "present": true
+            },
+            {
+              "value": "cbBTC Senior",
+              "present": true
+            },
+            {
+              "value": "VIEW ASSET",
+              "present": true
+            }
+          ],
+          "testIdCount": 1,
+          "publicKeeperCardCount": 0,
+          "advancedCardCount": 0,
+          "activityHeaders": [],
+          "routeTabs": [],
+          "forbiddenInteractiveLabels": [],
+          "localSafetyScope": true,
+          "body": {
+            "className": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1425,
+              "height": 1202
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 17, 17)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "nav": {
+            "className": "sidebar",
+            "rect": {
+              "x": 0,
+              "y": 49,
+              "width": 51,
+              "height": 1153
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgb(20, 20, 19)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgb(34, 34, 34)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "top": {
+            "className": "topbar",
+            "rect": {
+              "x": 51,
+              "y": 49,
+              "width": 1374,
+              "height": 51
+            },
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 17, 17)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgb(34, 34, 34)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px 15px 0px 20px",
+            "margin": "0px"
+          },
+          "network": {
+            "className": "network-bar",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1425,
+              "height": 49
+            },
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 24, 39)",
+            "color": "rgb(122, 169, 255)",
+            "borderColor": "rgb(38, 51, 74)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "12px",
+            "lineHeight": "22px",
+            "padding": "0px 20px",
+            "margin": "0px"
+          },
+          "content": {
+            "className": "content",
+            "rect": {
+              "x": 188,
+              "y": 100,
+              "width": 1100,
+              "height": 1102
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "20px 20px 120px",
+            "margin": "0px"
+          },
+          "routeRoot": {
+            "className": "markets-grid",
+            "rect": {
+              "x": 208,
+              "y": 120,
+              "width": 1060,
+              "height": 962
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "labels": [
+            "◇",
+            "⌂",
+            "$",
+            "◉",
+            "▥",
+            "☰",
+            "F\n·\nactor\n⌄",
+            "Markets",
+            "cbBTC Junior",
+            "VIEW ASSET",
+            "cbBTC Senior",
+            "VIEW ASSET"
+          ]
+        },
+        {
+          "id": "junior",
+          "path": "/junior",
+          "screenshot": "local-visual/junior-desktop.png",
+          "screenshotSha256": "11909aaae476d21627c30c03f3395338a0b71e7442512f988995403a9baa5b0e",
+          "title": "junior · Factor Cleanroom",
+          "url": "http://127.0.0.1:45751/junior",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "documentWidth": 1425,
+          "horizontalOverflow": false,
+          "archivedDashboardMetric": false,
+          "expectedText": [
+            {
+              "value": "cbBTC Junior",
+              "present": true
+            },
+            {
+              "value": "CURRENT EXPOSURE",
+              "present": true
+            },
+            {
+              "value": "ENTER AN AMOUNT",
+              "present": true
+            }
+          ],
+          "testIdCount": 1,
+          "publicKeeperCardCount": 0,
+          "advancedCardCount": 0,
+          "activityHeaders": [],
+          "routeTabs": [],
+          "forbiddenInteractiveLabels": [],
+          "localSafetyScope": true,
+          "body": {
+            "className": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1425,
+              "height": 1337.375
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 17, 17)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "nav": {
+            "className": "sidebar",
+            "rect": {
+              "x": 0,
+              "y": 49,
+              "width": 51,
+              "height": 1288.375
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgb(20, 20, 19)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgb(34, 34, 34)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "top": {
+            "className": "topbar",
+            "rect": {
+              "x": 51,
+              "y": 49,
+              "width": 1374,
+              "height": 51
+            },
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 17, 17)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgb(34, 34, 34)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px 15px 0px 20px",
+            "margin": "0px"
+          },
+          "network": {
+            "className": "network-bar",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1425,
+              "height": 49
+            },
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 24, 39)",
+            "color": "rgb(122, 169, 255)",
+            "borderColor": "rgb(38, 51, 74)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "12px",
+            "lineHeight": "22px",
+            "padding": "0px 20px",
+            "margin": "0px"
+          },
+          "content": {
+            "className": "content",
+            "rect": {
+              "x": 188,
+              "y": 100,
+              "width": 1100,
+              "height": 1237.375
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "20px 20px 120px",
+            "margin": "0px"
+          },
+          "routeRoot": {
+            "className": "asset-layout",
+            "rect": {
+              "x": 213,
+              "y": 120,
+              "width": 1050,
+              "height": 1097.375
+            },
+            "display": "grid",
+            "gridTemplateColumns": "660px 350px",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px 5px"
+          },
+          "labels": [
+            "◇",
+            "⌂",
+            "$",
+            "◉",
+            "▥",
+            "☰",
+            "F\n·\nactor\n⌄",
+            "cbBTC Junior",
+            "Leverage multiple",
+            "BACKTEST",
+            "HISTORY",
+            "1M",
+            "3M",
+            "6M",
+            "1Y",
+            "ALL",
+            "OVERVIEW",
+            "TRANSACTIONS",
+            "Description",
+            "Target Exposure (Volatility Multiple)",
+            "Funding Rate",
+            "↓",
+            "ENTER AN AMOUNT",
+            "MINT",
+            "REDEEM",
+            "DIRECT",
+            "VAULT",
+            "ROUTER"
+          ]
+        },
+        {
+          "id": "senior",
+          "path": "/senior",
+          "screenshot": "local-visual/senior-desktop.png",
+          "screenshotSha256": "83cfa0d30b3c43a638fcdb0afd7f1fc3a9fd088ba290341689b378ccfe830d99",
+          "title": "senior · Factor Cleanroom",
+          "url": "http://127.0.0.1:45751/senior",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "documentWidth": 1425,
+          "horizontalOverflow": false,
+          "archivedDashboardMetric": false,
+          "expectedText": [
+            {
+              "value": "cbBTC Senior",
+              "present": true
+            },
+            {
+              "value": "APY",
+              "present": true
+            },
+            {
+              "value": "ENTER AN AMOUNT",
+              "present": true
+            }
+          ],
+          "testIdCount": 1,
+          "publicKeeperCardCount": 0,
+          "advancedCardCount": 0,
+          "activityHeaders": [],
+          "routeTabs": [],
+          "forbiddenInteractiveLabels": [],
+          "localSafetyScope": true,
+          "body": {
+            "className": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1425,
+              "height": 1359.5625
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 17, 17)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "nav": {
+            "className": "sidebar",
+            "rect": {
+              "x": 0,
+              "y": 49,
+              "width": 51,
+              "height": 1310.5625
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgb(20, 20, 19)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgb(34, 34, 34)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "top": {
+            "className": "topbar",
+            "rect": {
+              "x": 51,
+              "y": 49,
+              "width": 1374,
+              "height": 51
+            },
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 17, 17)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgb(34, 34, 34)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px 15px 0px 20px",
+            "margin": "0px"
+          },
+          "network": {
+            "className": "network-bar",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1425,
+              "height": 49
+            },
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 24, 39)",
+            "color": "rgb(122, 169, 255)",
+            "borderColor": "rgb(38, 51, 74)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "12px",
+            "lineHeight": "22px",
+            "padding": "0px 20px",
+            "margin": "0px"
+          },
+          "content": {
+            "className": "content",
+            "rect": {
+              "x": 188,
+              "y": 100,
+              "width": 1100,
+              "height": 1259.5625
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "20px 20px 120px",
+            "margin": "0px"
+          },
+          "routeRoot": {
+            "className": "asset-layout",
+            "rect": {
+              "x": 213,
+              "y": 120,
+              "width": 1050,
+              "height": 1119.5625
+            },
+            "display": "grid",
+            "gridTemplateColumns": "660px 350px",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px 5px"
+          },
+          "labels": [
+            "◇",
+            "⌂",
+            "$",
+            "◉",
+            "▥",
+            "☰",
+            "F\n·\nactor\n⌄",
+            "cbBTC Senior",
+            "Annual Interest Rate",
+            "1M",
+            "3M",
+            "6M",
+            "1Y",
+            "ALL",
+            "OVERVIEW",
+            "TRANSACTIONS",
+            "Description",
+            "Yield Source",
+            "Redemption",
+            "↓",
+            "ENTER AN AMOUNT",
+            "MINT",
+            "REDEEM",
+            "DIRECT",
+            "VAULT",
+            "ROUTER"
+          ]
+        },
+        {
+          "id": "portfolio-disconnected",
+          "path": "/portfolio",
+          "screenshot": "local-visual/portfolio-disconnected-desktop.png",
+          "screenshotSha256": "e7d3e06d3c83799637ad955c04a83050ab2e3daba04fc1cab0a844fb7ba2508c",
+          "title": "portfolio · Factor Cleanroom",
+          "url": "http://127.0.0.1:45751/portfolio",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "documentWidth": 1425,
+          "horizontalOverflow": false,
+          "archivedDashboardMetric": false,
+          "expectedText": [
+            {
+              "value": "Portfolio",
+              "present": true
+            },
+            {
+              "value": "Connect your wallet to view your portfolio.",
+              "present": true
+            }
+          ],
+          "testIdCount": 1,
+          "publicKeeperCardCount": 0,
+          "advancedCardCount": 0,
+          "activityHeaders": [],
+          "routeTabs": [],
+          "forbiddenInteractiveLabels": [],
+          "localSafetyScope": true,
+          "body": {
+            "className": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1425,
+              "height": 1100
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 17, 17)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "nav": {
+            "className": "sidebar",
+            "rect": {
+              "x": 0,
+              "y": 49,
+              "width": 51,
+              "height": 1051
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgb(20, 20, 19)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgb(34, 34, 34)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "top": {
+            "className": "topbar",
+            "rect": {
+              "x": 51,
+              "y": 49,
+              "width": 1374,
+              "height": 51
+            },
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 17, 17)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgb(34, 34, 34)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px 15px 0px 20px",
+            "margin": "0px"
+          },
+          "network": {
+            "className": "network-bar",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1425,
+              "height": 49
+            },
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 24, 39)",
+            "color": "rgb(122, 169, 255)",
+            "borderColor": "rgb(38, 51, 74)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "12px",
+            "lineHeight": "22px",
+            "padding": "0px 20px",
+            "margin": "0px"
+          },
+          "content": {
+            "className": "content",
+            "rect": {
+              "x": 188,
+              "y": 100,
+              "width": 1100,
+              "height": 1000
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "20px 20px 120px",
+            "margin": "0px"
+          },
+          "routeRoot": {
+            "className": "portfolio-page portfolio-page--empty",
+            "rect": {
+              "x": 208,
+              "y": 120,
+              "width": 1060,
+              "height": 860
+            },
+            "display": "grid",
+            "gridTemplateColumns": "1060px",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "labels": [
+            "◇",
+            "⌂",
+            "$",
+            "◉",
+            "▥",
+            "☰",
+            "F\n·\nactor\n⌄",
+            "Portfolio"
+          ]
+        },
+        {
+          "id": "dashboard",
+          "path": "/dash",
+          "screenshot": "local-visual/dashboard-desktop.png",
+          "screenshotSha256": "7df52b47ea21738f7292985589f839fdd0e3f987f845d93d73343c54f619c385",
+          "title": "dash · Factor Cleanroom",
+          "url": "http://127.0.0.1:45751/dash",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "documentWidth": 1425,
+          "horizontalOverflow": false,
+          "archivedDashboardMetric": false,
+          "expectedText": [
+            {
+              "value": "Dashboard",
+              "present": true
+            },
+            {
+              "value": "PERP RESERVE AUM",
+              "present": true
+            },
+            {
+              "value": "MULTIPLIER DR",
+              "present": true
+            },
+            {
+              "value": "SYSTEM DR",
+              "present": true
+            }
+          ],
+          "testIdCount": 1,
+          "publicKeeperCardCount": 0,
+          "advancedCardCount": 0,
+          "activityHeaders": [],
+          "routeTabs": [],
+          "forbiddenInteractiveLabels": [],
+          "localSafetyScope": true,
+          "body": {
+            "className": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1425,
+              "height": 1350.8125
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 17, 17)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "nav": {
+            "className": "sidebar",
+            "rect": {
+              "x": 0,
+              "y": 49,
+              "width": 51,
+              "height": 1301.8125
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgb(20, 20, 19)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgb(34, 34, 34)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "top": {
+            "className": "topbar",
+            "rect": {
+              "x": 51,
+              "y": 49,
+              "width": 1374,
+              "height": 51
+            },
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 17, 17)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgb(34, 34, 34)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px 15px 0px 20px",
+            "margin": "0px"
+          },
+          "network": {
+            "className": "network-bar",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1425,
+              "height": 49
+            },
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 24, 39)",
+            "color": "rgb(122, 169, 255)",
+            "borderColor": "rgb(38, 51, 74)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "12px",
+            "lineHeight": "22px",
+            "padding": "0px 20px",
+            "margin": "0px"
+          },
+          "content": {
+            "className": "content",
+            "rect": {
+              "x": 188,
+              "y": 100,
+              "width": 1100,
+              "height": 1250.8125
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "20px 20px 120px",
+            "margin": "0px"
+          },
+          "routeRoot": {
+            "className": "page-head page-head--plain",
+            "rect": {
+              "x": 228,
+              "y": 120,
+              "width": 1020,
+              "height": 62
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "3px 0px 0px",
+            "margin": "0px 20px 20px"
+          },
+          "labels": [
+            "◇",
+            "⌂",
+            "$",
+            "◉",
+            "▥",
+            "☰",
+            "F\n·\nactor\n⌄",
+            "Dashboard",
+            "Multiplier",
+            "Junior liquidity",
+            "TRANCHE",
+            "EXPIRATION",
+            "CDR",
+            "VALUE (cbBTC)",
+            "Senior liquidity",
+            "TRANCHE",
+            "EXPIRATION",
+            "CDR",
+            "VALUE (cbBTC)"
+          ]
+        },
+        {
+          "id": "keepers-get-started",
+          "path": "/keepers",
+          "screenshot": "local-visual/keepers-get-started-desktop.png",
+          "screenshotSha256": "18e4cdb8aa68e5ebe774ac3a75ef633af780dc60a92b7025b3ac2eb07dc124bb",
+          "title": "keepers · Factor Cleanroom",
+          "url": "http://127.0.0.1:45751/keepers",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "documentWidth": 1425,
+          "horizontalOverflow": false,
+          "archivedDashboardMetric": false,
+          "expectedText": [
+            {
+              "value": "Keepers",
+              "present": true
+            },
+            {
+              "value": "Get Started",
+              "present": true
+            },
+            {
+              "value": "Manage Vaults",
+              "present": true
+            },
+            {
+              "value": "Activity",
+              "present": true
+            },
+            {
+              "value": "Both Keepers",
+              "present": true
+            },
+            {
+              "value": "cbBTC-Jr Keeper",
+              "present": true
+            },
+            {
+              "value": "cbBTC-Sr Keeper",
+              "present": true
+            }
+          ],
+          "testIdCount": 3,
+          "publicKeeperCardCount": 3,
+          "advancedCardCount": 0,
+          "activityHeaders": [],
+          "routeTabs": [
+            {
+              "label": "Get Started",
+              "active": true
+            },
+            {
+              "label": "Manage Vaults",
+              "active": false
+            },
+            {
+              "label": "Activity",
+              "active": false
+            }
+          ],
+          "forbiddenInteractiveLabels": [],
+          "localSafetyScope": true,
+          "body": {
+            "className": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1425,
+              "height": 1439
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 17, 17)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "nav": {
+            "className": "sidebar",
+            "rect": {
+              "x": 0,
+              "y": 49,
+              "width": 51,
+              "height": 1390
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgb(20, 20, 19)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgb(34, 34, 34)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "top": {
+            "className": "topbar",
+            "rect": {
+              "x": 51,
+              "y": 49,
+              "width": 1374,
+              "height": 51
+            },
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 17, 17)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgb(34, 34, 34)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px 15px 0px 20px",
+            "margin": "0px"
+          },
+          "network": {
+            "className": "network-bar",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1425,
+              "height": 49
+            },
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 24, 39)",
+            "color": "rgb(122, 169, 255)",
+            "borderColor": "rgb(38, 51, 74)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "12px",
+            "lineHeight": "22px",
+            "padding": "0px 20px",
+            "margin": "0px"
+          },
+          "content": {
+            "className": "content",
+            "rect": {
+              "x": 188,
+              "y": 100,
+              "width": 1100,
+              "height": 1339
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "20px 20px 120px",
+            "margin": "0px"
+          },
+          "routeRoot": {
+            "className": "keeper-public-card",
+            "rect": {
+              "x": 208,
+              "y": 337,
+              "width": 1060,
+              "height": 288
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgba(122, 169, 255, 0.035)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgb(91, 120, 175)",
+            "borderRadius": "10px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "20px",
+            "margin": "0px"
+          },
+          "labels": [
+            "◇",
+            "⌂",
+            "$",
+            "◉",
+            "▥",
+            "☰",
+            "F\n·\nactor\n⌄",
+            "Keepers",
+            "Get Started",
+            "Manage Vaults",
+            "Activity",
+            "Both Keepers",
+            "cbBTC-Jr Keeper",
+            "DETAILS",
+            "cbBTC-Sr Keeper",
+            "DETAILS"
+          ]
+        },
+        {
+          "id": "keepers-manage-vaults",
+          "path": "/keepers/advanced",
+          "screenshot": "local-visual/keepers-manage-vaults-desktop.png",
+          "screenshotSha256": "8767000ab281eec43bac267a246a83fee6f5118852af491519076a3bbf01bab1",
+          "title": "keepers/advanced · Factor Cleanroom",
+          "url": "http://127.0.0.1:45751/keepers/advanced",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "documentWidth": 1425,
+          "horizontalOverflow": false,
+          "archivedDashboardMetric": false,
+          "expectedText": [
+            {
+              "value": "Manage Vaults",
+              "present": true
+            },
+            {
+              "value": "YOUR POSITION",
+              "present": true
+            },
+            {
+              "value": "Wallet not connected",
+              "present": true
+            },
+            {
+              "value": "DEPOSIT",
+              "present": true
+            },
+            {
+              "value": "WITHDRAW",
+              "present": true
+            }
+          ],
+          "testIdCount": 2,
+          "publicKeeperCardCount": 0,
+          "advancedCardCount": 2,
+          "activityHeaders": [],
+          "routeTabs": [
+            {
+              "label": "Get Started",
+              "active": false
+            },
+            {
+              "label": "Manage Vaults",
+              "active": true
+            },
+            {
+              "label": "Activity",
+              "active": false
+            }
+          ],
+          "forbiddenInteractiveLabels": [],
+          "localSafetyScope": true,
+          "body": {
+            "className": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1425,
+              "height": 1166
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 17, 17)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "nav": {
+            "className": "sidebar",
+            "rect": {
+              "x": 0,
+              "y": 49,
+              "width": 51,
+              "height": 1117
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgb(20, 20, 19)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgb(34, 34, 34)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "top": {
+            "className": "topbar",
+            "rect": {
+              "x": 51,
+              "y": 49,
+              "width": 1374,
+              "height": 51
+            },
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 17, 17)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgb(34, 34, 34)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px 15px 0px 20px",
+            "margin": "0px"
+          },
+          "network": {
+            "className": "network-bar",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1425,
+              "height": 49
+            },
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 24, 39)",
+            "color": "rgb(122, 169, 255)",
+            "borderColor": "rgb(38, 51, 74)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "12px",
+            "lineHeight": "22px",
+            "padding": "0px 20px",
+            "margin": "0px"
+          },
+          "content": {
+            "className": "content",
+            "rect": {
+              "x": 188,
+              "y": 100,
+              "width": 1100,
+              "height": 1066
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "20px 20px 120px",
+            "margin": "0px"
+          },
+          "routeRoot": {
+            "className": "keeper-advanced-card",
+            "rect": {
+              "x": 228,
+              "y": 259,
+              "width": 1020,
+              "height": 391
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgb(34, 34, 34)",
+            "borderRadius": "10px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "20px",
+            "margin": "0px"
+          },
+          "labels": [
+            "◇",
+            "⌂",
+            "$",
+            "◉",
+            "▥",
+            "☰",
+            "F\n·\nactor\n⌄",
+            "Keepers",
+            "Get Started",
+            "Manage Vaults",
+            "Activity",
+            "cbBTC-Jr Keeper",
+            "CONNECT TO DEPOSIT",
+            "WITHDRAW",
+            "cbBTC-Sr Keeper",
+            "CONNECT TO DEPOSIT",
+            "WITHDRAW"
+          ]
+        },
+        {
+          "id": "keepers-activity",
+          "path": "/keepers/activity",
+          "screenshot": "local-visual/keepers-activity-desktop.png",
+          "screenshotSha256": "47e47604aef97449a80e2fa48c15f48d6996e2be6dab3bff471ab501958292cc",
+          "title": "keepers/activity · Factor Cleanroom",
+          "url": "http://127.0.0.1:45751/keepers/activity",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "documentWidth": 1425,
+          "horizontalOverflow": false,
+          "archivedDashboardMetric": false,
+          "expectedText": [
+            {
+              "value": "Activity",
+              "present": true
+            },
+            {
+              "value": "ALL ACTIVITY",
+              "present": true
+            },
+            {
+              "value": "KEEPER",
+              "present": true
+            },
+            {
+              "value": "AMOUNT",
+              "present": true
+            },
+            {
+              "value": "NO LOCAL ACTIVITY",
+              "present": true
+            }
+          ],
+          "testIdCount": 1,
+          "publicKeeperCardCount": 0,
+          "advancedCardCount": 0,
+          "activityHeaders": [
+            "ALL ACTIVITY⌄",
+            "KEEPER",
+            "AMOUNT",
+            "WALLET / DEX"
+          ],
+          "routeTabs": [
+            {
+              "label": "Get Started",
+              "active": false
+            },
+            {
+              "label": "Manage Vaults",
+              "active": false
+            },
+            {
+              "label": "Activity",
+              "active": true
+            }
+          ],
+          "forbiddenInteractiveLabels": [],
+          "localSafetyScope": true,
+          "body": {
+            "className": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1425,
+              "height": 1000
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 17, 17)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "nav": {
+            "className": "sidebar",
+            "rect": {
+              "x": 0,
+              "y": 49,
+              "width": 51,
+              "height": 951
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgb(20, 20, 19)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgb(34, 34, 34)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "top": {
+            "className": "topbar",
+            "rect": {
+              "x": 51,
+              "y": 49,
+              "width": 1374,
+              "height": 51
+            },
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 17, 17)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgb(34, 34, 34)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px 15px 0px 20px",
+            "margin": "0px"
+          },
+          "network": {
+            "className": "network-bar",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1425,
+              "height": 49
+            },
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 24, 39)",
+            "color": "rgb(122, 169, 255)",
+            "borderColor": "rgb(38, 51, 74)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "12px",
+            "lineHeight": "22px",
+            "padding": "0px 20px",
+            "margin": "0px"
+          },
+          "content": {
+            "className": "content",
+            "rect": {
+              "x": 188,
+              "y": 100,
+              "width": 1100,
+              "height": 900
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "20px 20px 120px",
+            "margin": "0px"
+          },
+          "routeRoot": {
+            "className": "",
+            "rect": {
+              "x": 235,
+              "y": 259,
+              "width": 1006,
+              "height": 432
+            },
+            "display": "table",
+            "gridTemplateColumns": "none",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "labels": [
+            "◇",
+            "⌂",
+            "$",
+            "◉",
+            "▥",
+            "☰",
+            "F\n·\nactor\n⌄",
+            "Keepers",
+            "Get Started",
+            "Manage Vaults",
+            "Activity",
+            "ALL ACTIVITY⌄",
+            "KEEPER",
+            "AMOUNT",
+            "WALLET / DEX"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "narrow",
+      "width": 390,
+      "height": 844,
+      "screenshot": "routes-narrow.png",
+      "screenshotSha256": "9ded8b7116e34afd1375c1b902868f4f457ecc4ae0d1189c4582df6a799c5441",
+      "routes": [
+        {
+          "id": "markets",
+          "path": "/",
+          "screenshot": "local-visual/markets-narrow.png",
+          "screenshotSha256": "dd87a5ec7996296b6a15e5c49b4a5235c392c8535315780a6d6139fe88ca96e3",
+          "title": "Markets · Factor Cleanroom",
+          "url": "http://127.0.0.1:45751/",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "documentWidth": 375,
+          "horizontalOverflow": false,
+          "archivedDashboardMetric": false,
+          "expectedText": [
+            {
+              "value": "Markets",
+              "present": true
+            },
+            {
+              "value": "cbBTC Junior",
+              "present": true
+            },
+            {
+              "value": "cbBTC Senior",
+              "present": true
+            },
+            {
+              "value": "VIEW ASSET",
+              "present": true
+            }
+          ],
+          "testIdCount": 1,
+          "publicKeeperCardCount": 0,
+          "advancedCardCount": 0,
+          "activityHeaders": [],
+          "routeTabs": [],
+          "forbiddenInteractiveLabels": [],
+          "localSafetyScope": true,
+          "body": {
+            "className": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 375,
+              "height": 1606
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 17, 17)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "nav": {
+            "className": "sidebar",
+            "rect": {
+              "x": -221,
+              "y": 49,
+              "width": 221,
+              "height": 795
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgb(20, 20, 19)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgb(34, 34, 34)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "top": {
+            "className": "topbar",
+            "rect": {
+              "x": 0,
+              "y": 49,
+              "width": 375,
+              "height": 51
+            },
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 17, 17)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgb(34, 34, 34)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px 14px",
+            "margin": "0px"
+          },
+          "network": {
+            "className": "network-bar",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 375,
+              "height": 49
+            },
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 24, 39)",
+            "color": "rgb(122, 169, 255)",
+            "borderColor": "rgb(38, 51, 74)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "12px",
+            "lineHeight": "22px",
+            "padding": "0px 20px",
+            "margin": "0px"
+          },
+          "content": {
+            "className": "content",
+            "rect": {
+              "x": 0,
+              "y": 100,
+              "width": 375,
+              "height": 1506
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px 20px 90px",
+            "margin": "0px"
+          },
+          "routeRoot": {
+            "className": "markets-grid",
+            "rect": {
+              "x": 20,
+              "y": 100,
+              "width": 335,
+              "height": 1416
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "labels": [
+            "◇",
+            "⌂\nMarkets",
+            "$\nPortfolio",
+            "◉\nDashboard",
+            "▥\nKeepers",
+            "☰",
+            "F\n·\nactor\n⌄",
+            "Markets",
+            "cbBTC Junior",
+            "VIEW ASSET",
+            "cbBTC Senior",
+            "VIEW ASSET"
+          ]
+        },
+        {
+          "id": "junior",
+          "path": "/junior",
+          "screenshot": "local-visual/junior-narrow.png",
+          "screenshotSha256": "ea95b657b69a0b7b4225d8cfc4732f8f3fc18000510f2446ec40657310aeab90",
+          "title": "junior · Factor Cleanroom",
+          "url": "http://127.0.0.1:45751/junior",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "documentWidth": 375,
+          "horizontalOverflow": false,
+          "archivedDashboardMetric": false,
+          "expectedText": [
+            {
+              "value": "cbBTC Junior",
+              "present": true
+            },
+            {
+              "value": "CURRENT EXPOSURE",
+              "present": true
+            },
+            {
+              "value": "ENTER AN AMOUNT",
+              "present": true
+            }
+          ],
+          "testIdCount": 1,
+          "publicKeeperCardCount": 0,
+          "advancedCardCount": 0,
+          "activityHeaders": [],
+          "routeTabs": [],
+          "forbiddenInteractiveLabels": [],
+          "localSafetyScope": true,
+          "body": {
+            "className": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 375,
+              "height": 2064.84375
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 17, 17)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "nav": {
+            "className": "sidebar",
+            "rect": {
+              "x": -221,
+              "y": 49,
+              "width": 221,
+              "height": 795
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgb(20, 20, 19)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgb(34, 34, 34)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "top": {
+            "className": "topbar",
+            "rect": {
+              "x": 0,
+              "y": 49,
+              "width": 375,
+              "height": 51
+            },
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 17, 17)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgb(34, 34, 34)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px 14px",
+            "margin": "0px"
+          },
+          "network": {
+            "className": "network-bar",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 375,
+              "height": 49
+            },
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 24, 39)",
+            "color": "rgb(122, 169, 255)",
+            "borderColor": "rgb(38, 51, 74)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "12px",
+            "lineHeight": "22px",
+            "padding": "0px 20px",
+            "margin": "0px"
+          },
+          "content": {
+            "className": "content",
+            "rect": {
+              "x": 0,
+              "y": 100,
+              "width": 375,
+              "height": 1964.84375
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px 20px 90px",
+            "margin": "0px"
+          },
+          "routeRoot": {
+            "className": "asset-layout",
+            "rect": {
+              "x": 20,
+              "y": 100,
+              "width": 335,
+              "height": 1874.84375
+            },
+            "display": "grid",
+            "gridTemplateColumns": "335px",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "labels": [
+            "◇",
+            "⌂\nMarkets",
+            "$\nPortfolio",
+            "◉\nDashboard",
+            "▥\nKeepers",
+            "☰",
+            "F\n·\nactor\n⌄",
+            "cbBTC Junior",
+            "Leverage multiple",
+            "BACKTEST",
+            "HISTORY",
+            "1M",
+            "3M",
+            "6M",
+            "1Y",
+            "ALL",
+            "OVERVIEW",
+            "TRANSACTIONS",
+            "Description",
+            "Target Exposure (Volatility Multiple)",
+            "Funding Rate",
+            "↓",
+            "ENTER AN AMOUNT",
+            "MINT",
+            "REDEEM",
+            "DIRECT",
+            "VAULT",
+            "ROUTER"
+          ]
+        },
+        {
+          "id": "senior",
+          "path": "/senior",
+          "screenshot": "local-visual/senior-narrow.png",
+          "screenshotSha256": "1b116a6b58c47c9f2eddf27b958a13ed28bcff5e71e11b52cf92e797dcfa5fe0",
+          "title": "senior · Factor Cleanroom",
+          "url": "http://127.0.0.1:45751/senior",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "documentWidth": 375,
+          "horizontalOverflow": false,
+          "archivedDashboardMetric": false,
+          "expectedText": [
+            {
+              "value": "cbBTC Senior",
+              "present": true
+            },
+            {
+              "value": "APY",
+              "present": true
+            },
+            {
+              "value": "ENTER AN AMOUNT",
+              "present": true
+            }
+          ],
+          "testIdCount": 1,
+          "publicKeeperCardCount": 0,
+          "advancedCardCount": 0,
+          "activityHeaders": [],
+          "routeTabs": [],
+          "forbiddenInteractiveLabels": [],
+          "localSafetyScope": true,
+          "body": {
+            "className": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 375,
+              "height": 2012.84375
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 17, 17)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "nav": {
+            "className": "sidebar",
+            "rect": {
+              "x": -221,
+              "y": 49,
+              "width": 221,
+              "height": 795
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgb(20, 20, 19)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgb(34, 34, 34)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "top": {
+            "className": "topbar",
+            "rect": {
+              "x": 0,
+              "y": 49,
+              "width": 375,
+              "height": 51
+            },
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 17, 17)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgb(34, 34, 34)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px 14px",
+            "margin": "0px"
+          },
+          "network": {
+            "className": "network-bar",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 375,
+              "height": 49
+            },
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 24, 39)",
+            "color": "rgb(122, 169, 255)",
+            "borderColor": "rgb(38, 51, 74)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "12px",
+            "lineHeight": "22px",
+            "padding": "0px 20px",
+            "margin": "0px"
+          },
+          "content": {
+            "className": "content",
+            "rect": {
+              "x": 0,
+              "y": 100,
+              "width": 375,
+              "height": 1912.84375
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px 20px 90px",
+            "margin": "0px"
+          },
+          "routeRoot": {
+            "className": "asset-layout",
+            "rect": {
+              "x": 20,
+              "y": 100,
+              "width": 335,
+              "height": 1822.84375
+            },
+            "display": "grid",
+            "gridTemplateColumns": "335px",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "labels": [
+            "◇",
+            "⌂\nMarkets",
+            "$\nPortfolio",
+            "◉\nDashboard",
+            "▥\nKeepers",
+            "☰",
+            "F\n·\nactor\n⌄",
+            "cbBTC Senior",
+            "Annual Interest Rate",
+            "1M",
+            "3M",
+            "6M",
+            "1Y",
+            "ALL",
+            "OVERVIEW",
+            "TRANSACTIONS",
+            "Description",
+            "Yield Source",
+            "Redemption",
+            "↓",
+            "ENTER AN AMOUNT",
+            "MINT",
+            "REDEEM",
+            "DIRECT",
+            "VAULT",
+            "ROUTER"
+          ]
+        },
+        {
+          "id": "portfolio-disconnected",
+          "path": "/portfolio",
+          "screenshot": "local-visual/portfolio-disconnected-narrow.png",
+          "screenshotSha256": "6dfadd4f991e356d51340c8620c56afa367879918664fe88f310017a40e7d0b3",
+          "title": "portfolio · Factor Cleanroom",
+          "url": "http://127.0.0.1:45751/portfolio",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "documentWidth": 375,
+          "horizontalOverflow": false,
+          "archivedDashboardMetric": false,
+          "expectedText": [
+            {
+              "value": "Portfolio",
+              "present": true
+            },
+            {
+              "value": "Connect your wallet to view your portfolio.",
+              "present": true
+            }
+          ],
+          "testIdCount": 1,
+          "publicKeeperCardCount": 0,
+          "advancedCardCount": 0,
+          "activityHeaders": [],
+          "routeTabs": [],
+          "forbiddenInteractiveLabels": [],
+          "localSafetyScope": true,
+          "body": {
+            "className": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 375,
+              "height": 934
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 17, 17)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "nav": {
+            "className": "sidebar",
+            "rect": {
+              "x": -221,
+              "y": 49,
+              "width": 221,
+              "height": 795
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgb(20, 20, 19)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgb(34, 34, 34)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "top": {
+            "className": "topbar",
+            "rect": {
+              "x": 0,
+              "y": 49,
+              "width": 375,
+              "height": 51
+            },
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 17, 17)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgb(34, 34, 34)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px 14px",
+            "margin": "0px"
+          },
+          "network": {
+            "className": "network-bar",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 375,
+              "height": 49
+            },
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 24, 39)",
+            "color": "rgb(122, 169, 255)",
+            "borderColor": "rgb(38, 51, 74)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "12px",
+            "lineHeight": "22px",
+            "padding": "0px 20px",
+            "margin": "0px"
+          },
+          "content": {
+            "className": "content",
+            "rect": {
+              "x": 0,
+              "y": 100,
+              "width": 375,
+              "height": 834
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px 20px 90px",
+            "margin": "0px"
+          },
+          "routeRoot": {
+            "className": "portfolio-page portfolio-page--empty",
+            "rect": {
+              "x": 20,
+              "y": 100,
+              "width": 335,
+              "height": 744
+            },
+            "display": "grid",
+            "gridTemplateColumns": "335px",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "labels": [
+            "◇",
+            "⌂\nMarkets",
+            "$\nPortfolio",
+            "◉\nDashboard",
+            "▥\nKeepers",
+            "☰",
+            "F\n·\nactor\n⌄",
+            "Portfolio"
+          ]
+        },
+        {
+          "id": "dashboard",
+          "path": "/dash",
+          "screenshot": "local-visual/dashboard-narrow.png",
+          "screenshotSha256": "6fa183e4afca57cc7a8a4e0dddbc3fd5932b157e86d9af004ff121ea08db3d37",
+          "title": "dash · Factor Cleanroom",
+          "url": "http://127.0.0.1:45751/dash",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "documentWidth": 375,
+          "horizontalOverflow": false,
+          "archivedDashboardMetric": false,
+          "expectedText": [
+            {
+              "value": "Dashboard",
+              "present": true
+            },
+            {
+              "value": "PERP RESERVE AUM",
+              "present": true
+            },
+            {
+              "value": "MULTIPLIER DR",
+              "present": true
+            },
+            {
+              "value": "SYSTEM DR",
+              "present": true
+            }
+          ],
+          "testIdCount": 1,
+          "publicKeeperCardCount": 0,
+          "advancedCardCount": 0,
+          "activityHeaders": [],
+          "routeTabs": [],
+          "forbiddenInteractiveLabels": [],
+          "localSafetyScope": true,
+          "body": {
+            "className": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 375,
+              "height": 2275.625
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 17, 17)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "nav": {
+            "className": "sidebar",
+            "rect": {
+              "x": -221,
+              "y": 49,
+              "width": 221,
+              "height": 795
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgb(20, 20, 19)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgb(34, 34, 34)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "top": {
+            "className": "topbar",
+            "rect": {
+              "x": 0,
+              "y": 49,
+              "width": 375,
+              "height": 51
+            },
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 17, 17)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgb(34, 34, 34)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px 14px",
+            "margin": "0px"
+          },
+          "network": {
+            "className": "network-bar",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 375,
+              "height": 49
+            },
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 24, 39)",
+            "color": "rgb(122, 169, 255)",
+            "borderColor": "rgb(38, 51, 74)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "12px",
+            "lineHeight": "22px",
+            "padding": "0px 20px",
+            "margin": "0px"
+          },
+          "content": {
+            "className": "content",
+            "rect": {
+              "x": 0,
+              "y": 100,
+              "width": 375,
+              "height": 2175.625
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px 20px 90px",
+            "margin": "0px"
+          },
+          "routeRoot": {
+            "className": "page-head page-head--plain",
+            "rect": {
+              "x": 20,
+              "y": 100,
+              "width": 335,
+              "height": 64
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "5px 0px 0px",
+            "margin": "0px 0px 26px"
+          },
+          "labels": [
+            "◇",
+            "⌂\nMarkets",
+            "$\nPortfolio",
+            "◉\nDashboard",
+            "▥\nKeepers",
+            "☰",
+            "F\n·\nactor\n⌄",
+            "Dashboard",
+            "Multiplier",
+            "Junior reserves · LOCAL",
+            "TRANCHE",
+            "EXPIRATION",
+            "CDR",
+            "VALUE (cbBTC)",
+            "Senior reserves · LOCAL",
+            "TRANCHE",
+            "EXPIRATION",
+            "CDR",
+            "VALUE (cbBTC)"
+          ]
+        },
+        {
+          "id": "keepers-get-started",
+          "path": "/keepers",
+          "screenshot": "local-visual/keepers-get-started-narrow.png",
+          "screenshotSha256": "9ded8b7116e34afd1375c1b902868f4f457ecc4ae0d1189c4582df6a799c5441",
+          "title": "keepers · Factor Cleanroom",
+          "url": "http://127.0.0.1:45751/keepers",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "documentWidth": 375,
+          "horizontalOverflow": false,
+          "archivedDashboardMetric": false,
+          "expectedText": [
+            {
+              "value": "Keepers",
+              "present": true
+            },
+            {
+              "value": "Get Started",
+              "present": true
+            },
+            {
+              "value": "Manage Vaults",
+              "present": true
+            },
+            {
+              "value": "Activity",
+              "present": true
+            },
+            {
+              "value": "Both Keepers",
+              "present": true
+            },
+            {
+              "value": "cbBTC-Jr Keeper",
+              "present": true
+            },
+            {
+              "value": "cbBTC-Sr Keeper",
+              "present": true
+            }
+          ],
+          "testIdCount": 3,
+          "publicKeeperCardCount": 3,
+          "advancedCardCount": 0,
+          "activityHeaders": [],
+          "routeTabs": [
+            {
+              "label": "Get Started",
+              "active": true
+            },
+            {
+              "label": "Manage Vaults",
+              "active": false
+            },
+            {
+              "label": "Activity",
+              "active": false
+            }
+          ],
+          "forbiddenInteractiveLabels": [],
+          "localSafetyScope": true,
+          "body": {
+            "className": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 375,
+              "height": 2384
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 17, 17)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "nav": {
+            "className": "sidebar",
+            "rect": {
+              "x": -221,
+              "y": 49,
+              "width": 221,
+              "height": 795
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgb(20, 20, 19)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgb(34, 34, 34)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "top": {
+            "className": "topbar",
+            "rect": {
+              "x": 0,
+              "y": 49,
+              "width": 375,
+              "height": 51
+            },
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 17, 17)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgb(34, 34, 34)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px 14px",
+            "margin": "0px"
+          },
+          "network": {
+            "className": "network-bar",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 375,
+              "height": 49
+            },
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 24, 39)",
+            "color": "rgb(122, 169, 255)",
+            "borderColor": "rgb(38, 51, 74)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "12px",
+            "lineHeight": "22px",
+            "padding": "0px 20px",
+            "margin": "0px"
+          },
+          "content": {
+            "className": "content",
+            "rect": {
+              "x": 0,
+              "y": 100,
+              "width": 375,
+              "height": 2284
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px 20px 90px",
+            "margin": "0px"
+          },
+          "routeRoot": {
+            "className": "keeper-public-card",
+            "rect": {
+              "x": 20,
+              "y": 353,
+              "width": 335,
+              "height": 623
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgba(122, 169, 255, 0.035)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgb(91, 120, 175)",
+            "borderRadius": "10px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "20px",
+            "margin": "0px"
+          },
+          "labels": [
+            "◇",
+            "⌂\nMarkets",
+            "$\nPortfolio",
+            "◉\nDashboard",
+            "▥\nKeepers",
+            "☰",
+            "F\n·\nactor\n⌄",
+            "Keepers",
+            "Get Started",
+            "Manage Vaults",
+            "Activity",
+            "Both Keepers",
+            "cbBTC-Jr Keeper",
+            "DETAILS",
+            "cbBTC-Sr Keeper",
+            "DETAILS"
+          ]
+        },
+        {
+          "id": "keepers-manage-vaults",
+          "path": "/keepers/advanced",
+          "screenshot": "local-visual/keepers-manage-vaults-narrow.png",
+          "screenshotSha256": "3e7a715ebd66a496cbafb88bd725f5044208df09fe87648950229e9c5f4b372a",
+          "title": "keepers/advanced · Factor Cleanroom",
+          "url": "http://127.0.0.1:45751/keepers/advanced",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "documentWidth": 375,
+          "horizontalOverflow": false,
+          "archivedDashboardMetric": false,
+          "expectedText": [
+            {
+              "value": "Manage Vaults",
+              "present": true
+            },
+            {
+              "value": "YOUR POSITION",
+              "present": true
+            },
+            {
+              "value": "Wallet not connected",
+              "present": true
+            },
+            {
+              "value": "DEPOSIT",
+              "present": true
+            },
+            {
+              "value": "WITHDRAW",
+              "present": true
+            }
+          ],
+          "testIdCount": 2,
+          "publicKeeperCardCount": 0,
+          "advancedCardCount": 2,
+          "activityHeaders": [],
+          "routeTabs": [
+            {
+              "label": "Get Started",
+              "active": false
+            },
+            {
+              "label": "Manage Vaults",
+              "active": true
+            },
+            {
+              "label": "Activity",
+              "active": false
+            }
+          ],
+          "forbiddenInteractiveLabels": [],
+          "localSafetyScope": true,
+          "body": {
+            "className": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 375,
+              "height": 1567
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 17, 17)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "nav": {
+            "className": "sidebar",
+            "rect": {
+              "x": -221,
+              "y": 49,
+              "width": 221,
+              "height": 795
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgb(20, 20, 19)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgb(34, 34, 34)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "top": {
+            "className": "topbar",
+            "rect": {
+              "x": 0,
+              "y": 49,
+              "width": 375,
+              "height": 51
+            },
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 17, 17)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgb(34, 34, 34)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px 14px",
+            "margin": "0px"
+          },
+          "network": {
+            "className": "network-bar",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 375,
+              "height": 49
+            },
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 24, 39)",
+            "color": "rgb(122, 169, 255)",
+            "borderColor": "rgb(38, 51, 74)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "12px",
+            "lineHeight": "22px",
+            "padding": "0px 20px",
+            "margin": "0px"
+          },
+          "content": {
+            "className": "content",
+            "rect": {
+              "x": 0,
+              "y": 100,
+              "width": 375,
+              "height": 1467
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px 20px 90px",
+            "margin": "0px"
+          },
+          "routeRoot": {
+            "className": "keeper-advanced-card",
+            "rect": {
+              "x": 20,
+              "y": 231,
+              "width": 335,
+              "height": 623
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgb(34, 34, 34)",
+            "borderRadius": "10px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "16px",
+            "margin": "0px"
+          },
+          "labels": [
+            "◇",
+            "⌂\nMarkets",
+            "$\nPortfolio",
+            "◉\nDashboard",
+            "▥\nKeepers",
+            "☰",
+            "F\n·\nactor\n⌄",
+            "Keepers",
+            "Get Started",
+            "Manage Vaults",
+            "Activity",
+            "cbBTC-Jr Keeper",
+            "CONNECT TO DEPOSIT",
+            "WITHDRAW",
+            "cbBTC-Sr Keeper",
+            "CONNECT TO DEPOSIT",
+            "WITHDRAW"
+          ]
+        },
+        {
+          "id": "keepers-activity",
+          "path": "/keepers/activity",
+          "screenshot": "local-visual/keepers-activity-narrow.png",
+          "screenshotSha256": "8d4b94a8a055708114de00f04e1f0be52eb9db4cb443a658a19094b7be8c14e8",
+          "title": "keepers/activity · Factor Cleanroom",
+          "url": "http://127.0.0.1:45751/keepers/activity",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "documentWidth": 375,
+          "horizontalOverflow": false,
+          "archivedDashboardMetric": false,
+          "expectedText": [
+            {
+              "value": "Activity",
+              "present": true
+            },
+            {
+              "value": "ALL ACTIVITY",
+              "present": true
+            },
+            {
+              "value": "KEEPER",
+              "present": true
+            },
+            {
+              "value": "AMOUNT",
+              "present": true
+            },
+            {
+              "value": "NO LOCAL ACTIVITY",
+              "present": true
+            }
+          ],
+          "testIdCount": 1,
+          "publicKeeperCardCount": 0,
+          "advancedCardCount": 0,
+          "activityHeaders": [
+            "ALL ACTIVITY⌄",
+            "KEEPER",
+            "AMOUNT"
+          ],
+          "routeTabs": [
+            {
+              "label": "Get Started",
+              "active": false
+            },
+            {
+              "label": "Manage Vaults",
+              "active": false
+            },
+            {
+              "label": "Activity",
+              "active": true
+            }
+          ],
+          "forbiddenInteractiveLabels": [],
+          "localSafetyScope": true,
+          "body": {
+            "className": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 375,
+              "height": 844
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 17, 17)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "nav": {
+            "className": "sidebar",
+            "rect": {
+              "x": -221,
+              "y": 49,
+              "width": 221,
+              "height": 795
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgb(20, 20, 19)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgb(34, 34, 34)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "top": {
+            "className": "topbar",
+            "rect": {
+              "x": 0,
+              "y": 49,
+              "width": 375,
+              "height": 51
+            },
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 17, 17)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgb(34, 34, 34)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px 14px",
+            "margin": "0px"
+          },
+          "network": {
+            "className": "network-bar",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 375,
+              "height": 49
+            },
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "background": "rgb(17, 24, 39)",
+            "color": "rgb(122, 169, 255)",
+            "borderColor": "rgb(38, 51, 74)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "12px",
+            "lineHeight": "22px",
+            "padding": "0px 20px",
+            "margin": "0px"
+          },
+          "content": {
+            "className": "content",
+            "rect": {
+              "x": 0,
+              "y": 100,
+              "width": 375,
+              "height": 653
+            },
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px 20px 90px",
+            "margin": "0px"
+          },
+          "routeRoot": {
+            "className": "",
+            "rect": {
+              "x": 20,
+              "y": 231,
+              "width": 650,
+              "height": 432
+            },
+            "display": "table",
+            "gridTemplateColumns": "none",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgba(255, 255, 255, 0.87)",
+            "borderColor": "rgba(255, 255, 255, 0.87)",
+            "borderRadius": "0px",
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "lineHeight": "22px",
+            "padding": "0px",
+            "margin": "0px"
+          },
+          "labels": [
+            "◇",
+            "⌂\nMarkets",
+            "$\nPortfolio",
+            "◉\nDashboard",
+            "▥\nKeepers",
+            "☰",
+            "F\n·\nactor\n⌄",
+            "Keepers",
+            "Get Started",
+            "Manage Vaults",
+            "Activity",
+            "ALL ACTIVITY⌄",
+            "KEEPER",
+            "AMOUNT",
+            "WALLET / DEX"
+          ]
+        }
+      ]
+    }
+  ]
+}

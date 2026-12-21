@@ -1,0 +1,69 @@
+{
+  "schema": "twofactor-governance-monitoring-rehearsal-v1",
+  "date": "2026-12-01",
+  "classification": "LOCAL-CLEANROOM/BNB-DESIGN",
+  "productionSolidityChanged": false,
+  "governance": {
+    "timelockTestsPassed": 3,
+    "deploymentDrillTestsPassed": 5,
+    "failed": 0
+  },
+  "keeperUnitTests": {
+    "passed": 41,
+    "failed": 0,
+    "optInSkipped": 2
+  },
+  "decisionRegister": {
+    "confirmedDivergences": 19,
+    "unknown": 3,
+    "consistent": true
+  },
+  "soak": {
+    "cycles": 1000,
+    "seed": 20261201,
+    "passed": true,
+    "sendAttempts": 76,
+    "uniqueTransactionHashes": 76,
+    "confirmed": 66,
+    "revertedAndReconciled": 10,
+    "rpcFailovers": 485,
+    "simulations": 2316,
+    "restarts": 11,
+    "ambiguousSendAttempts": 1,
+    "blockedAfterAmbiguousEvents": 20
+  },
+  "anvil": {
+    "chainId": 31337,
+    "components": 24,
+    "integrationTestPassed": true,
+    "preservedRunCompleted": true,
+    "rpcFailovers": 1,
+    "submittedAndConfirmed": [
+      "controller_rebalance",
+      "controller_upkeep",
+      "controller_upkeep",
+      "controller_rollover"
+    ]
+  },
+  "monitoring": {
+    "finalStatus": "degraded",
+    "pendingSubmission": false,
+    "receiptConfirmedEvents": 4,
+    "warningAlerts": 4,
+    "hardErrors": 1,
+    "openItem": {
+      "task": "usd_vault_upkeep",
+      "selector": "0xf0b62b3b",
+      "decoded": "OpUnavailable(\"min size\")",
+      "decision": "DO_NOT_ALLOWLIST_WITHOUT_TARGET_EVIDENCE"
+    }
+  },
+  "artifacts": {
+    "keeper-soak-result.json": "4dbf8384ed5e1c7073634da66155cabcec9b1a1c32c45579ba9141750027b7b8",
+    "anvil-result.json": "76cee2a7817a47c6db96a77d788123501cb9b1aafb8ffe56516bf994e8ba75ba",
+    "anvil-deployment.json": "9210e363c88d4a2041ae112abc885f6ebecd5a231707f4871642a71c8848a090",
+    "keeper-health.json": "969748cb218dcaf1e4206db66527effcfc04e85b36d034ef9e6a0ed4f226cc12",
+    "keeper-metrics.prom": "6b5998559562e8b0d64f560550dec8cb1bc55530df53c683135e20f5c2b3437f",
+    "keeper-alerts.jsonl": "d3f9192d2e37d37eaf8010d328b5235740818a1b44ec731d45a4afdddad561d7"
+  }
+}

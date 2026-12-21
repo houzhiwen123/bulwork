@@ -1,0 +1,71 @@
+{
+  "block": 71454176,
+  "chainId": 8453,
+  "hash": "0x80046d2a9e90b87c22e59cc6aa50f43e5686d5c2b4ef061bf182fa62092a8285",
+  "markets": {
+    "controller": {
+      "address": "0x682f3a053b0260dad4ebeee3924b1618b330a200",
+      "systemDeviations": [
+        "1051525519936916674",
+        "999045338893109030"
+      ],
+      "targetPerpJrVM": "1333333333000000000",
+      "targetSystemRatio": "2847475019000000000",
+      "valueCap": "2500000000"
+    },
+    "jrVault": {
+      "address": "0xebee489b84c1b3408838a87a691a4370aed139db",
+      "eqDRRange": [
+        "1053564994000000000",
+        "1230000000000000000"
+      ],
+      "maxFlashFeePerc": "5000000000000000",
+      "minRebalanceVal": "100000",
+      "rebalanceFreqSec": "28800",
+      "rebalanceOffsetSec": "2400",
+      "targetDR": "1053564994000000000"
+    },
+    "srVault": {
+      "address": "0x805d7ee7f03de39f2f30f3a7069c6d46642398cb",
+      "eqDRRange": [
+        "1050706901900000000",
+        "1056410040700000000"
+      ],
+      "maxFlashFeePerc": "5000000000000000",
+      "minRebalanceVal": "100000",
+      "rebalanceFreqSec": "28800",
+      "rebalanceOffsetSec": "3000",
+      "targetDR": "1053564994000000000"
+    },
+    "usdVault": {
+      "activeRebalanceDelaySec": "1800",
+      "address": "0xe356d1ed9ad82ccc79e70f50abce08057e8d75f3",
+      "eqDRRange": [
+        "1047835644900000000",
+        "1059242161600000000"
+      ],
+      "maxDeploymentVelocityPerc": "330000000000000000",
+      "maxFlashMintFeePerc": "5000000000000000",
+      "maxFlashRedeemFeePerc": "5000000000000000",
+      "maxUnderlyingDeviationPerc": "50000000000000000",
+      "maxUsdDeviationPerc": "5000000000000000",
+      "minOpUsdVal": "250000000000000000000",
+      "oracleDeviationPerc": "10000000000000000",
+      "rebalanceCapacity": [
+        "0",
+        "44911069295640000000000",
+        "0",
+        "1051525519936916674",
+        "6287207900631",
+        "142555379",
+        "5747036735807773",
+        "44937622348471",
+        "426838268",
+        "1332060451524463594"
+      ],
+      "rebalanceFreqSec": "28800",
+      "rebalanceOffsetSec": "3600",
+      "targetDR": "1053564994000000000"
+    }
+  }
+}

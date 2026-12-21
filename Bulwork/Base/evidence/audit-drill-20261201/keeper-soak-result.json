@@ -1,0 +1,61 @@
+{
+  "ambiguous": {
+    "blockedEvents": 20,
+    "pendingStatus": "ambiguous",
+    "sendAttempts": 1
+  },
+  "attestationDrift": {
+    "attestationDriftRejected": true,
+    "noSendAfterDrift": true,
+    "noSimulationAfterDrift": true
+  },
+  "classification": "LOCAL-CLEANROOM/BNB-DESIGN",
+  "cyclesRequested": 1000,
+  "invariants": {
+    "allSentTransactionsReconciled": true,
+    "attestationDriftRejected": true,
+    "blockedAfterRestart": true,
+    "exactlyOneSendAttempt": true,
+    "finalSingleFlightEmpty": true,
+    "firstResultAmbiguous": true,
+    "noConcurrentSend": true,
+    "noSendAfterDrift": true,
+    "noSimulationAfterDrift": true,
+    "persistentAmbiguousLock": true,
+    "receiptPendingObserved": true,
+    "receiptRevertObserved": true,
+    "restartWhilePendingObserved": true,
+    "rpcFailoverObserved": true,
+    "uniqueTransactionHashes": true
+  },
+  "main": {
+    "confirmed": 66,
+    "events": {
+      "alert": 571,
+      "idle": 696,
+      "receipt_confirmed": 66,
+      "receipt_pending": 152,
+      "receipt_reverted": 10,
+      "rpc_failover": 485,
+      "simulation": 2316,
+      "snapshot": 772,
+      "submission_preflight": 12,
+      "submitted": 76
+    },
+    "restarts": 11,
+    "reverted": 10,
+    "rpcFailovers": 485,
+    "sendAttempts": 76,
+    "statuses": {
+      "idle": 696,
+      "receipt_confirmed": 66,
+      "receipt_pending": 152,
+      "receipt_reverted": 10,
+      "submitted": 76
+    },
+    "uniqueTransactionHashes": 76
+  },
+  "passed": true,
+  "schemaVersion": 1,
+  "seed": 20261201
+}

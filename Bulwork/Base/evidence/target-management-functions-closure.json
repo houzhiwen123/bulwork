@@ -1,0 +1,76 @@
+{
+  "schema": "twofactor-cleanroom.target-management-functions-closure.v1",
+  "chainId": 8453,
+  "pinnedBlock": 54990962,
+  "historicalTermBlocks": [53480533, 53491334],
+  "status": "19_OF_19_PUBLIC_ENTRIES_CLOSED",
+  "storageCompatibility": {
+    "publicBehavior": "TARGET_LOCAL_EXACT_FOR_COVERED_VECTORS",
+    "dropInTargetProxyUpgrade": false,
+    "reason": "The pre-existing clean-room USD Vault froze perpSr before underlying; the target application slots use the opposite order. Local frozen storage was preserved."
+  },
+  "target": {
+    "usdVault": {
+      "proxy": "0xe356D1Ed9AD82cCc79E70F50aBCE08057e8d75F3",
+      "implementation": "0xF85EE52a320F2B8CF4E670cd40D8218519FDaACF",
+      "runtimeCodehash": "0x8154d40af93b7d547f9f706103bf7c5a794e8f19c24e04710b4e72d463d780a4"
+    },
+    "perpSr": {
+      "proxy": "0x4be28E7597A928835245a10E9161E0c44687b70b",
+      "implementation": "0x96fC14b136300f9136C0d589Ed7a787B66571574",
+      "runtimeCodehash": "0x8e01b75f6fea2f350c20251d68f1da319eb892dc96fcacdcc9c7700af40e82a0"
+    },
+    "perpJr": {
+      "proxy": "0x8cd04668292dC32F519972495C179E4f02C0e8AB",
+      "implementation": "0x8e9ED1138060434E56A5f7965017391C93631529",
+      "runtimeCodehash": "0x3c1c15d9fd1529b7c8045877a581eb564b0797bb1d2e21453c140b0338f023b0"
+    }
+  },
+  "closedEntries": {
+    "perpSr": ["init(string,string,address,address)"],
+    "perpJr": ["init(string,string,address,address)"],
+    "usdVault": [
+      "ONE()",
+      "burn(uint256)",
+      "burnFrom(address,uint256)",
+      "init(string,string,address,address,address)",
+      "keeper()",
+      "maxAcceptableTerms()",
+      "oracleDeviationPerc()",
+      "pause()",
+      "paused()",
+      "unpause()",
+      "updateDexStrategy(address)",
+      "updateHealthCheckParams(address,uint64,uint64)",
+      "updateKeeper(address)",
+      "updateOpLimits(uint128,uint64,uint64)",
+      "updateOracleDeviationPerc(int64)",
+      "updateSessionParams(uint32,uint32,uint32,uint64)",
+      "updateTargetDR(uint96,(uint96,uint96))"
+    ]
+  },
+  "selectors": {
+    "InvalidInitialization()": "0xf92ee8a9",
+    "OwnableUnauthorizedAccount(address)": "0x118cdaa7",
+    "UnauthorizedCall()": "0x7bf6a16f",
+    "InvalidPerc()": "0xcdc62692",
+    "InvalidParamDefn()": "0xd126d255",
+    "InvalidRange()": "0x561ce9bb",
+    "OpUnavailable(string)": "0xf0b62b3b",
+    "EnforcedPause()": "0xd93c0665",
+    "VaultInitialized()": "0x13056cf1"
+  },
+  "evidence": [
+    "evidence/probe-tests/TargetManagementFunctionsProbe.t.sol",
+    "test/differential/TargetManagementFunctionsProbe.t.sol",
+    "test/differential/UsdVaultManagementDifferential.t.sol",
+    "test/UsdVaultManagement.t.sol"
+  ],
+  "safety": {
+    "publicReadOnlyRpc": true,
+    "localForkAndMocksOnly": true,
+    "walletOrPrivateKeyUsed": false,
+    "transactionBroadcast": false,
+    "targetStorageModified": false
+  }
+}

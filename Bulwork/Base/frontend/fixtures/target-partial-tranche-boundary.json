@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "classification": "TARGET-PUBLIC-READ-ONLY/BOUNDED-PARTIAL-MATURE-TRANCHE-CLOSURE",
+  "observedAt": "2026-11-30T01:30:39.096Z",
+  "constraints": {
+    "publicNaturalAddress": true,
+    "publicApiAndArchiveRpcOnly": true,
+    "privateKeyUsed": false,
+    "signatureRequested": false,
+    "transactionBroadcast": false,
+    "dealOrStoreUsed": false,
+    "targetSourceOrBundleRead": false
+  },
+  "boundaries": {
+    "apiCurrentBondCount": 14,
+    "apiOlderBondCount": 0,
+    "matureClaimableSideCount": 1,
+    "matureClaimableSides": [
+      {
+        "class": "JR",
+        "token": "0x1cc60029d6ef7f87ef77cd515267528c562d2b9e",
+        "symbol": "cbBTC-JR-0xb557",
+        "claim": "81307",
+        "supply": "7081492348",
+        "bondId": "0xd6f5d200f9b26fb7163b213bf6208531e2371eedea92e86d9352fe2677a1b557",
+        "maturityDate": "1792695600"
+      }
+    ]
+  },
+  "naturalHolder": {
+    "holder": "0xd7dAAA0648d72AFd2470e5B68B3Cf1c9Fd88c92b",
+    "tranche": "0x1cc60029d6ef7f87ef77cd515267528c562d2b9e",
+    "symbol": "cbBTC-JR-0xb557",
+    "acquisitionTransaction": "0x98fceb34a3ddb3b6ac1ed396fbb5250ce05cfb75c8827910aa4e13d6cee92173",
+    "acquisitionTransactionIndex": 125,
+    "maturityTransaction": "0x8aeb7a4bcd0c492110e3ff9ce1a82ddb2c6a392f8224dfa8bf5a21ffdf60e3c3",
+    "maturityTransactionIndex": 59
+  },
+  "snapshots": {
+    "historicalPartial": {
+      "block": 51777385,
+      "balance": "7081492348",
+      "totalSupply": "557643460666",
+      "isNonZero": true,
+      "isPartial": true,
+      "holderShareNumerator": "7081492348",
+      "holderShareDenominator": "557643460666",
+      "timestamp": 1790344117
+    },
+    "immediatelyBeforeMaturity": {
+      "block": 52953159,
+      "balance": "7081492348",
+      "totalSupply": "7081492348",
+      "isNonZero": true,
+      "isPartial": false,
+      "holderShareNumerator": "7081492348",
+      "holderShareDenominator": "7081492348",
+      "timestamp": 1792695665
+    },
+    "immediatelyAfterMaturity": {
+      "block": 52953160,
+      "balance": "7081492348",
+      "totalSupply": "7081492348",
+      "isNonZero": true,
+      "isPartial": false,
+      "holderShareNumerator": "7081492348",
+      "holderShareDenominator": "7081492348",
+      "timestamp": 1792695667
+    },
+    "latest": {
+      "block": 64059311,
+      "balance": "7081492348",
+      "totalSupply": "7081492348",
+      "isNonZero": true,
+      "isPartial": false,
+      "holderShareNumerator": "7081492348",
+      "holderShareDenominator": "7081492348"
+    }
+  },
+  "activePartialTargetRows": [
+    {
+      "token": "0x8eb9d18a2f4e9009a9bf6c8f8842196f6a04fd71",
+      "symbol": "cbBTC-SR-0xb442",
+      "balance": "38032",
+      "totalSupply": "2252837",
+      "targetBtcClaim": "-",
+      "targetUsdValue": "-",
+      "claimDivisionObservable": false
+    },
+    {
+      "token": "0xe37e4b7cd75cdb9fac3ea2723690665ea259494c",
+      "symbol": "cbBTC-JR-0x083e",
+      "balance": "998116",
+      "totalSupply": "1006082",
+      "targetBtcClaim": "-",
+      "targetUsdValue": "-",
+      "claimDivisionObservable": false
+    },
+    {
+      "token": "0x375d7faf44027d7b25c09ab0911659a6321651cc",
+      "symbol": "cbBTC-JR-0x43a0",
+      "balance": "2528495",
+      "totalSupply": "2548675",
+      "targetBtcClaim": "-",
+      "targetUsdValue": "-",
+      "claimDivisionObservable": false
+    }
+  ],
+  "conclusion": {
+    "status": "BOUNDED-NO-NATURAL-PARTIAL-MATURE-VECTOR",
+    "historicalNaturalPartialObserved": true,
+    "partialAtMaturityObserved": false,
+    "currentPartialMatureObserved": false,
+    "exactPartialHolderClaimDivisionDiscriminated": false,
+    "reason": "The natural holder owned only part of the tranche after its historical Controller exit, but all other supply had been burned before maturity. Current partial tranches display '-' for BTC Claim and USD Value, so no public natural state exposes the partial-holder mature claim division."
+  }
+}

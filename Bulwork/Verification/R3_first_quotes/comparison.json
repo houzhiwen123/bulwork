@@ -1,0 +1,14 @@
+{
+ "orders": 2,
+ "uniqueBlocks": 2,
+ "exact": {
+  "match": 2,
+  "bounds": 2,
+  "notes": 2,
+  "feeMatch": 2,
+  "shareMatch": 2
+ },
+ "errors": [],
+ "plannerVsRouter": [],
+ "nonzeroSimulatedFees": 2
+}

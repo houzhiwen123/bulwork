@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "classification": "LOCAL-CLEANROOM-SIMULATION",
+  "broadcastAllowed": false,
+  "fixedTimestamp": 1800000000,
+  "roles": {
+    "admin": "0x00000000000000000000000000000000000A11cE",
+    "controllerKeeper": "0x00000000000000000000000000000000000A11cE",
+    "vaultKeeper": "0x00000000000000000000000000000000000A11cE",
+    "usdInventorySwapper": "MockUsdInventory (runtime address logged by DeployGenesisLocal)"
+  },
+  "genesis": {
+    "underlyingDecimals": 8,
+    "underlyingPriceWad": "80000000000000000000000",
+    "initialUnderlyingUnits": "100000000",
+    "maxJuniorIdleTopUpUnits": "100001000",
+    "lockedSharesPerSide": "100000000"
+  },
+  "underlyingVaults": {
+    "seedUnderlyingUnitsPerVault": "1000000",
+    "targetDrWad": "1053564994000000000",
+    "rebalanceFrequencySec": 28800,
+    "minimumRebalanceUnderlyingUnits": "100000",
+    "maxFlashFeeWad": "5000000000000000",
+    "junior": {
+      "isPerpSrVault": false,
+      "mintsAboveTarget": false,
+      "eqDrLowerWad": "1053564994000000000",
+      "eqDrUpperWad": "1230000000000000000",
+      "rebalanceOffsetSec": 0
+    },
+    "senior": {
+      "isPerpSrVault": true,
+      "mintsAboveTarget": true,
+      "eqDrLowerWad": "1043029344100000000",
+      "eqDrUpperWad": "1064100643900000000",
+      "rebalanceOffsetSec": 6000
+    }
+  },
+  "usdVault": {
+    "dependenciesInitialized": true,
+    "activation": "TARGET_CONFIRMED_INIT_DEPOSIT_LOCAL_ACTIVATED",
+    "seedUsdUnits": "10001",
+    "notesPerUsdUnit": "1000000000000",
+    "minimumLockedNotes": "10000000000000000",
+    "seedAssets": true
+  },
+  "dex": {
+    "strategy": "UniswapV3DexStrategy",
+    "pool": "LOCAL_EXECUTING_UNISWAP_V3_MOCK",
+    "healthAndQuoteEnabled": true,
+    "tradeEnabled": true,
+    "inventorySettlement": "MockUsdInventory",
+    "poolUsdLiquidityUnits": "20000000000000",
+    "poolUnderlyingLiquidityUnits": "10000000000",
+    "inventoryWorkingUsdUnits": "500000000000",
+    "classification": "LOCAL_CLEANROOM_NOT_TARGET_POOL"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schema": "target-perp-jr-approval-compatibility/v1",
+  "classification": "TARGET-CONFIRMED",
+  "chain_id": 8453,
+  "pinned_block": 54990962,
+  "cleanroom_parent_commit": "bd19f06b4611d5dcfcd233e59d1f98966f7209ca",
+  "target": {
+    "perp_jr_proxy": "0x8cd04668292dC32F519972495C179E4f02C0e8AB",
+    "perp_jr_implementation": "0x8e9ed1138060434e56a5f7965017391c93631529",
+    "perp_jr_abi_sha256": "9c16aa2bc44b26ed05744a6cdff83c3753a8ab8f6c282b10840b3720abe38429",
+    "perp_sr": "0x4be28E7597A928835245a10E9161E0c44687b70b",
+    "controller": "0x682F3a053B0260daD4EbEee3924B1618B330A200",
+    "underlying": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf"
+  },
+  "functions": [
+    {
+      "signature": "primeApproval(address)",
+      "selector": "0x397e327f",
+      "state_mutability": "nonpayable",
+      "outputs": [],
+      "status": "EXACT_1_TO_1"
+    },
+    {
+      "signature": "revokeApproval(address)",
+      "selector": "0x484685b0",
+      "state_mutability": "nonpayable",
+      "outputs": [],
+      "status": "EXACT_1_TO_1"
+    }
+  ],
+  "cases": [
+    {"case": "prime_exact", "success": true, "return": "0x", "allowance": "uint256.max", "approval_events": 1},
+    {"case": "prime_trailing_word", "success": true, "return": "0x", "allowance": "uint256.max", "approval_events": 1},
+    {"case": "prime_short", "success": false, "error_selector": "0x00000000", "allowance_changed": false},
+    {"case": "prime_dirty_address", "success": false, "error_selector": "0x00000000", "allowance_changed": false},
+    {"case": "prime_zero_spender", "success": false, "error_selector": "0x08c379a0", "allowance_changed": false},
+    {"case": "prime_owner", "success": false, "error_selector": "0x7bf6a16f", "allowance_changed": false},
+    {"case": "prime_random", "success": false, "error_selector": "0x7bf6a16f", "allowance_changed": false},
+    {"case": "prime_on_sr", "success": false, "error_selector": "0x00000000", "allowance_changed": false},
+    {"case": "revoke_exact_zero", "success": true, "return": "0x", "allowance": "0", "approval_events": 1},
+    {"case": "revoke_after_prime", "success": true, "return": "0x", "allowance": "0", "approval_events": 1},
+    {"case": "prime_repeated", "success": true, "return": "0x", "allowance": "uint256.max", "approval_events": 1}
+  ],
+  "local": {
+    "junior_contract": "src/perp/PerpJuniorToken.sol",
+    "deployment_script": "script/DeployGenesisLocal.s.sol",
+    "target_probe": "evidence/probe-tests/PerpJuniorApprovalTargetProbe.t.sol",
+    "regression_test": "test/PerpJuniorApproval.t.sol",
+    "target_tests": {"passed": 3, "failed": 0},
+    "local_tests": {"passed": 6, "failed": 0},
+    "affected_integration_tests": {"passed": 97, "failed": 0},
+    "storage_layout": "PASS: inherited slots 0-9 match PerpToken by label, offset and type",
+    "runtime_bytes": {"PerpJuniorToken": 13255, "PerpToken": 12994, "PerpController": 22461}
+  },
+  "boundary": {
+    "target_source_read": false,
+    "wallet_or_private_key_used": false,
+    "transaction_broadcast": false,
+    "broader_perp_abi_differences_closed": false
+  }
+}

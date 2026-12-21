@@ -1,0 +1,725 @@
+{
+  "schema": "target-local-dr-state-construction-differential/v1",
+  "git_revision": "01a9ea00252ad0726f10c27c3088ff4df46eab6d",
+  "classifications": {
+    "target": "TARGET-CONFIRMED bounded public Base state",
+    "local": "LOCAL CLEANROOM / BNB-DESIGN synthetic lifecycle",
+    "comparison": "DERIVED; not proof of full target-history absence"
+  },
+  "scope": {
+    "network": "Base",
+    "chain_id": 8453,
+    "target_controller": "0x682f3a053b0260dad4ebeee3924b1618b330a200",
+    "target_implementation": "0x16e324bae2098317477129a5e71f770bff51f02a",
+    "natural_sr_exit_tx": "0x69303607f150b7ccd9e3137a1e621cc18437405f7788dfc35dc122537148be44",
+    "target_mutation": "none",
+    "target_balance_or_storage_cheatcodes": "none",
+    "local_price_path": "80k genesis -> 82k -> 79k -> 84k -> rollover -> 80k -> rollover"
+  },
+  "formulas": {
+    "reserve_value": "idle_underlying + sum(tranche_value)",
+    "jr_weighted_vm_numerator": "idle_underlying * 1e18 + sum(tranche_value * tranche_volatility_multiplier)",
+    "jr_vm": "floor(jr_weighted_vm_numerator / jr_reserve_value)",
+    "vm_dr": "floor(jr_vm * 1e18 / target_jr_vm)",
+    "all_probe_rows_match_per_wei": true
+  },
+  "target_rows": [
+    {
+      "checkpoint": "natural_sr_exit_tx_prestate",
+      "tranches": [
+        {
+          "token": "0x1Cc60029D6ef7f87eF77cd515267528C562D2b9E",
+          "balance": "701279615396",
+          "value": "8334482",
+          "value_ratio": "499246147357554348",
+          "vm": "2003019963785141646",
+          "weighted_contribution": "16694133833807914916037372",
+          "open_price": "84015086985250000000000",
+          "seconds_to_maturity": "2264693"
+        }
+      ],
+      "block_number": "51820780",
+      "block_timestamp": "1790430907",
+      "sub_dr": "1048159083687451620",
+      "vm_dr": "996426669652229584",
+      "sr_reserve_value": "8524612",
+      "sr_vm": "9448406566773948",
+      "jr_reserve_value": "25442615",
+      "jr_vm": "1328568892537497223",
+      "jr_idle_underlying": "17108133",
+      "jr_tranche_count": "1",
+      "jr_weighted_vm_numerator": "33802266833807914916037372",
+      "target_system_ratio": "2847475019000000000",
+      "target_jr_vm": "1333333333000000000",
+      "derived": {
+        "jr_tranche_value_total": "8334482",
+        "jr_tranche_weighted_contribution_total": "16694133833807914916037372",
+        "jr_idle_share_wad": "672420386033432491",
+        "jr_tranche_share_wad": "327579613966567508",
+        "jr_vm_from_components": "1328568892537497223",
+        "reserve_value_matches_per_wei": true,
+        "weighted_vm_matches_per_wei": true,
+        "dr_formula_matches_per_wei": true
+      }
+    },
+    {
+      "checkpoint": "block_52250000",
+      "tranches": [
+        {
+          "token": "0x1Cc60029D6ef7f87eF77cd515267528C562D2b9E",
+          "balance": "1869432354987",
+          "value": "22836532",
+          "value_ratio": "513153880877891718",
+          "vm": "1948733191473137201",
+          "weighted_contribution": "44502307886538424831026932",
+          "open_price": "84015086985250000000000",
+          "seconds_to_maturity": "1406253"
+        },
+        {
+          "token": "0x077936685e1DAf5a3F39967de8F26727A536d0c7",
+          "balance": "173795150783",
+          "value": "2079792",
+          "value_ratio": "508011011262851154",
+          "vm": "1968461269203843465",
+          "weighted_contribution": "4093990000000000007759280",
+          "open_price": "84902577086010000000000",
+          "seconds_to_maturity": "2011053"
+        }
+      ],
+      "block_number": "52250000",
+      "block_timestamp": "1791289347",
+      "sub_dr": "1058124255418572710",
+      "vm_dr": "998063048432670782",
+      "sr_reserve_value": "23762045",
+      "sr_vm": "0",
+      "jr_reserve_value": "71594623",
+      "jr_vm": "1330750730910873360",
+      "jr_idle_underlying": "46678299",
+      "jr_tranche_count": "2",
+      "jr_weighted_vm_numerator": "95274596886538424838786212",
+      "target_system_ratio": "2847475019000000000",
+      "target_jr_vm": "1333333333000000000",
+      "derived": {
+        "jr_tranche_value_total": "24916324",
+        "jr_tranche_weighted_contribution_total": "48596297886538424838786212",
+        "jr_idle_share_wad": "651980512558883088",
+        "jr_tranche_share_wad": "348019487441116911",
+        "jr_vm_from_components": "1330750730910873360",
+        "reserve_value_matches_per_wei": true,
+        "weighted_vm_matches_per_wei": true,
+        "dr_formula_matches_per_wei": true
+      }
+    },
+    {
+      "checkpoint": "block_53243583",
+      "tranches": [
+        {
+          "token": "0x8628e0725d90514193f8A4D34CE25803697B9FC9",
+          "balance": "2703482536981",
+          "value": "31937086",
+          "value_ratio": "486005522585629462",
+          "vm": "2057589787621826238",
+          "weighted_contribution": "65713422000000000040062468",
+          "open_price": "82280985417070000000000",
+          "seconds_to_maturity": "1233487"
+        },
+        {
+          "token": "0xF012e0Fc76306aE1374B577483Cf6b79dE8cf9b1",
+          "balance": "2703482391504",
+          "value": "32856762",
+          "value_ratio": "493099727902486657",
+          "vm": "2027987328757471600",
+          "weighted_contribution": "66633097000000000082959200",
+          "open_price": "81145332071360000000000",
+          "seconds_to_maturity": "1838287"
+        },
+        {
+          "token": "0x22C3e105173D2c33142B25D9f6d3De5cD2582aF7",
+          "balance": "2643253868442",
+          "value": "31876503",
+          "value_ratio": "491160604548824886",
+          "vm": "2035993910624386873",
+          "weighted_contribution": "64900366000000000030345119",
+          "open_price": "81455750475980000000000",
+          "seconds_to_maturity": "628687"
+        }
+      ],
+      "block_number": "53243583",
+      "block_timestamp": "1793276513",
+      "sub_dr": "1037957360646473772",
+      "vm_dr": "1003759218472700709",
+      "sr_reserve_value": "100576534",
+      "sr_vm": "0",
+      "jr_reserve_value": "297259745",
+      "jr_vm": "1338345624295681206",
+      "jr_idle_underlying": "200589394",
+      "jr_tranche_count": "3",
+      "jr_weighted_vm_numerator": "397836279000000000153366787",
+      "target_system_ratio": "2847475019000000000",
+      "target_jr_vm": "1333333333000000000",
+      "derived": {
+        "jr_tranche_value_total": "96670351",
+        "jr_tranche_weighted_contribution_total": "197246885000000000153366787",
+        "jr_idle_share_wad": "674795014710114886",
+        "jr_tranche_share_wad": "325204985289885113",
+        "jr_vm_from_components": "1338345624295681206",
+        "reserve_value_matches_per_wei": true,
+        "weighted_vm_matches_per_wei": true,
+        "dr_formula_matches_per_wei": true
+      }
+    },
+    {
+      "checkpoint": "block_54990962",
+      "tranches": [
+        {
+          "token": "0x0BC26651B2Fbc4230F5C34a9eD186c28aEA48414",
+          "balance": "3149185188266",
+          "value": "40852120",
+          "value_ratio": "492568200757534196",
+          "vm": "2030175716706990972",
+          "weighted_contribution": "82936982000000000027060640",
+          "open_price": "75941640373000000000000",
+          "seconds_to_maturity": "2135832"
+        },
+        {
+          "token": "0xF012e0Fc76306aE1374B577483Cf6b79dE8cf9b1",
+          "balance": "3133547705527",
+          "value": "35357092",
+          "value_ratio": "457797835644880318",
+          "vm": "2184370309639718108",
+          "weighted_contribution": "77232981999999999998621936",
+          "open_price": "81145332071360000000000",
+          "seconds_to_maturity": "926232"
+        },
+        {
+          "token": "0x73D500c3fE50c320b6E0db0DB3c34Ff9A2aF3582",
+          "balance": "3392625737183",
+          "value": "38706913",
+          "value_ratio": "460549580724271319",
+          "vm": "2171318880428413397",
+          "weighted_contribution": "84045051000000000085713461",
+          "open_price": "80733507551340000000000",
+          "seconds_to_maturity": "1531032"
+        }
+      ],
+      "block_number": "54990962",
+      "block_timestamp": "1794188568",
+      "sub_dr": "1049678448816785329",
+      "vm_dr": "1000925651512358813",
+      "sr_reserve_value": "129298890",
+      "sr_vm": "0",
+      "jr_reserve_value": "386465740",
+      "jr_vm": "1334567535016169868",
+      "jr_idle_underlying": "271549615",
+      "jr_tranche_count": "3",
+      "jr_weighted_vm_numerator": "515764630000000000111396037",
+      "target_system_ratio": "2847475019000000000",
+      "target_jr_vm": "1333333333000000000",
+      "derived": {
+        "jr_tranche_value_total": "114916125",
+        "jr_tranche_weighted_contribution_total": "244215015000000000111396037",
+        "jr_idle_share_wad": "702648609938878411",
+        "jr_tranche_share_wad": "297351390061121588",
+        "jr_vm_from_components": "1334567535016169868",
+        "reserve_value_matches_per_wei": true,
+        "weighted_vm_matches_per_wei": true,
+        "dr_formula_matches_per_wei": true
+      }
+    },
+    {
+      "checkpoint": "block_57015384",
+      "tranches": [
+        {
+          "token": "0x0BC26651B2Fbc4230F5C34a9eD186c28aEA48414",
+          "balance": "3392624175307",
+          "value": "40055779",
+          "value_ratio": "448311003932424152",
+          "vm": "2230594366920188971",
+          "weighted_contribution": "89348195000000000060613409",
+          "open_price": "75941640373000000000000",
+          "seconds_to_maturity": "1730948"
+        },
+        {
+          "token": "0x4F74f96b83D515Ddf896D9727C9c1351b9E7F117",
+          "balance": "2392473288773",
+          "value": "31976494",
+          "value_ratio": "479138842449846883",
+          "vm": "2087077714023307247",
+          "weighted_contribution": "66737428000000000043852018",
+          "open_price": "71698096869210000000000",
+          "seconds_to_maturity": "2335748"
+        },
+        {
+          "token": "0x73D500c3fE50c320b6E0db0DB3c34Ff9A2aF3582",
+          "balance": "2927064886785",
+          "value": "29983606",
+          "value_ratio": "413499798425852991",
+          "vm": "2418380864529770037",
+          "weighted_contribution": "72511779000000000060013422",
+          "open_price": "80733507551340000000000",
+          "seconds_to_maturity": "1126148"
+        }
+      ],
+      "block_number": "57015384",
+      "block_timestamp": "1794593452",
+      "sub_dr": "1049008142808840695",
+      "vm_dr": "1001085976679671604",
+      "sr_reserve_value": "126581530",
+      "sr_vm": "55300326990",
+      "jr_reserve_value": "378102129",
+      "jr_vm": "1334781301905866814",
+      "jr_idle_underlying": "276086250",
+      "jr_tranche_count": "3",
+      "jr_weighted_vm_numerator": "504683652000000000164478849",
+      "target_system_ratio": "2847475019000000000",
+      "target_jr_vm": "1333333333000000000",
+      "derived": {
+        "jr_tranche_value_total": "102015879",
+        "jr_tranche_weighted_contribution_total": "228597402000000000164478849",
+        "jr_idle_share_wad": "730189620275848803",
+        "jr_tranche_share_wad": "269810379724151196",
+        "jr_vm_from_components": "1334781301905866814",
+        "reserve_value_matches_per_wei": true,
+        "weighted_vm_matches_per_wei": true,
+        "dr_formula_matches_per_wei": true
+      }
+    }
+  ],
+  "local_rows": [
+    {
+      "checkpoint": "deployed",
+      "tranches": [],
+      "sub_dr": "1329227995784915872903807060280344575",
+      "vm_dr": "0",
+      "sr_reserve_value": "0",
+      "sr_vm": "0",
+      "jr_reserve_value": "0",
+      "jr_vm": "0",
+      "jr_idle_underlying": "0",
+      "jr_tranche_count": "0",
+      "jr_weighted_vm_numerator": "0",
+      "target_system_ratio": "2847475019000000000",
+      "target_jr_vm": "1333333333000000000",
+      "derived": {
+        "jr_tranche_value_total": "0",
+        "jr_tranche_weighted_contribution_total": "0",
+        "jr_idle_share_wad": "0",
+        "jr_tranche_share_wad": "0",
+        "jr_vm_from_components": "0",
+        "reserve_value_matches_per_wei": true,
+        "weighted_vm_matches_per_wei": true,
+        "dr_formula_matches_per_wei": true
+      }
+    },
+    {
+      "checkpoint": "bootstrap_80k",
+      "tranches": [
+        {
+          "token": "0x564D000Ba40e907478790B54319506460389127a",
+          "balance": "4000000000000",
+          "value": "50000000",
+          "value_ratio": "500000000000000000",
+          "vm": "2000000000000000000",
+          "weighted_contribution": "100000000000000000000000000",
+          "open_price": "80000000000000000000000",
+          "seconds_to_maturity": "2372400"
+        }
+      ],
+      "sub_dr": "1053565000564452713",
+      "vm_dr": "999999998583333343",
+      "sr_reserve_value": "50000000",
+      "sr_vm": "0",
+      "jr_reserve_value": "150000001",
+      "jr_vm": "1333333331111111125",
+      "jr_idle_underlying": "100000001",
+      "jr_tranche_count": "1",
+      "jr_weighted_vm_numerator": "200000001000000000000000000",
+      "target_system_ratio": "2847475019000000000",
+      "target_jr_vm": "1333333333000000000",
+      "derived": {
+        "jr_tranche_value_total": "50000000",
+        "jr_tranche_weighted_contribution_total": "100000000000000000000000000",
+        "jr_idle_share_wad": "666666668888888874",
+        "jr_tranche_share_wad": "333333331111111125",
+        "jr_vm_from_components": "1333333331111111125",
+        "reserve_value_matches_per_wei": true,
+        "weighted_vm_matches_per_wei": true,
+        "dr_formula_matches_per_wei": true
+      }
+    },
+    {
+      "checkpoint": "mint_epoch_82k",
+      "tranches": [
+        {
+          "token": "0x564D000Ba40e907478790B54319506460389127a",
+          "balance": "4000000000000",
+          "value": "51219512",
+          "value_ratio": "512195120000000000",
+          "vm": "1952380959818594132",
+          "weighted_contribution": "99999999999999999967103584",
+          "open_price": "80000000000000000000000",
+          "seconds_to_maturity": "1767600"
+        },
+        {
+          "token": "0xB9373A028F3C7E997164c1f0A4da6E0aE86C37e3",
+          "balance": "410000000000",
+          "value": "5000000",
+          "value_ratio": "500000000000000000",
+          "vm": "2000000000000000000",
+          "weighted_contribution": "10000000000000000000000000",
+          "open_price": "82000000000000000000000",
+          "seconds_to_maturity": "2372400"
+        }
+      ],
+      "sub_dr": "1020118487364005365",
+      "vm_dr": "1008196721170005184",
+      "sr_reserve_value": "53780488",
+      "sr_vm": "0",
+      "jr_reserve_value": "156219513",
+      "jr_vm": "1344262294557274672",
+      "jr_idle_underlying": "100000001",
+      "jr_tranche_count": "2",
+      "jr_weighted_vm_numerator": "210000000999999999967103584",
+      "target_system_ratio": "2847475019000000000",
+      "target_jr_vm": "1333333333000000000",
+      "derived": {
+        "jr_tranche_value_total": "56219512",
+        "jr_tranche_weighted_contribution_total": "109999999999999999967103584",
+        "jr_idle_share_wad": "640124905523165982",
+        "jr_tranche_share_wad": "359875094476834017",
+        "jr_vm_from_components": "1344262294557274672",
+        "reserve_value_matches_per_wei": true,
+        "weighted_vm_matches_per_wei": true,
+        "dr_formula_matches_per_wei": true
+      }
+    },
+    {
+      "checkpoint": "mint_epoch_79k",
+      "tranches": [
+        {
+          "token": "0x564D000Ba40e907478790B54319506460389127a",
+          "balance": "4000000000000",
+          "value": "49367088",
+          "value_ratio": "493670880000000000",
+          "vm": "2025641050571992417",
+          "weighted_contribution": "99999999999999999985371696",
+          "open_price": "80000000000000000000000",
+          "seconds_to_maturity": "1162800"
+        },
+        {
+          "token": "0xB9373A028F3C7E997164c1f0A4da6E0aE86C37e3",
+          "balance": "410000000000",
+          "value": "4810126",
+          "value_ratio": "481012600000000000",
+          "vm": "2078947620083132957",
+          "weighted_contribution": "9999999999999999997922582",
+          "open_price": "82000000000000000000000",
+          "seconds_to_maturity": "1767600"
+        },
+        {
+          "token": "0xe49C274278D154aEB5B2658E0Df66531E158412f",
+          "balance": "395000000000",
+          "value": "5000000",
+          "value_ratio": "500000000000000000",
+          "vm": "2000000000000000000",
+          "weighted_contribution": "10000000000000000000000000",
+          "open_price": "79000000000000000000000",
+          "seconds_to_maturity": "2372400"
+        }
+      ],
+      "sub_dr": "919082866374560135",
+      "vm_dr": "1036580523105960863",
+      "sr_reserve_value": "60822786",
+      "sr_vm": "0",
+      "jr_reserve_value": "159177215",
+      "jr_vm": "1382107363795754310",
+      "jr_idle_underlying": "100000001",
+      "jr_tranche_count": "3",
+      "jr_weighted_vm_numerator": "220000000999999999983294278",
+      "target_system_ratio": "2847475019000000000",
+      "target_jr_vm": "1333333333000000000",
+      "derived": {
+        "jr_tranche_value_total": "59177214",
+        "jr_tranche_weighted_contribution_total": "119999999999999999983294278",
+        "jr_idle_share_wad": "628230623333873506",
+        "jr_tranche_share_wad": "371769376666126493",
+        "jr_vm_from_components": "1382107363795754310",
+        "reserve_value_matches_per_wei": true,
+        "weighted_vm_matches_per_wei": true,
+        "dr_formula_matches_per_wei": true
+      }
+    },
+    {
+      "checkpoint": "mint_epoch_84k",
+      "tranches": [
+        {
+          "token": "0x564D000Ba40e907478790B54319506460389127a",
+          "balance": "4000000000000",
+          "value": "52380952",
+          "value_ratio": "523809520000000000",
+          "vm": "1909090922975206712",
+          "weighted_contribution": "99999999999999999971349824",
+          "open_price": "80000000000000000000000",
+          "seconds_to_maturity": "558000"
+        },
+        {
+          "token": "0xB9373A028F3C7E997164c1f0A4da6E0aE86C37e3",
+          "balance": "410000000000",
+          "value": "5119047",
+          "value_ratio": "511904700000000000",
+          "vm": "1953488608328854960",
+          "weighted_contribution": "9999999999999999996423120",
+          "open_price": "82000000000000000000000",
+          "seconds_to_maturity": "1162800"
+        },
+        {
+          "token": "0xe49C274278D154aEB5B2658E0Df66531E158412f",
+          "balance": "395000000000",
+          "value": "5297619",
+          "value_ratio": "529761900000000000",
+          "vm": "1887640466405757001",
+          "weighted_contribution": "9999999999999999997880619",
+          "open_price": "79000000000000000000000",
+          "seconds_to_maturity": "1767600"
+        },
+        {
+          "token": "0xE95Be34BE01a662Eb6387AaA482FB5696f41C628",
+          "balance": "420000000000",
+          "value": "5000000",
+          "value_ratio": "500000000000000000",
+          "vm": "2000000000000000000",
+          "weighted_contribution": "10000000000000000000000000",
+          "open_price": "84000000000000000000000",
+          "seconds_to_maturity": "2372400"
+        }
+      ],
+      "sub_dr": "947368314490365258",
+      "vm_dr": "1028024127047505960",
+      "sr_reserve_value": "62202382",
+      "sr_vm": "0",
+      "jr_reserve_value": "167797619",
+      "jr_vm": "1370698835720666572",
+      "jr_idle_underlying": "100000001",
+      "jr_tranche_count": "4",
+      "jr_weighted_vm_numerator": "230000000999999999965653563",
+      "target_system_ratio": "2847475019000000000",
+      "target_jr_vm": "1333333333000000000",
+      "derived": {
+        "jr_tranche_value_total": "67797618",
+        "jr_tranche_weighted_contribution_total": "129999999999999999965653563",
+        "jr_idle_share_wad": "595956018899171626",
+        "jr_tranche_share_wad": "404043981100828373",
+        "jr_vm_from_components": "1370698835720666572",
+        "reserve_value_matches_per_wei": true,
+        "weighted_vm_matches_per_wei": true,
+        "dr_formula_matches_per_wei": true
+      }
+    },
+    {
+      "checkpoint": "rollover_after_84k",
+      "tranches": [
+        {
+          "token": "0xE95Be34BE01a662Eb6387AaA482FB5696f41C628",
+          "balance": "1741666584000",
+          "value": "20734126",
+          "value_ratio": "500000000000000000",
+          "vm": "2000000000000000000",
+          "weighted_contribution": "41468252000000000000000000",
+          "open_price": "84000000000000000000000",
+          "seconds_to_maturity": "2372400"
+        },
+        {
+          "token": "0xB9373A028F3C7E997164c1f0A4da6E0aE86C37e3",
+          "balance": "1741666552000",
+          "value": "21745546",
+          "value_ratio": "511904752936887083",
+          "vm": "1953488406315481801",
+          "weighted_contribution": "42479672000000000015808346",
+          "open_price": "82000000000000000000000",
+          "seconds_to_maturity": "1162800"
+        },
+        {
+          "token": "0xe49C274278D154aEB5B2658E0Df66531E158412f",
+          "balance": "1741666745500",
+          "value": "23358700",
+          "value_ratio": "529761880327524459",
+          "vm": "1887640536502459471",
+          "weighted_contribution": "44092829000000000045247700",
+          "open_price": "79000000000000000000000",
+          "seconds_to_maturity": "1767600"
+        }
+      ],
+      "sub_dr": "947368335366682608",
+      "vm_dr": "1028024120920934398",
+      "sr_reserve_value": "62202381",
+      "sr_vm": "0",
+      "jr_reserve_value": "167797620",
+      "jr_vm": "1370698827551904491",
+      "jr_idle_underlying": "101959248",
+      "jr_tranche_count": "3",
+      "jr_weighted_vm_numerator": "230000001000000000061056046",
+      "target_system_ratio": "2847475019000000000",
+      "target_jr_vm": "1333333333000000000",
+      "derived": {
+        "jr_tranche_value_total": "65838372",
+        "jr_tranche_weighted_contribution_total": "128040753000000000061056046",
+        "jr_idle_share_wad": "607632265582789553",
+        "jr_tranche_share_wad": "392367734417210446",
+        "jr_vm_from_components": "1370698827551904491",
+        "reserve_value_matches_per_wei": true,
+        "weighted_vm_matches_per_wei": true,
+        "dr_formula_matches_per_wei": true
+      }
+    },
+    {
+      "checkpoint": "mint_epoch_80k",
+      "tranches": [
+        {
+          "token": "0xE95Be34BE01a662Eb6387AaA482FB5696f41C628",
+          "balance": "1741666584000",
+          "value": "19697419",
+          "value_ratio": "474999983119616423",
+          "vm": "2105263232710843997",
+          "weighted_contribution": "41468252000000000052543743",
+          "open_price": "84000000000000000000000",
+          "seconds_to_maturity": "1767600"
+        },
+        {
+          "token": "0xB9373A028F3C7E997164c1f0A4da6E0aE86C37e3",
+          "balance": "1741666552000",
+          "value": "20708840",
+          "value_ratio": "487499997645932859",
+          "vm": "2051282061187396301",
+          "weighted_contribution": "42479672000000000014000840",
+          "open_price": "82000000000000000000000",
+          "seconds_to_maturity": "558000"
+        },
+        {
+          "token": "0xe49C274278D154aEB5B2658E0Df66531E158412f",
+          "balance": "1741666745500",
+          "value": "22321994",
+          "value_ratio": "506249984549641847",
+          "vm": "1975308702260201308",
+          "weighted_contribution": "44092829000000000035968152",
+          "open_price": "79000000000000000000000",
+          "seconds_to_maturity": "1162800"
+        },
+        {
+          "token": "0x81E010c572B7C428a49Ba294d5dd3eeF73D0a3e6",
+          "balance": "400000000000",
+          "value": "5000000",
+          "value_ratio": "500000000000000000",
+          "vm": "2000000000000000000",
+          "weighted_contribution": "10000000000000000000000000",
+          "open_price": "80000000000000000000000",
+          "seconds_to_maturity": "2372400"
+        }
+      ],
+      "sub_dr": "847534510909630408",
+      "vm_dr": "1060773479096730879",
+      "sr_reserve_value": "70312500",
+      "sr_vm": "0",
+      "jr_reserve_value": "169687501",
+      "jr_vm": "1414364638442050013",
+      "jr_idle_underlying": "101959248",
+      "jr_tranche_count": "4",
+      "jr_weighted_vm_numerator": "240000001000000000102512735",
+      "target_system_ratio": "2847475019000000000",
+      "target_jr_vm": "1333333333000000000",
+      "derived": {
+        "jr_tranche_value_total": "67728253",
+        "jr_tranche_weighted_contribution_total": "138040753000000000102512735",
+        "jr_idle_share_wad": "600864809718660421",
+        "jr_tranche_share_wad": "399135190281339578",
+        "jr_vm_from_components": "1414364638442050013",
+        "reserve_value_matches_per_wei": true,
+        "weighted_vm_matches_per_wei": true,
+        "dr_formula_matches_per_wei": true
+      }
+    },
+    {
+      "checkpoint": "rollover_after_80k",
+      "tranches": [
+        {
+          "token": "0xE95Be34BE01a662Eb6387AaA482FB5696f41C628",
+          "balance": "1874999952000",
+          "value": "21205356",
+          "value_ratio": "474999986559999655",
+          "vm": "2105263217462607092",
+          "weighted_contribution": "44642856000000000073984752",
+          "open_price": "84000000000000000000000",
+          "seconds_to_maturity": "1767600"
+        },
+        {
+          "token": "0x81E010c572B7C428a49Ba294d5dd3eeF73D0a3e6",
+          "balance": "1875000000000",
+          "value": "23437500",
+          "value_ratio": "500000000000000000",
+          "vm": "2000000000000000000",
+          "weighted_contribution": "46875000000000000000000000",
+          "open_price": "80000000000000000000000",
+          "seconds_to_maturity": "2372400"
+        },
+        {
+          "token": "0xe49C274278D154aEB5B2658E0Df66531E158412f",
+          "balance": "1874999943500",
+          "value": "24030853",
+          "value_ratio": "506249985121666218",
+          "vm": "1975308700028251183",
+          "weighted_contribution": "47468353000000000025749099",
+          "open_price": "79000000000000000000000",
+          "seconds_to_maturity": "1162800"
+        }
+      ],
+      "sub_dr": "847534510909630408",
+      "vm_dr": "1060773479096730879",
+      "sr_reserve_value": "70312500",
+      "sr_vm": "0",
+      "jr_reserve_value": "169687501",
+      "jr_vm": "1414364638442050013",
+      "jr_idle_underlying": "101013792",
+      "jr_tranche_count": "3",
+      "jr_weighted_vm_numerator": "240000001000000000099733851",
+      "target_system_ratio": "2847475019000000000",
+      "target_jr_vm": "1333333333000000000",
+      "derived": {
+        "jr_tranche_value_total": "68673709",
+        "jr_tranche_weighted_contribution_total": "138986209000000000099733851",
+        "jr_idle_share_wad": "595293061685197426",
+        "jr_tranche_share_wad": "404706938314802573",
+        "jr_vm_from_components": "1414364638442050013",
+        "reserve_value_matches_per_wei": true,
+        "weighted_vm_matches_per_wei": true,
+        "dr_formula_matches_per_wei": true
+      }
+    }
+  ],
+  "comparison": {
+    "target_observed_vm_dr_min": "996426669652229584",
+    "target_observed_vm_dr_max": "1003759218472700709",
+    "target_observed_idle_share_wad_min": "651980512558883088",
+    "target_observed_idle_share_wad_max": "730189620275848803",
+    "local_bootstrap_vm_dr": "999999998583333343",
+    "local_bootstrap_idle_share_wad": "666666668888888874",
+    "first_local_checkpoint_above_bounded_target_max": "mint_epoch_82k",
+    "first_local_vm_dr_above_bounded_target_max": "1008196721170005184",
+    "local_final_vm_dr": "1060773479096730879",
+    "local_final_idle_share_wad": "595293061685197426",
+    "first_divergence_mechanism": "The first added epoch enters both Perps as tranche-only mint2 inventory. JR idle underlying stays fixed while leveraged JR tranche value/contribution grows.",
+    "final_jump_mechanism": "The 84k-to-80k mark reduces existing JR tranche value while each tranche's value-times-VM contribution remains almost constant; the new 80k tranche adds another 10,000,000e18 weighted contribution without adding JR idle underlying.",
+    "rollover_effect": "Neither observed rollover creates the material vmDR jump; rollover_after_84k changes vmDR only slightly and rollover_after_80k leaves it unchanged.",
+    "compatibility_conclusion": "The 1.0608 local vmDR is internally formula-correct and reachable in the synthetic clean-room lifecycle. The bounded target rows do not show the same reserve mix, so the 73% fee is not established as target-typical and is not evidence of a FeePolicy arithmetic mismatch."
+  },
+  "unknowns": [
+    "Whether any unscanned target intra-block or historical state reached a JR idle/tranche mix comparable to the local final state.",
+    "Whether the target product intentionally constrains repeated tranche-only mint2 accumulation through external Vault/Router flows or operational policy.",
+    "Whether a target-confirmed lifecycle with the same deposits and prices would produce the same reserve mix."
+  ],
+  "tests": {
+    "local": "GenesisDeploymentTest.testGenesisLocalDrStateConstructionDifferential",
+    "target": [
+      "TargetLocalDrStateConstructionDifferentialTest.testTargetBoundedJrVmComposition",
+      "TargetLocalDrStateConstructionDifferentialTest.testTargetNaturalSrExitPrestateJrVmComposition"
+    ]
+  }
+}

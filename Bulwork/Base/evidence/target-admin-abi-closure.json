@@ -1,0 +1,113 @@
+{
+  "schema": "target-admin-abi-closure/v1",
+  "chain_id": 8453,
+  "pinned_block": 54990962,
+  "cleanroom_base": "e973d2330902ccd13bc632dc64277f8447018845",
+  "safety_boundary": {
+    "public_chain_read_only": true,
+    "local_fork_only": true,
+    "wallet_or_private_key_used": false,
+    "transaction_broadcast": false
+  },
+  "target_probe_results": {
+    "ownership": {"passed": 2, "failed": 0},
+    "setters": {"passed": 4, "failed": 0},
+    "initializers": {"passed": 6, "failed": 0}
+  },
+  "abi_closures": [
+    "BondsManager.bondsData(bytes32): ten expanded outputs",
+    "UsdVault.eqDRRange(): (uint96,uint96)",
+    "UsdVault.underlyingUnitAmt(): view uint96",
+    "UsdVault.usdUnitAmt(): view uint96"
+  ],
+  "exact_setter_closures": [
+    "BondIssuer.updateBondConfig",
+    "BondIssuer.updateIssuanceTimingConfig",
+    "BondsManager.removeIssuer",
+    "FeePolicy.updateAumFeePerc",
+    "FeePolicy.updateProtocolFeeConfig",
+    "FeePolicy.updateRebalanceParams"
+  ],
+  "tranche_initializer": {
+    "name_template": "<name> <Senior|Junior> <maturity> 0x<bondID low16>",
+    "symbol_template": "<symbol>-<SR|JR>-0x<bondID low16>",
+    "decimals_source": "manager.data(bondID).underlying.decimals()",
+    "replay_selector": "0xf92ee8a9",
+    "zero_manager_selector": "0x1e4fbdf7",
+    "zero_underlying_selector": "0xd6bda275"
+  },
+  "target_initializer_defaults": {
+    "BondIssuer": {
+      "srTrancheRatio": "0",
+      "maxMaturitySec": 0,
+      "minIssueTimeIntervalSec": 604800,
+      "issueWindowOffsetSec": 0,
+      "zero_dependencies_accepted": true
+    },
+    "BondsManager": {"assetCount": 0, "zero_tranche_implementation_accepted": true},
+    "Controller": {
+      "targetSystemRatio": "3000000000000000000",
+      "targetPerpJrVM": "1330000000000000000",
+      "valueCap": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "minCleanupVal": "0",
+      "minMaturitySec": "1",
+      "perpJrReservedUnderlyingAmt": "0",
+      "perpJrReservedUnderlyingPerc": "0",
+      "rebalanceFreqSec": 86400,
+      "rebalanceWindowOffsetSec": 0,
+      "rebalanceWindowLengthSec": 0,
+      "userOpsPaused": false,
+      "systemOpsPaused": false,
+      "zero_dependencies_accepted": true
+    },
+    "FeePolicy": {
+      "sr_fees_hash": "0x5198658fe0b1ecae333a30d2696faa46b2b177d796c33f75f3f4748b996199b9",
+      "jr_fees_hash": "0x5198658fe0b1ecae333a30d2696faa46b2b177d796c33f75f3f4748b996199b9",
+      "basePerc": "0",
+      "flashBasePerc": "5000000000000000",
+      "debasement": {"lag": 30, "lower": "5000000000000000", "upper": "25000000000000000"},
+      "protocolMaxOpFeePerc": "0",
+      "protocolFeeCollector": "initializer caller"
+    }
+  },
+  "confirmed_production_divergences": [
+    "BondIssuer.init",
+    "BondsManager.init",
+    "BondsManager.addAsset",
+    "BondsManager.addIssuer",
+    "BondsManager.removeAsset",
+    "BondsManager.updateOracle",
+    "Controller.init",
+    "FeePolicy.init",
+    "FeePolicy.updateFeeParams",
+    "UsdVault.updateSwapper",
+    "Perp SR reserve hardening (4 entries)",
+    "Perp JR reserve hardening (5 entries)"
+  ],
+  "coverage_after_closure": {
+    "target_public_functions": 395,
+    "exact_1_to_1": 373,
+    "confirmed_divergence": 19,
+    "unknown": 3,
+    "exact_percent": 94.4
+  },
+  "verification": {
+    "test_contracts": 71,
+    "tests_passed_grouped": 508,
+    "tests_failed": 0,
+    "tests_skipped_after_surveys": 0,
+    "target_probes": "ownership 2/2; setters 4/4; initializers 6/6",
+    "controller_runtime_bytes": 22461,
+    "usd_vault_runtime_bytes": 22673,
+    "controller_storage_layout": "PASS 84/84",
+    "usd_vault_storage_layout": "PASS",
+    "underlying_vault_storage_layout": "PASS",
+    "underlying_vault_abi": "PASS 83 entries",
+    "one_process_test_compile": "Solc 0.8.24 Yul stack-depth exception; production build and seven disjoint test groups compile successfully"
+  },
+  "remaining_unknowns": [
+    "Controller.mint2 natural-history top-level use",
+    "PairRouter selector 0x0176cb45 original Solidity signature",
+    "PairRouter selector 0xb2a72016 original Solidity signature"
+  ]
+}

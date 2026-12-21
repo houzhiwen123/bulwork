@@ -1,0 +1,897 @@
+{
+  "schemaVersion": 1,
+  "classification": "SYNTHETIC-LOCAL/PRODUCTION-UI",
+  "browser": "HeadlessChrome/158.0.8127.0",
+  "account": "0x0000000000000000000000000000000000000063",
+  "observation": {
+    "title": "junior · Factor Cleanroom",
+    "wallet": "0x0000…0063",
+    "review": "CONFIRMED\n0x0000…0002 ↗\nExpected\n0.9 cbBTC-Jr\nMinimum cbBTC-Jr to receive\n0.8955\nProtection\nONCHAIN_MIN_OUT\ncbBTC\n0x0000…0001\n\ncbBTC · step 1",
+    "sendCount": 2,
+    "methods": [
+      "eth_accounts",
+      "eth_chainId",
+      "eth_call",
+      "eth_estimateGas",
+      "eth_sendTransaction",
+      "eth_blockNumber",
+      "eth_getTransactionReceipt",
+      "eth_getTransactionByHash",
+      "eth_getBlockByHash"
+    ],
+    "horizontalOverflow": false
+  },
+  "duplicateSubmitProtection": {
+    "confirmClicks": 2,
+    "expectedWalletTransactions": 2,
+    "actualWalletTransactions": 2,
+    "duplicateWalletTransactions": 0
+  },
+  "journalBeforeReload": {
+    "key": "factor-cleanroom:transaction-journal:v1:8453:0x0000000000000000000000000000000000000063",
+    "recordCount": 2,
+    "statuses": [
+      "CONFIRMED",
+      "CONFIRMED"
+    ]
+  },
+  "journalAfterReload": {
+    "recordCount": 2,
+    "statuses": [
+      "CONFIRMED",
+      "CONFIRMED"
+    ],
+    "recoveredReview": "CONFIRMED\n0x0000…0002 ↗\n\nTransaction confirmed with 2 confirmations."
+  },
+  "recoveryStates": {
+    "pending": {
+      "status": "PENDING",
+      "text": "TRANSACTION PENDING\nSUBMISSION LOCKED\n\nTransaction is pending with 0 confirmations. Do not resubmit.\n\n0x0000…0002 ↗",
+      "locked": "true",
+      "submitDisabled": true,
+      "submitText": "TRANSACTION PENDING",
+      "sendDelta": 0
+    },
+    "rpcUnavailable": {
+      "status": "RPC_UNAVAILABLE",
+      "text": "RPC UNAVAILABLE\nSUBMISSION LOCKED\n\nRPC is temporarily unavailable. The transaction hash is saved and recovery will continue automatically. Do not resubmit.\n\n0x0000…0002 ↗",
+      "locked": "true",
+      "submitDisabled": true,
+      "submitText": "RPC UNAVAILABLE",
+      "sendDelta": 0
+    },
+    "reorged": {
+      "status": "REORGED",
+      "text": "REORG DETECTED\nSUBMISSION LOCKED\n\nA chain reorganization was detected. The transaction is not final and monitoring will continue. Do not resubmit.\n\n0x0000…0002 ↗",
+      "locked": "true",
+      "submitDisabled": true,
+      "submitText": "REORG DETECTED",
+      "sendDelta": 0
+    },
+    "confirmed": {
+      "status": "CONFIRMED",
+      "text": "CONFIRMED\nJOURNAL RECOVERED\n\nTransaction confirmed with 2 confirmations.\n\n0x0000…0002 ↗",
+      "locked": "false",
+      "submitDisabled": true,
+      "submitText": "REVIEW TRANSACTION",
+      "sendDelta": 0
+    },
+    "reverted": {
+      "status": "REVERTED",
+      "text": "TRANSACTION REVERTED\nJOURNAL RECOVERED\n\nTransaction reverted onchain. No successful protocol state change was recorded.\n\n0x0000…0002 ↗",
+      "locked": "false",
+      "submitDisabled": true,
+      "submitText": "TRANSACTION REVERTED",
+      "sendDelta": 0
+    },
+    "replaced": {
+      "status": "REPLACED",
+      "text": "TRANSACTION REPLACED\nJOURNAL RECOVERED\n\nTransaction was replaced or dropped. Review the wallet before trying again.\n\n0x0000…0002 ↗",
+      "locked": "false",
+      "submitDisabled": true,
+      "submitText": "TRANSACTION REPLACED",
+      "sendDelta": 0
+    }
+  },
+  "approvalRestartRecovery": {
+    "beforeReload": {
+      "sendLog": [
+        {
+          "hash": "0x0000000000000000000000000000000000000000000000000000000000000001",
+          "to": "0x0000000000000000000000000000000000000002",
+          "selector": "0x095ea7b3",
+          "kind": "approval"
+        }
+      ],
+      "records": [
+        {
+          "kind": "approval",
+          "status": "CONFIRMED",
+          "finalized": false
+        }
+      ],
+      "locked": "false"
+    },
+    "afterReload": {
+      "sendLog": [
+        {
+          "hash": "0x0000000000000000000000000000000000000000000000000000000000000001",
+          "to": "0x0000000000000000000000000000000000000002",
+          "selector": "0x095ea7b3",
+          "kind": "approval"
+        },
+        {
+          "hash": "0x0000000000000000000000000000000000000000000000000000000000000002",
+          "to": "0x0000000000000000000000000000000000000001",
+          "selector": "0x00a9fae0",
+          "kind": "protocol"
+        }
+      ],
+      "records": [
+        {
+          "kind": "protocol",
+          "status": "CONFIRMED",
+          "finalized": false
+        },
+        {
+          "kind": "approval",
+          "status": "CONFIRMED",
+          "finalized": false
+        }
+      ],
+      "locked": "false"
+    },
+    "duplicateApprovals": 0
+  },
+  "multiApprovalRestartRecovery": {
+    "afterFirstApproval": {
+      "failurePoint": "second-approval",
+      "beforeReload": {
+        "sendLog": [
+          {
+            "hash": "0x0000000000000000000000000000000000000000000000000000000000000001",
+            "to": "0x0000000000000000000000000000000000000002",
+            "selector": "0x095ea7b3",
+            "kind": "approval"
+          }
+        ],
+        "records": [
+          {
+            "kind": "approval",
+            "status": "CONFIRMED",
+            "finalized": false
+          }
+        ],
+        "locked": "false"
+      },
+      "afterReload": {
+        "sendLog": [
+          {
+            "hash": "0x0000000000000000000000000000000000000000000000000000000000000001",
+            "to": "0x0000000000000000000000000000000000000002",
+            "selector": "0x095ea7b3",
+            "kind": "approval"
+          },
+          {
+            "hash": "0x0000000000000000000000000000000000000000000000000000000000000002",
+            "to": "0x0000000000000000000000000000000000000004",
+            "selector": "0x095ea7b3",
+            "kind": "approval"
+          },
+          {
+            "hash": "0x0000000000000000000000000000000000000000000000000000000000000003",
+            "to": "0x0000000000000000000000000000000000000006",
+            "selector": "0xe2bbb158",
+            "kind": "protocol"
+          }
+        ],
+        "records": [
+          {
+            "kind": "protocol",
+            "status": "CONFIRMED",
+            "finalized": false
+          },
+          {
+            "kind": "approval",
+            "status": "CONFIRMED",
+            "finalized": false
+          },
+          {
+            "kind": "approval",
+            "status": "CONFIRMED",
+            "finalized": false
+          }
+        ],
+        "locked": "false"
+      },
+      "duplicateApprovals": 0
+    },
+    "afterBothApprovals": {
+      "failurePoint": "protocol",
+      "beforeReload": {
+        "sendLog": [
+          {
+            "hash": "0x0000000000000000000000000000000000000000000000000000000000000001",
+            "to": "0x0000000000000000000000000000000000000002",
+            "selector": "0x095ea7b3",
+            "kind": "approval"
+          },
+          {
+            "hash": "0x0000000000000000000000000000000000000000000000000000000000000002",
+            "to": "0x0000000000000000000000000000000000000004",
+            "selector": "0x095ea7b3",
+            "kind": "approval"
+          }
+        ],
+        "records": [
+          {
+            "kind": "approval",
+            "status": "CONFIRMED",
+            "finalized": false
+          },
+          {
+            "kind": "approval",
+            "status": "CONFIRMED",
+            "finalized": false
+          }
+        ],
+        "locked": "false"
+      },
+      "afterReload": {
+        "sendLog": [
+          {
+            "hash": "0x0000000000000000000000000000000000000000000000000000000000000001",
+            "to": "0x0000000000000000000000000000000000000002",
+            "selector": "0x095ea7b3",
+            "kind": "approval"
+          },
+          {
+            "hash": "0x0000000000000000000000000000000000000000000000000000000000000002",
+            "to": "0x0000000000000000000000000000000000000004",
+            "selector": "0x095ea7b3",
+            "kind": "approval"
+          },
+          {
+            "hash": "0x0000000000000000000000000000000000000000000000000000000000000003",
+            "to": "0x0000000000000000000000000000000000000006",
+            "selector": "0xe2bbb158",
+            "kind": "protocol"
+          }
+        ],
+        "records": [
+          {
+            "kind": "protocol",
+            "status": "CONFIRMED",
+            "finalized": false
+          },
+          {
+            "kind": "approval",
+            "status": "CONFIRMED",
+            "finalized": false
+          },
+          {
+            "kind": "approval",
+            "status": "CONFIRMED",
+            "finalized": false
+          }
+        ],
+        "locked": "false"
+      },
+      "duplicateApprovals": 0
+    }
+  },
+  "journalBindingIsolation": {
+    "primaryAccount": "0x0000000000000000000000000000000000000063",
+    "alternateAccount": "0x0000000000000000000000000000000000000064",
+    "basePrimary": {
+      "wallet": "0x0000…0063",
+      "recoveryStatus": "PENDING",
+      "locked": "true",
+      "sendCount": 2
+    },
+    "alternate": {
+      "wallet": "0x0000…0064",
+      "recoveryStatus": null,
+      "locked": "false",
+      "sendCount": 2
+    },
+    "restoredAccount": {
+      "wallet": "0x0000…0063",
+      "recoveryStatus": "PENDING",
+      "locked": "true",
+      "sendCount": 2
+    },
+    "wrongChain": {
+      "wallet": "SWITCH TO BASE",
+      "recoveryStatus": null,
+      "locked": "false",
+      "sendCount": 2
+    },
+    "restoredChain": {
+      "wallet": "0x0000…0063",
+      "recoveryStatus": "PENDING",
+      "locked": "true",
+      "sendCount": 2
+    },
+    "disconnected": {
+      "wallet": "CONNECT",
+      "recoveryStatus": null,
+      "locked": "false",
+      "sendCount": 2
+    },
+    "reconnected": {
+      "wallet": "0x0000…0063",
+      "recoveryStatus": "PENDING",
+      "locked": "true",
+      "sendCount": 2
+    },
+    "sendDelta": 0
+  },
+  "walletRejectionRecovery": {
+    "rejected": {
+      "sendLog": [],
+      "records": [],
+      "locked": "false"
+    },
+    "rejectedUi": {
+      "text": "FAILED\nExpected\n0.9 cbBTC-Jr\nMinimum cbBTC-Jr to receive\n0.8955\nProtection\nONCHAIN_MIN_OUT\ncbBTC\n0x0000…0001\n\ncbBTC · step 1\n\nWallet request rejected by user",
+      "submitDisabled": false,
+      "locked": "false"
+    },
+    "afterRetry": {
+      "sendLog": [
+        {
+          "hash": "0x0000000000000000000000000000000000000000000000000000000000000001",
+          "to": "0x0000000000000000000000000000000000000002",
+          "selector": "0x095ea7b3",
+          "kind": "approval"
+        },
+        {
+          "hash": "0x0000000000000000000000000000000000000000000000000000000000000002",
+          "to": "0x0000000000000000000000000000000000000001",
+          "selector": "0x00a9fae0",
+          "kind": "protocol"
+        }
+      ],
+      "records": [
+        {
+          "kind": "protocol",
+          "status": "CONFIRMED",
+          "finalized": false
+        },
+        {
+          "kind": "approval",
+          "status": "CONFIRMED",
+          "finalized": false
+        }
+      ],
+      "locked": "false"
+    }
+  },
+  "connectionRequestRecovery": {
+    "rejected": {
+      "wallet": "CONNECT",
+      "error": "WALLET REQUEST FAILED\nWallet request rejected by user",
+      "recoveryStatus": null,
+      "locked": "false",
+      "sendLog": [],
+      "recordCount": 0,
+      "methods": [
+        "eth_accounts",
+        "eth_chainId",
+        "eth_requestAccounts",
+        "eth_chainId"
+      ]
+    },
+    "recovered": {
+      "wallet": "0x0000…0063",
+      "error": null,
+      "recoveryStatus": null,
+      "locked": "false",
+      "sendLog": [],
+      "recordCount": 0,
+      "methods": [
+        "eth_accounts",
+        "eth_chainId",
+        "eth_requestAccounts",
+        "eth_chainId",
+        "eth_requestAccounts",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_chainId",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call"
+      ]
+    }
+  },
+  "networkSwitchRecovery": {
+    "rejected": {
+      "wallet": "SWITCH TO BASE",
+      "error": "WALLET REQUEST FAILED\nWallet request rejected by user",
+      "recoveryStatus": null,
+      "locked": "false",
+      "sendLog": [],
+      "recordCount": 0,
+      "methods": [
+        "eth_accounts",
+        "eth_chainId",
+        "wallet_switchEthereumChain"
+      ]
+    },
+    "rpcFailure": {
+      "wallet": "SWITCH TO BASE",
+      "error": "WALLET REQUEST FAILED\nInjected chain switch RPC failure",
+      "recoveryStatus": null,
+      "locked": "false",
+      "sendLog": [],
+      "recordCount": 0,
+      "methods": [
+        "eth_accounts",
+        "eth_chainId",
+        "wallet_switchEthereumChain",
+        "wallet_switchEthereumChain"
+      ]
+    },
+    "recoveredViaAddChain": {
+      "wallet": "0x0000…0063",
+      "error": null,
+      "recoveryStatus": null,
+      "locked": "false",
+      "sendLog": [],
+      "recordCount": 0,
+      "methods": [
+        "eth_accounts",
+        "eth_chainId",
+        "wallet_switchEthereumChain",
+        "wallet_switchEthereumChain",
+        "wallet_switchEthereumChain",
+        "wallet_addEthereumChain",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_accounts",
+        "eth_chainId",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call"
+      ]
+    }
+  },
+  "providerTransportRecovery": {
+    "before": {
+      "wallet": "0x0000…0063",
+      "error": null,
+      "recoveryStatus": "PENDING",
+      "locked": "true",
+      "sendLog": [
+        {
+          "hash": "0x0000000000000000000000000000000000000000000000000000000000000001",
+          "to": "0x0000000000000000000000000000000000000002",
+          "selector": "0x095ea7b3",
+          "kind": "approval"
+        },
+        {
+          "hash": "0x0000000000000000000000000000000000000000000000000000000000000002",
+          "to": "0x0000000000000000000000000000000000000001",
+          "selector": "0x00a9fae0",
+          "kind": "protocol"
+        }
+      ],
+      "recordCount": 2,
+      "methods": [
+        "eth_accounts",
+        "eth_chainId",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_chainId",
+        "eth_blockNumber",
+        "eth_getTransactionReceipt",
+        "eth_getTransactionByHash",
+        "eth_chainId",
+        "eth_blockNumber",
+        "eth_getTransactionReceipt",
+        "eth_getTransactionByHash"
+      ]
+    },
+    "afterMessage": {
+      "wallet": "0x0000…0063",
+      "error": null,
+      "recoveryStatus": "PENDING",
+      "locked": "true",
+      "sendLog": [
+        {
+          "hash": "0x0000000000000000000000000000000000000000000000000000000000000001",
+          "to": "0x0000000000000000000000000000000000000002",
+          "selector": "0x095ea7b3",
+          "kind": "approval"
+        },
+        {
+          "hash": "0x0000000000000000000000000000000000000000000000000000000000000002",
+          "to": "0x0000000000000000000000000000000000000001",
+          "selector": "0x00a9fae0",
+          "kind": "protocol"
+        }
+      ],
+      "recordCount": 2,
+      "methods": [
+        "eth_accounts",
+        "eth_chainId",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_chainId",
+        "eth_blockNumber",
+        "eth_getTransactionReceipt",
+        "eth_getTransactionByHash",
+        "eth_chainId",
+        "eth_blockNumber",
+        "eth_getTransactionReceipt",
+        "eth_getTransactionByHash"
+      ]
+    },
+    "disconnected": {
+      "wallet": "CONNECT",
+      "error": "WALLET REQUEST FAILED\nProvider transport disconnected",
+      "recoveryStatus": null,
+      "locked": "false",
+      "sendLog": [
+        {
+          "hash": "0x0000000000000000000000000000000000000000000000000000000000000001",
+          "to": "0x0000000000000000000000000000000000000002",
+          "selector": "0x095ea7b3",
+          "kind": "approval"
+        },
+        {
+          "hash": "0x0000000000000000000000000000000000000000000000000000000000000002",
+          "to": "0x0000000000000000000000000000000000000001",
+          "selector": "0x00a9fae0",
+          "kind": "protocol"
+        }
+      ],
+      "recordCount": 2,
+      "methods": [
+        "eth_accounts",
+        "eth_chainId",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_chainId",
+        "eth_blockNumber",
+        "eth_getTransactionReceipt",
+        "eth_getTransactionByHash",
+        "eth_chainId",
+        "eth_blockNumber",
+        "eth_getTransactionReceipt",
+        "eth_getTransactionByHash"
+      ]
+    },
+    "offlineRetry": {
+      "wallet": "CONNECT",
+      "error": "WALLET REQUEST FAILED\nProvider transport disconnected",
+      "recoveryStatus": null,
+      "locked": "false",
+      "sendLog": [
+        {
+          "hash": "0x0000000000000000000000000000000000000000000000000000000000000001",
+          "to": "0x0000000000000000000000000000000000000002",
+          "selector": "0x095ea7b3",
+          "kind": "approval"
+        },
+        {
+          "hash": "0x0000000000000000000000000000000000000000000000000000000000000002",
+          "to": "0x0000000000000000000000000000000000000001",
+          "selector": "0x00a9fae0",
+          "kind": "protocol"
+        }
+      ],
+      "recordCount": 2,
+      "methods": [
+        "eth_accounts",
+        "eth_chainId",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_chainId",
+        "eth_blockNumber",
+        "eth_getTransactionReceipt",
+        "eth_getTransactionByHash",
+        "eth_chainId",
+        "eth_blockNumber",
+        "eth_getTransactionReceipt",
+        "eth_getTransactionByHash",
+        "eth_requestAccounts",
+        "eth_chainId"
+      ]
+    },
+    "reconnected": {
+      "wallet": "0x0000…0063",
+      "error": null,
+      "recoveryStatus": "PENDING",
+      "locked": "true",
+      "sendLog": [
+        {
+          "hash": "0x0000000000000000000000000000000000000000000000000000000000000001",
+          "to": "0x0000000000000000000000000000000000000002",
+          "selector": "0x095ea7b3",
+          "kind": "approval"
+        },
+        {
+          "hash": "0x0000000000000000000000000000000000000000000000000000000000000002",
+          "to": "0x0000000000000000000000000000000000000001",
+          "selector": "0x00a9fae0",
+          "kind": "protocol"
+        }
+      ],
+      "recordCount": 2,
+      "methods": [
+        "eth_accounts",
+        "eth_chainId",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_chainId",
+        "eth_blockNumber",
+        "eth_getTransactionReceipt",
+        "eth_getTransactionByHash",
+        "eth_chainId",
+        "eth_blockNumber",
+        "eth_getTransactionReceipt",
+        "eth_getTransactionByHash",
+        "eth_requestAccounts",
+        "eth_chainId",
+        "eth_accounts",
+        "eth_chainId",
+        "eth_accounts",
+        "eth_chainId",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_call",
+        "eth_chainId",
+        "eth_blockNumber",
+        "eth_getTransactionReceipt",
+        "eth_getTransactionByHash",
+        "eth_chainId",
+        "eth_blockNumber",
+        "eth_getTransactionReceipt",
+        "eth_getTransactionByHash"
+      ]
+    },
+    "sendDelta": 0
+  },
+  "productRecoveryMatrix": {
+    "junior": {
+      "product": "junior",
+      "path": "/junior",
+      "sendLog": [
+        {
+          "hash": "0x0000000000000000000000000000000000000000000000000000000000000001",
+          "to": "0x0000000000000000000000000000000000000002",
+          "selector": "0x095ea7b3",
+          "kind": "approval"
+        },
+        {
+          "hash": "0x0000000000000000000000000000000000000000000000000000000000000002",
+          "to": "0x0000000000000000000000000000000000000001",
+          "selector": "0x00a9fae0",
+          "kind": "protocol"
+        }
+      ],
+      "records": [
+        {
+          "kind": "protocol",
+          "status": "CONFIRMED",
+          "finalized": false
+        },
+        {
+          "kind": "approval",
+          "status": "CONFIRMED",
+          "finalized": false
+        }
+      ],
+      "locked": "false"
+    },
+    "senior": {
+      "product": "senior",
+      "path": "/senior",
+      "sendLog": [
+        {
+          "hash": "0x0000000000000000000000000000000000000000000000000000000000000001",
+          "to": "0x0000000000000000000000000000000000000002",
+          "selector": "0x095ea7b3",
+          "kind": "approval"
+        },
+        {
+          "hash": "0x0000000000000000000000000000000000000000000000000000000000000002",
+          "to": "0x0000000000000000000000000000000000000001",
+          "selector": "0x00a9fae0",
+          "kind": "protocol"
+        }
+      ],
+      "records": [
+        {
+          "kind": "protocol",
+          "status": "CONFIRMED",
+          "finalized": false
+        },
+        {
+          "kind": "approval",
+          "status": "CONFIRMED",
+          "finalized": false
+        }
+      ],
+      "locked": "false"
+    },
+    "usd": {
+      "product": "usd",
+      "path": "/keepers/advanced",
+      "sendLog": [
+        {
+          "hash": "0x0000000000000000000000000000000000000000000000000000000000000001",
+          "to": "0x0000000000000000000000000000000000000009",
+          "selector": "0xdb006a75",
+          "kind": "protocol"
+        }
+      ],
+      "records": [
+        {
+          "kind": "protocol",
+          "status": "CONFIRMED",
+          "finalized": false
+        }
+      ],
+      "locked": "false"
+    }
+  },
+  "narrowOverflow": false,
+  "portfolioObservation": {
+    "text": "Portfolio\n$13,615,186.19\nTOTAL USD VALUE\n166.03886 BTC\nTOTAL BTC CLAIMS\nCLASS\tBALANCE\tBTC CLAIM\tUSD VALUE\n\ncbBTC-Jr\n\t85.241\t85.24106\t$6,989,767.00\n\ncbBTC-Sr\n\t80.7969\t80.79699\t$6,625,352.77\n▱\nFixed-term Tranches\nREDEEM FIXED TRANCHES\n\nThe table below displays maturing fixed-term tranches. They automatically mature into the underlying collateral over time. Fixed-term tranches typically only appear when you have used the advanced interface to redeem.\n\nCLASS\tMATURITY\tID\tBALANCE\tBTC CLAIM\tUSD VALUE\n\ncbBTC-Jrt\n\tNow\t0x0000…000c\t70.81\t0.00081\t$66.42",
+    "evidence": "TARGET-OBSERVED/LOCAL-CLEANROOM-INVENTORY",
+    "horizontalOverflow": false
+  },
+  "portfolioNarrowOverflow": false,
+  "fixedTermObservation": {
+    "text": "Redeem Tranches\n×\n\n1 bonds eligible (1 mature, 0 ready to mature)\n\nBond 0x1234 · Mature\n0.00081 cbBTC\nTOTAL REDEMPTION\n0.00081 cbBTC\nEvidence\nTARGET REQUEST / LOCAL EXECUTION\nSelector\n0x43027cbf\nProtection\nFINAL_SIMULATION_NO_ONCHAIN_MIN_OUT\nCANCEL\nCONFIRMED",
+    "sendCount": 1,
+    "target": "0x000000000000000000000000000000000000000a",
+    "selector": "0x43027cbf",
+    "arrayLength": "1",
+    "horizontalOverflow": false
+  },
+  "juniorKeeperObservation": {
+    "text": "Withdraw from cbBTC-Jr Keeper\n×\n\nREVIEW WITHDRAWAL\n\nWithdraw\n0.000474271839185754 keeper notes\nReceive\n0 cbBTC + 39.928789 cbBTC-Jr\nExecution\nPROPORTIONAL · NO DEX\nSlippage\nNONE IN VAULT ABI\n\nThe wallet performs one final local simulation before asking you to submit.\n\nBACK\nWITHDRAW",
+    "noteBalance": "0.000474",
+    "sendCount": 0,
+    "horizontalOverflow": false
+  },
+  "seniorKeeperObservation": {
+    "text": "Withdraw from cbBTC-Sr Keeper\n×\n\nREVIEW WITHDRAWAL\n\nWithdraw\n10.672408 keeper notes\nReceive\n4.376288 USDC + 6.306321 cbBTC-Sr\nExecution\nPROPORTIONAL · NO DEX\nSlippage\nNONE IN VAULT ABI\n\nThe wallet performs one final local simulation before asking you to submit.\n\nBACK\nWITHDRAW",
+    "noteBalance": "10.672408",
+    "sendCount": 0,
+    "horizontalOverflow": false
+  },
+  "perpRedeemObservation": {
+    "amount": "80.796985",
+    "text": "REVIEW REQUIRED\nExpected\n0.00137 cbBTC\nMinimum cbBTC to receive\n0.00136315\nFees\n0.0000%\nProtocol\n0.0000%\nFlash\n0.0000%\nProtection\nONCHAIN_MIN_OUT\ncbBTC-Sr\n0x0000…0001\n\nMinimum output is enforced by the selected contract call.\n\nCANCEL\nCONFIRM IN WALLET · 0.0000% FEE",
+    "sendCount": 0,
+    "horizontalOverflow": false
+  },
+  "historyObservation": {
+    "classification": "LOCAL-CLEANROOM HISTORY / TARGET-BLACK-BOX FORMULA",
+    "metrics": [
+      "9.56%",
+      "9.94%"
+    ],
+    "allPointCount": 11,
+    "monthPointCount": 10,
+    "changed": true,
+    "horizontalOverflow": false
+  },
+  "screenshots": {
+    "desktop": {
+      "file": "production-wallet-desktop.png",
+      "sha256": "c5ea849734c6b1ee96ae77806bc309d95aa9ccd42f8b9f5a81b1b4b69bbbbb35"
+    },
+    "narrow": {
+      "file": "production-wallet-narrow.png",
+      "sha256": "abb4923069f362240e5a9a14d25a35b6c0f90400eaabe8b0d43122843944426d"
+    },
+    "portfolioDesktop": {
+      "file": "production-wallet-portfolio-desktop.png",
+      "sha256": "0b001bce974d5e7679e6fdbb885f4dff4ed3af5e5a7c3ce178ec65eb3d5144c7"
+    },
+    "portfolioNarrow": {
+      "file": "production-wallet-portfolio-narrow.png",
+      "sha256": "a890fa5fe15cf6f3582412dc995c2fa3fcf543524fa0e1f58e4d7911f1a8ccc7"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+engine 0x1adc496714653f951878d00750d7278bbdd367cc8c07bd07796eaea089d946ea 0
+Logs:
+  test sats including buyer: 9040085
+Logs:
+  synthetic maturity extra sats: 8
+Logs:
+  stress 44500 buyer sats: 84
+Suite result: ok. 14 passed; 0 failed; 0 skipped; finished in 36.53ms (104.69ms CPU time)
+normal 0x495274fc5587ec8d8379be6347187e2c9cbc89b2111cbc5549fff3f2942d4fbc 0
+Logs:
+  test sats including buyer: 11923433
+Logs:
+  stress 44500 buyer sats: 2772966
+Suite result: ok. 14 passed; 0 failed; 0 skipped; finished in 30.74ms (82.15ms CPU time)

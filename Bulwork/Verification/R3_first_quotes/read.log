@@ -1,0 +1,14 @@
+0 10000000 0 None 200 {"network":"base","block":"73439881","router":"0x97c521D21468022E205d8A57b2fcaeE33d6714d6","usdVault":"0xe356D
+1 10000000 0 7800 200 {"network":"base","block":"73439944","router":"0x97c521D21468022E205d8A57b2fcaeE33d6714d6","usdVault":"0xe356D
+73439881 mint 0x000000000000000000 router 0x00000000000000000000000000000000000000000000005ff241e
+73439944 mint 0x000000000000000000 router 0x0000000000000000000000000000000000000000000000349e3c6
+0 2 2 Counter({'pending': 2})
+1 2 2 Counter({'pending': 2})
+2 2 2 Counter({'pending': 2})
+3 2 2 Counter({'pending': 2})
+4 2 2 Counter({'pending': 2})
+5 2 2 Counter({'pending': 2})
+6 2 2 Counter({'pending': 2})
+7 2 2 Counter({'pending': 2})
+8 2 0 Counter({'True': 2})
+same-block audit {"orders": 2, "uniqueBlocks": 2, "exact": {"match": 2, "bounds": 2, "notes": 2, "feeMatch": 2, "shareMatch": 2}, "errors": [], "plannerVsRouter": [], "nonzeroSimulatedFees": 2}

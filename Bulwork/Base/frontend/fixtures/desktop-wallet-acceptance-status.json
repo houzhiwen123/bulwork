@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "classification": "LOCAL-CLEANROOM/DESKTOP-WALLET-ACCEPTANCE",
+  "releaseStatus": "DESKTOP_LOCAL_TRANSACTION_AND_ACCOUNT_SWITCH_ACCEPTED",
+  "executedAt": "2026-12-01T04:56:09Z",
+  "environment": {
+    "browser": "Google Chrome 158.0.8127.88",
+    "os": "macOS 15.7.9 (24G830)",
+    "wallet": "MetaMask desktop extension (version not captured)",
+    "chainId": 31337,
+    "network": "Factor Cleanroom Local",
+    "rpc": "http://127.0.0.1:8546",
+    "frontend": "http://127.0.0.1:4175",
+    "account": "0x8acf…8646",
+    "manifestPath": ".keeper/wallet-acceptance/deployment.json",
+    "manifestSha256": "83187a4fa2399cbc050199139905736114f2dfef7f3e8eb7835b007c3deabae8",
+    "baselineCommit": "8a0f40f42911dd9fb774797403dbeb5250978ae9"
+  },
+  "safety": {
+    "publicChainTransactions": 0,
+    "newConfirmedTransactions": 2,
+    "localApprovalTransactions": 1,
+    "localProtocolTransactions": 1,
+    "privateKeysRead": false,
+    "signaturesCaptured": false,
+    "walletRequestRejectedByTester": true
+  },
+  "cases": [
+    { "id": "extension-provider-discovery", "status": "PASS", "evidence": "Chrome discovered the installed MetaMask provider." },
+    { "id": "local-chain-detection", "status": "PASS", "evidence": "MetaMask and the dapp both displayed Factor Cleanroom Local, chain ID 31337." },
+    { "id": "account-connect", "status": "PASS", "evidence": "The dapp displayed the connected account as 0x8acf…8646." },
+    { "id": "reload-connection-recovery", "status": "PASS", "evidence": "A browser reload retained the wallet connection." },
+    { "id": "disconnect-reconnect", "status": "PASS", "evidence": "Disconnect changed the control to CONNECT; reconnect restored the redacted account." },
+    { "id": "local-readonly-quote", "status": "PASS", "evidence": "Junior direct mint quote simulation completed on the local deployment." },
+    { "id": "minout-plus-one-simulation", "status": "PASS", "evidence": "The quote reported the minOut + 1 boundary as REVERT." },
+    { "id": "wallet-request-rejection", "status": "PASS", "evidence": "Cancelling the MetaMask approval request produced FAILED / Wallet request rejected by user and no new confirmed transaction." },
+    { "id": "portfolio-refresh", "status": "PASS", "evidence": "After the protocol mint and browser reload, Portfolio showed 79.9866 cbBTC-Jr, a 0.00100 BTC claim, and $79.99 total value." },
+    { "id": "new-transaction-confirmation", "status": "PASS", "evidence": "The local approval 0x1358…52b3 and protocol mint 0xbf28…1463 both reached CONFIRMED with 17 confirmations; the protocol journal recovered after reload." },
+    { "id": "account-switch", "status": "PASS", "evidence": "After Account 2 was actually connected to the site, the dapp switched to 0x4d59…5427, cleared Account 1 balances and journal, then restored Account 1's 79.9866 cbBTC-Jr balance and confirmed journal when switched back." },
+    { "id": "wrong-network", "status": "NOT_RUN", "reason": "MetaMask's visible network dropdown changed only its asset-display filter and did not emit a site-provider chainChanged event. Synthetic provider regression covers the actual chainChanged path, but a real desktop wrong-chain provider event was not produced." },
+    { "id": "locked-wallet", "status": "NOT_RUN", "reason": "The extension was already unlocked." },
+    { "id": "mobile-walletconnect", "status": "NOT_RUN", "reason": "Desktop injected-wallet scope only." },
+    { "id": "hardware-wallet", "status": "NOT_RUN", "reason": "No hardware wallet was connected." }
+  ],
+  "observations": [
+    "Junior direct mint used 0.001 test cbBTC and quoted 79.9866 cbBTC-Jr at a 0.0166% fee; the minOut + 1 simulation reverted.",
+    "The approval and protocol mint were both newly confirmed on the local chain and counted separately.",
+    "The final portfolio showed 79.9866 cbBTC-Jr, a 0.00100 BTC claim, and $79.99 total value.",
+    "A real MetaMask Account 1 → Account 2 → Account 1 switch isolated balances and transaction journals by connected account.",
+    "No public-chain transaction, private key, signature export, or mainnet asset movement occurred."
+  ],
+  "findings": [
+    { "id": "DESKTOP-WALLET-001", "severity": "LOW", "status": "FIXED_IN_BASELINE", "summary": "A missing explorer URL rendered a /null/tx/... link." },
+    { "id": "DESKTOP-WALLET-002", "severity": "MEDIUM", "status": "FIXED_IN_BASELINE", "summary": "Transaction journals were scoped only by chain and account, allowing stale records from another deployment to appear." },
+    { "id": "DESKTOP-WALLET-003", "severity": "INFO", "status": "CLOSED_FALSE_POSITIVE", "summary": "Selecting an unconnected MetaMask account does not change the site provider; after explicitly connecting Account 2, the dapp switched accounts and isolated state correctly." },
+    { "id": "DESKTOP-WALLET-004", "severity": "INFO", "status": "TEST_INVALID", "summary": "The MetaMask network dropdown used in the first observation was an asset-display filter and did not change the site's provider chain." }
+  ]
+}

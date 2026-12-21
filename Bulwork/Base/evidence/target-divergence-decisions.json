@@ -1,0 +1,54 @@
+{
+  "schema": "twofactor-target-divergence-decisions-v1",
+  "classification": "FEE_PROFILE_APPROVED_PENDING_SAFETY_DIVERGENCE_APPROVAL",
+  "date": "2026-11-29",
+  "baseline": {
+    "sourceCommit": "20a776dc877ee21c234d6e2e8246a63a9e5d2c65",
+    "acceptanceCommit": "88f764b00c53678d11e508ad2a3825bed49b5612",
+    "coverageFile": "evidence/target-final-function-coverage.json",
+    "coverageSha256": "56dab29deecd36dfefe55c0aec06a2b73b4eb83fbba55f39cc1931fb05e4463f"
+  },
+  "summary": {
+    "confirmedDivergence": 19,
+    "unknown": 3,
+    "retainSafetyHardeningRecommendations": 18,
+    "economicProfileDecision": 1,
+    "evidenceBoundUnknowns": 3,
+    "blocksAuditCandidate": 0,
+    "blocksStrictOneToOneClaim": 22,
+    "pendingOwnerApproval": 18
+  },
+  "decisionPolicies": {
+    "RETAIN_ASSET_CANONICALITY": "Keep canonical BondsManager, tranche identity, registration, capacity and balance-delta validation in production. The isolated research contract remains the target-behavior reference.",
+    "RETAIN_DEPENDENCY_VALIDATION": "Keep zero-address, registration and dependency validation in production. Do not weaken deployment or privileged setters solely for target parity.",
+    "RETAIN_STATE_CLEANUP": "Clear stale dependent state when removing an asset; document the operator workflow difference from the target.",
+    "RETAIN_FEE_CURVE_VALIDATION": "Reject fee curves that can make endpoint extrapolation unsafe even though the target accepts them.",
+    "ADOPT_TARGET_LIVE_PROFILE": "Approved on 2026-11-29: deploy the pinned block 54,990,962 target live FeePolicy profile, not the target initializer defaults. Apply the governance collector role through the Timelock.",
+    "BOUND_EVIDENCE_GAP": "Keep the current tested implementation and disclose that no natural top-level target transaction was found in the bounded archive scan.",
+    "ABI_METADATA_UNKNOWN": "Runtime selector layout and behavior are evidenced, but the original Solidity name/signature cannot be claimed without public metadata. Keep the local ABI explicitly classified as reconstructed."
+  },
+  "entries": [
+    {"contract":"bond_issuer","selector":"0xf09a4016","signature":"init(address,address)","targetStatus":"CONFIRMED_DIVERGENCE","decision":"RETAIN_DEPENDENCY_VALIDATION","ownerApprovalRequired":true,"blocksStrictOneToOneClaim":true},
+    {"contract":"bonds_manager","selector":"0x298410e5","signature":"addAsset(address)","targetStatus":"CONFIRMED_DIVERGENCE","decision":"RETAIN_DEPENDENCY_VALIDATION","ownerApprovalRequired":true,"blocksStrictOneToOneClaim":true},
+    {"contract":"bonds_manager","selector":"0x20694db0","signature":"addIssuer(address)","targetStatus":"CONFIRMED_DIVERGENCE","decision":"RETAIN_DEPENDENCY_VALIDATION","ownerApprovalRequired":true,"blocksStrictOneToOneClaim":true},
+    {"contract":"bonds_manager","selector":"0x19ab453c","signature":"init(address)","targetStatus":"CONFIRMED_DIVERGENCE","decision":"RETAIN_DEPENDENCY_VALIDATION","ownerApprovalRequired":true,"blocksStrictOneToOneClaim":true},
+    {"contract":"bonds_manager","selector":"0x4a5e42b1","signature":"removeAsset(address)","targetStatus":"CONFIRMED_DIVERGENCE","decision":"RETAIN_STATE_CLEANUP","ownerApprovalRequired":true,"blocksStrictOneToOneClaim":true},
+    {"contract":"bonds_manager","selector":"0x83d998ae","signature":"updateOracle(address,address)","targetStatus":"CONFIRMED_DIVERGENCE","decision":"RETAIN_DEPENDENCY_VALIDATION","ownerApprovalRequired":true,"blocksStrictOneToOneClaim":true},
+    {"contract":"controller","selector":"0x184b9559","signature":"init(address,address,address)","targetStatus":"CONFIRMED_DIVERGENCE","decision":"RETAIN_DEPENDENCY_VALIDATION","ownerApprovalRequired":true,"blocksStrictOneToOneClaim":true},
+    {"contract":"controller","selector":"0x4ae1f92d","signature":"mint2((address,uint256),(address,uint256),uint256,uint256)","targetStatus":"UNKNOWN","decision":"BOUND_EVIDENCE_GAP","ownerApprovalRequired":false,"blocksStrictOneToOneClaim":true},
+    {"contract":"fee_policy","selector":"0xe1c7392a","signature":"init()","targetStatus":"CONFIRMED_DIVERGENCE","decision":"ADOPT_TARGET_LIVE_PROFILE","ownerApprovalRequired":false,"blocksStrictOneToOneClaim":true,"approvalStatus":"APPROVED_BY_USER_2026_11_29","profile":"config/fee-policy-2factor-live-54990962.json"},
+    {"contract":"fee_policy","selector":"0x9258a65e","signature":"updateFeeParams((((uint256,uint256),(uint256,uint256),(uint256,uint256),(uint256,uint256)),((uint256,uint256),(uint256,uint256),(uint256,uint256),(uint256,uint256)),((uint256,uint256),(uint256,uint256),(uint256,uint256),(uint256,uint256)),((uint256,uint256),(uint256,uint256),(uint256,uint256),(uint256,uint256)),uint64,uint64),(((uint256,uint256),(uint256,uint256),(uint256,uint256),(uint256,uint256)),((uint256,uint256),(uint256,uint256),(uint256,uint256),(uint256,uint256)),((uint256,uint256),(uint256,uint256),(uint256,uint256),(uint256,uint256)),((uint256,uint256),(uint256,uint256),(uint256,uint256),(uint256,uint256)),uint64,uint64))","targetStatus":"CONFIRMED_DIVERGENCE","decision":"RETAIN_FEE_CURVE_VALIDATION","ownerApprovalRequired":true,"blocksStrictOneToOneClaim":true},
+    {"contract":"pair_router","selector":"0x0176cb45","signature":"UNKNOWN (observed static 16-word deposit layout)","targetStatus":"UNKNOWN","decision":"ABI_METADATA_UNKNOWN","ownerApprovalRequired":false,"blocksStrictOneToOneClaim":true},
+    {"contract":"pair_router","selector":"0xb2a72016","signature":"UNKNOWN (observed static 15-word redeem layout)","targetStatus":"UNKNOWN","decision":"ABI_METADATA_UNKNOWN","ownerApprovalRequired":false,"blocksStrictOneToOneClaim":true},
+    {"contract":"perp_jr","selector":"0xb57b3436","signature":"bondDepositsForRollover(address,(bytes32,uint256)[])","targetStatus":"CONFIRMED_DIVERGENCE","decision":"RETAIN_ASSET_CANONICALITY","ownerApprovalRequired":true,"blocksStrictOneToOneClaim":true},
+    {"contract":"perp_jr","selector":"0x4bb279fb","signature":"handleTransferReservesIn((uint256,(address,uint256)[]))","targetStatus":"CONFIRMED_DIVERGENCE","decision":"RETAIN_ASSET_CANONICALITY","ownerApprovalRequired":true,"blocksStrictOneToOneClaim":true},
+    {"contract":"perp_jr","selector":"0xce746024","signature":"recover()","targetStatus":"CONFIRMED_DIVERGENCE","decision":"RETAIN_ASSET_CANONICALITY","ownerApprovalRequired":true,"blocksStrictOneToOneClaim":true},
+    {"contract":"perp_jr","selector":"0x4230cc0d","signature":"registerTranche(address)","targetStatus":"CONFIRMED_DIVERGENCE","decision":"RETAIN_ASSET_CANONICALITY","ownerApprovalRequired":true,"blocksStrictOneToOneClaim":true},
+    {"contract":"perp_jr","selector":"0x29e81bd0","signature":"transferReservesTo(address,(uint256,(address,uint256)[]))","targetStatus":"CONFIRMED_DIVERGENCE","decision":"RETAIN_ASSET_CANONICALITY","ownerApprovalRequired":true,"blocksStrictOneToOneClaim":true},
+    {"contract":"perp_sr","selector":"0x4bb279fb","signature":"handleTransferReservesIn((uint256,(address,uint256)[]))","targetStatus":"CONFIRMED_DIVERGENCE","decision":"RETAIN_ASSET_CANONICALITY","ownerApprovalRequired":true,"blocksStrictOneToOneClaim":true},
+    {"contract":"perp_sr","selector":"0xce746024","signature":"recover()","targetStatus":"CONFIRMED_DIVERGENCE","decision":"RETAIN_ASSET_CANONICALITY","ownerApprovalRequired":true,"blocksStrictOneToOneClaim":true},
+    {"contract":"perp_sr","selector":"0x4230cc0d","signature":"registerTranche(address)","targetStatus":"CONFIRMED_DIVERGENCE","decision":"RETAIN_ASSET_CANONICALITY","ownerApprovalRequired":true,"blocksStrictOneToOneClaim":true},
+    {"contract":"perp_sr","selector":"0x29e81bd0","signature":"transferReservesTo(address,(uint256,(address,uint256)[]))","targetStatus":"CONFIRMED_DIVERGENCE","decision":"RETAIN_ASSET_CANONICALITY","ownerApprovalRequired":true,"blocksStrictOneToOneClaim":true},
+    {"contract":"usd_vault","selector":"0x064da6f5","signature":"updateSwapper(address,bool)","targetStatus":"CONFIRMED_DIVERGENCE","decision":"RETAIN_DEPENDENCY_VALIDATION","ownerApprovalRequired":true,"blocksStrictOneToOneClaim":true}
+  ]
+}

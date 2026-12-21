@@ -1,0 +1,11 @@
+test_clean_and_gap (__main__.Guard.test_clean_and_gap) ... ok
+test_duplicate (__main__.Guard.test_duplicate) ... ok
+test_interrupt (__main__.Guard.test_interrupt) ... ok
+test_modified (__main__.Guard.test_modified) ... ok
+test_partial (__main__.Guard.test_partial) ... ok
+test_stale (__main__.Guard.test_stale) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.012s
+
+OK

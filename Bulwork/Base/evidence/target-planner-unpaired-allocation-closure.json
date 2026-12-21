@@ -1,0 +1,72 @@
+{
+  "classification": "TARGET-CONFIRMED",
+  "baseline_commit": "35c3e1de208a42d258b66324e064640b59139d56",
+  "chain_id": 8453,
+  "fork_block": 54990962,
+  "target": {
+    "contract": "PerpBalancer",
+    "address": "0x30333a6B8744a1203D060E108dDC8C155059aCbf",
+    "codehash": "0x540e400d7517059a0d44fe7ed777c00c5b667c5a118cb98b322f24e713dbb1f8"
+  },
+  "rule": {
+    "branch": "computeRolloverPolicy insufficient-liquidity/unpaired",
+    "excluded_units": "min(unpaired, stale.balance)",
+    "excluded_value": "min(ceil(excluded_units * trancheClaim / trancheSupply), stale.value)",
+    "stale_output": "stable filter of rows whose remaining amount is nonzero",
+    "sufficient_branch": "returns original shaped stale rows without compaction"
+  },
+  "target_matrix": {
+    "insufficient_cases": 8,
+    "sufficient_controls": 1,
+    "passed": true
+  },
+  "surveys": {
+    "computeRolloverPolicy": {
+      "runs": 256,
+      "matches": 256,
+      "mismatches": 0,
+      "allowlisted": 0
+    },
+    "computePerpSrRolloverPlan": {
+      "runs": 256,
+      "matches": 256,
+      "mismatches": 0,
+      "allowlisted": 0
+    }
+  },
+  "full_planner_differential": {
+    "fuzz_entry_points": 6,
+    "runs_per_entry_point": 256,
+    "fixed_target_regressions": 12,
+    "failed": 0
+  },
+  "focused_local_regression": {
+    "passed": 32,
+    "failed": 0
+  },
+  "repository_gates": {
+    "tracked_local_tests": {
+      "passed": 358,
+      "failed": 0
+    },
+    "rpc_dependent_skips_without_rpc": 54,
+    "runtime_bytes": {
+      "PerpBalancer": 7378,
+      "PerpController": 22461
+    },
+    "controller_project_ceiling": 22500,
+    "controller_storage_entries_matching": "84/84",
+    "underlying_vault_abi_entries": 83,
+    "underlying_vault_abi_sha256": "c7eae5c0efe22100ea12ddf1c3148655548bdc8ba20c5bca30a02dba09362aea",
+    "format_check": "PASS",
+    "diff_check": "PASS"
+  },
+  "allowlist_removed": true,
+  "controller_modified": false,
+  "safety": {
+    "wallet_used": false,
+    "private_key_used": false,
+    "signed_or_broadcast": false,
+    "target_state_mutated": false
+  }
+}

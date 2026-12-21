@@ -1,0 +1,417 @@
+[
+  {
+    "request": {
+      "underlyingAmtIn": "100000",
+      "usdAmtIn": "0"
+    },
+    "response": {
+      "network": "base",
+      "block": "71474555",
+      "router": "0x97c521D21468022E205d8A57b2fcaeE33d6714d6",
+      "usdVault": "0xe356D1Ed9AD82cCc79E70F50aBCE08057e8d75F3",
+      "jrVault": "0xebEe489B84C1b3408838A87A691A4370aED139DB",
+      "strategy": "0xE0fC0566ADCD6b83149874619A1FAFdF3345144f",
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "100000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "0",
+        "underlyingAmtIntoPerpSr": "0",
+        "underlyingAmtIntoPerpJr": "100000"
+      },
+      "limits": {
+        "minUsdVaultNotesAmtOut": "0",
+        "minJrVaultNotesAmtOut": "1240452554442110",
+        "drSlippage": {
+          "subDR": {
+            "lower": "1048039243227158956",
+            "upper": "1058572300948034925"
+          },
+          "vmDR": {
+            "lower": "0",
+            "upper": "115792089237316195423570985008687907853269984665640564039457584007913129639935"
+          }
+        },
+        "healthCheck": true
+      },
+      "expected": {
+        "usdVaultNotes": "0",
+        "jrVaultNotes": "1246685984363930",
+        "refund": {
+          "underlyingAmt": "0",
+          "usdAmt": "0",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "0",
+        "jrShare": "1000000000000000000",
+        "targetSubDR": "1053564994000000000",
+        "preSubDR": "1053059150529890991",
+        "postSubDR": "1053305772087596941"
+      },
+      "iterations": 1
+    },
+    "readings": {
+      "block": "71474555",
+      "state": [
+        "6287207900631",
+        "142399689",
+        "5753320149456225",
+        "44937622348471",
+        "426993958",
+        "1331574757317760455"
+      ],
+      "spot": "45042701425040597310300",
+      "048e1399": "73386034582",
+      "77b2ad30": "4285370826935",
+      "59356c5c": "0",
+      "20991f30": "39938985966732"
+    }
+  },
+  {
+    "request": {
+      "underlyingAmtIn": "100000",
+      "usdAmtIn": "0",
+      "jrShare": "750000000000000000"
+    },
+    "response": {
+      "network": "base",
+      "block": "71474710",
+      "router": "0x97c521D21468022E205d8A57b2fcaeE33d6714d6",
+      "usdVault": "0xe356D1Ed9AD82cCc79E70F50aBCE08057e8d75F3",
+      "jrVault": "0xebEe489B84C1b3408838A87A691A4370aED139DB",
+      "strategy": "0xE0fC0566ADCD6b83149874619A1FAFdF3345144f",
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "100000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "15631",
+        "underlyingAmtIntoPerpSr": "9332",
+        "underlyingAmtIntoPerpJr": "75037"
+      },
+      "limits": {
+        "minUsdVaultNotesAmtOut": "11037841981853129265",
+        "minJrVaultNotesAmtOut": "930811946719736",
+        "drSlippage": {
+          "subDR": {
+            "lower": "1047909313375611900",
+            "upper": "1058441065268834131"
+          },
+          "vmDR": {
+            "lower": "0",
+            "upper": "115792089237316195423570985008687907853269984665640564039457584007913129639935"
+          }
+        },
+        "healthCheck": true
+      },
+      "expected": {
+        "usdVaultNotes": "11093308524475506799",
+        "jrVaultNotes": "935489393688177",
+        "refund": {
+          "underlyingAmt": "0",
+          "usdAmt": "102",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "0",
+        "jrShare": "750116665800119680",
+        "targetSubDR": null,
+        "preSubDR": "1053059150529890991",
+        "postSubDR": "1053175189322223016"
+      },
+      "iterations": 3
+    },
+    "readings": {
+      "block": "71474710",
+      "state": [
+        "6287207900631",
+        "142399689",
+        "5753320149456225",
+        "44937622348471",
+        "426993958",
+        "1331574757317760455"
+      ],
+      "spot": "45042701425040597310300",
+      "048e1399": "73386034582",
+      "77b2ad30": "4285370826935",
+      "59356c5c": "0",
+      "20991f30": "39938985966732"
+    }
+  },
+  {
+    "request": {
+      "underlyingAmtIn": "1000000",
+      "usdAmtIn": "0"
+    },
+    "response": {
+      "network": "base",
+      "block": "71474727",
+      "router": "0x97c521D21468022E205d8A57b2fcaeE33d6714d6",
+      "usdVault": "0xe356D1Ed9AD82cCc79E70F50aBCE08057e8d75F3",
+      "jrVault": "0xebEe489B84C1b3408838A87A691A4370aED139DB",
+      "strategy": "0xE0fC0566ADCD6b83149874619A1FAFdF3345144f",
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "1000000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "234348",
+        "underlyingAmtIntoPerpSr": "139957",
+        "underlyingAmtIntoPerpJr": "625695"
+      },
+      "limits": {
+        "minUsdVaultNotesAmtOut": "165493359071976825805",
+        "minJrVaultNotesAmtOut": "7759070949574983",
+        "drSlippage": {
+          "subDR": {
+            "lower": "1048298921377662065",
+            "upper": "1058834588929196358"
+          },
+          "vmDR": {
+            "lower": "0",
+            "upper": "115792089237316195423570985008687907853269984665640564039457584007913129639935"
+          }
+        },
+        "healthCheck": true
+      },
+      "expected": {
+        "usdVaultNotes": "166324983991936508347",
+        "jrVaultNotes": "7798061255854255",
+        "refund": {
+          "underlyingAmt": "0",
+          "usdAmt": "401",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "0",
+        "jrShare": "625329193923448192",
+        "targetSubDR": "1053564994000000000",
+        "preSubDR": "1053059150529890991",
+        "postSubDR": "1053566755153429212"
+      },
+      "iterations": 3
+    },
+    "readings": {
+      "block": "71474727",
+      "state": [
+        "6287207900631",
+        "142399689",
+        "5753320149456225",
+        "44937622348471",
+        "426993958",
+        "1331574757317760455"
+      ],
+      "spot": "45042701425040597310300",
+      "048e1399": "73386034582",
+      "77b2ad30": "4285370826935",
+      "59356c5c": "0",
+      "20991f30": "39938985966732"
+    }
+  },
+  {
+    "request": {
+      "underlyingAmtIn": "10000000",
+      "usdAmtIn": "0"
+    },
+    "response": {
+      "network": "base",
+      "block": "71474745",
+      "router": "0x97c521D21468022E205d8A57b2fcaeE33d6714d6",
+      "usdVault": "0xe356D1Ed9AD82cCc79E70F50aBCE08057e8d75F3",
+      "jrVault": "0xebEe489B84C1b3408838A87A691A4370aED139DB",
+      "strategy": "0xE0fC0566ADCD6b83149874619A1FAFdF3345144f",
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "10000000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "2896368",
+        "underlyingAmtIntoPerpSr": "1724473",
+        "underlyingAmtIntoPerpJr": "5379159"
+      },
+      "limits": {
+        "minUsdVaultNotesAmtOut": "2045262105917359425363",
+        "minJrVaultNotesAmtOut": "66906300620174164",
+        "drSlippage": {
+          "subDR": {
+            "lower": "1048298698447187858",
+            "upper": "1058834363758214871"
+          },
+          "vmDR": {
+            "lower": "0",
+            "upper": "115792089237316195423570985008687907853269984665640564039457584007913129639935"
+          }
+        },
+        "healthCheck": true
+      },
+      "expected": {
+        "usdVaultNotes": "2055539804942069774235",
+        "jrVaultNotes": "67242513186104688",
+        "refund": {
+          "underlyingAmt": "0",
+          "usdAmt": "90",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "0",
+        "jrShare": "538004848986610944",
+        "targetSubDR": "1053564994000000000",
+        "preSubDR": "1053059150529890991",
+        "postSubDR": "1053566531102701365"
+      },
+      "iterations": 3
+    },
+    "readings": {
+      "block": "71474745",
+      "state": [
+        "6287207900631",
+        "142399689",
+        "5753320149456225",
+        "44937622348471",
+        "426993958",
+        "1331574757317760455"
+      ],
+      "spot": "45042701425040597310300",
+      "048e1399": "73386034582",
+      "77b2ad30": "4285370826935",
+      "59356c5c": "0",
+      "20991f30": "39938985966732"
+    }
+  },
+  {
+    "request": {
+      "underlyingAmtIn": "2000000",
+      "usdAmtIn": "0"
+    },
+    "response": {
+      "network": "base",
+      "block": "71474736",
+      "router": "0x97c521D21468022E205d8A57b2fcaeE33d6714d6",
+      "usdVault": "0xe356D1Ed9AD82cCc79E70F50aBCE08057e8d75F3",
+      "jrVault": "0xebEe489B84C1b3408838A87A691A4370aED139DB",
+      "strategy": "0xE0fC0566ADCD6b83149874619A1FAFdF3345144f",
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "2000000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "530747",
+        "underlyingAmtIntoPerpSr": "316020",
+        "underlyingAmtIntoPerpJr": "1153233"
+      },
+      "limits": {
+        "minUsdVaultNotesAmtOut": "374806082827844302662",
+        "minJrVaultNotesAmtOut": "14343980868139289",
+        "drSlippage": {
+          "subDR": {
+            "lower": "1048297325273832804",
+            "upper": "1058832976784122581"
+          },
+          "vmDR": {
+            "lower": "0",
+            "upper": "115792089237316195423570985008687907853269984665640564039457584007913129639935"
+          }
+        },
+        "healthCheck": true
+      },
+      "expected": {
+        "usdVaultNotes": "376689530480245530314",
+        "jrVaultNotes": "14416061174009336",
+        "refund": {
+          "underlyingAmt": "0",
+          "usdAmt": "159",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "0",
+        "jrShare": "576695278180484480",
+        "targetSubDR": "1053564994000000000",
+        "preSubDR": "1053059150529890991",
+        "postSubDR": "1053565151028977693"
+      },
+      "iterations": 3
+    },
+    "readings": {
+      "block": "71474736",
+      "state": [
+        "6287207900631",
+        "142399689",
+        "5753320149456225",
+        "44937622348471",
+        "426993958",
+        "1331574757317760455"
+      ],
+      "spot": "45042701425040597310300",
+      "048e1399": "73386034582",
+      "77b2ad30": "4285370826935",
+      "59356c5c": "0",
+      "20991f30": "39938985966732"
+    }
+  },
+  {
+    "request": {
+      "underlyingAmtIn": "500000",
+      "usdAmtIn": "0"
+    },
+    "response": {
+      "network": "base",
+      "block": "71474719",
+      "router": "0x97c521D21468022E205d8A57b2fcaeE33d6714d6",
+      "usdVault": "0xe356D1Ed9AD82cCc79E70F50aBCE08057e8d75F3",
+      "jrVault": "0xebEe489B84C1b3408838A87A691A4370aED139DB",
+      "strategy": "0xE0fC0566ADCD6b83149874619A1FAFdF3345144f",
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "500000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "86957",
+        "underlyingAmtIntoPerpSr": "51924",
+        "underlyingAmtIntoPerpJr": "361119"
+      },
+      "limits": {
+        "minUsdVaultNotesAmtOut": "61407539716604542652",
+        "minJrVaultNotesAmtOut": "4478827531453349",
+        "drSlippage": {
+          "subDR": {
+            "lower": "1048297752384614941",
+            "upper": "1058833408187475392"
+          },
+          "vmDR": {
+            "lower": "0",
+            "upper": "115792089237316195423570985008687907853269984665640564039457584007913129639935"
+          }
+        },
+        "healthCheck": true
+      },
+      "expected": {
+        "usdVaultNotes": "61716120318195520254",
+        "jrVaultNotes": "4501334202465678",
+        "refund": {
+          "underlyingAmt": "0",
+          "usdAmt": "447",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "0",
+        "jrShare": "721944807699939328",
+        "targetSubDR": "1053564994000000000",
+        "preSubDR": "1053059150529890991",
+        "postSubDR": "1053565580286045167"
+      },
+      "iterations": 3
+    },
+    "readings": {
+      "block": "71474719",
+      "state": [
+        "6287207900631",
+        "142399689",
+        "5753320149456225",
+        "44937622348471",
+        "426993958",
+        "1331574757317760455"
+      ],
+      "spot": "45042701425040597310300",
+      "048e1399": "73386034582",
+      "77b2ad30": "4285370826935",
+      "59356c5c": "0",
+      "20991f30": "39938985966732"
+    }
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "classification": "SYNTHETIC-LOCAL/TRANSACTION-JOURNAL",
+  "chainId": 8453,
+  "account": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+  "transactionHash": "0xf10050513bd38df655ff02ff74d4984cab226f50f289ff42b483f93668f0cffa",
+  "states": [
+    {
+      "status": "PENDING",
+      "nonce": "0"
+    },
+    {
+      "status": "CONFIRMED",
+      "confirmations": 1,
+      "blockHash": "0xda6a536f3fa59d662877e52d4725e755f592dd63aace3ce66e75985fb7f90c0c"
+    },
+    {
+      "status": "REORGED",
+      "receipt": null
+    }
+  ],
+  "safety": {
+    "rpc": "LOOPBACK_ONLY",
+    "walletPrivateKeyUsed": false,
+    "externalSignatureUsed": false,
+    "publicChainBroadcast": false,
+    "stateRestoredWithSnapshot": true
+  }
+}

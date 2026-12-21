@@ -1,0 +1,3504 @@
+{
+  "chainId": 8453,
+  "planner": "https://api.2factor.finance/2factor/base/keepers/plan/deposit",
+  "rpc": "https://mainnet.base.org",
+  "contracts": {
+    "controller": "0x682f3a053b0260dad4ebeee3924b1618b330a200",
+    "usd": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "underlying": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+    "perpSr": "0x4be28e7597a928835245a10e9161e0c44687b70b",
+    "perpJr": "0x8cd04668292dc32f519972495c179e4f02c0e8ab",
+    "pairRouter": "0x97c521d21468022e205d8a57b2fcaee33d6714d6",
+    "usdVault": "0xe356d1ed9ad82ccc79e70f50abce08057e8d75f3",
+    "jrVault": "0xebee489b84c1b3408838a87a691a4370aed139db",
+    "strategy": "0xe0fc0566adcd6b83149874619a1fafdf3345144f",
+    "feePolicy": "0x1e3dbdc2adf4d5fdd1efdfb9ff05e4154d0c00e8"
+  },
+  "pool": "0xfbb6eed8e7aa03b138556eedaf5d271a5e1e43ef",
+  "cases": [
+    {
+      "block": "71418971",
+      "input": {
+        "usd": "0",
+        "btc": "100000",
+        "bps": "7800"
+      },
+      "state": {
+        "price": "44828402437260000000000",
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117170001011401600747000",
+        "jrTvl": "379126998",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "srSupply": "6269494615810",
+        "srValue": "142417089",
+        "jrSupply": "44937622348471",
+        "jrValue": "426577327",
+        "spot": "44836994093754053655600",
+        "ratio": "2847475019000000000",
+        "vm": "1333859959228447226"
+      },
+      "quotes": {
+        "13865": "6213508",
+        "13871": "6216198",
+        "13872": "6216647"
+      },
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "100000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "13872",
+        "underlyingAmtIntoPerpSr": "8134",
+        "underlyingAmtIntoPerpJr": "77993"
+      },
+      "expected": {
+        "usdVaultNotes": "9748995005651116873",
+        "jrVaultNotes": "975908593408531",
+        "refund": {
+          "underlyingAmt": "1",
+          "usdAmt": "1382",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "4",
+        "jrShare": "780016472135178880",
+        "targetSubDR": null,
+        "preSubDR": "1051903115281711119",
+        "postSubDR": "1052035353456785194"
+      },
+      "iterations": 1,
+      "firstMint": {
+        "srInput": "8134",
+        "jrInput": "77993",
+        "postVmDr": "1000349197231857032",
+        "srRate": "0",
+        "consumedUsd": "6215265"
+      }
+    },
+    {
+      "block": "71419466",
+      "input": {
+        "usd": "0",
+        "btc": "100000",
+        "bps": "7200"
+      },
+      "state": {
+        "price": "44828402437260000000000",
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117170001011401600747000",
+        "jrTvl": "379126998",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "srSupply": "6269494615810",
+        "srValue": "142417089",
+        "jrSupply": "44937622348471",
+        "jrValue": "426577327",
+        "spot": "44779381264392260331200",
+        "ratio": "2847475019000000000",
+        "vm": "1333859959228447226"
+      },
+      "quotes": {
+        "17655": "7901766",
+        "17663": "7905348",
+        "17664": "7905796"
+      },
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "100000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "17664",
+        "underlyingAmtIntoPerpSr": "10343",
+        "underlyingAmtIntoPerpJr": "71992"
+      },
+      "expected": {
+        "usdVaultNotes": "12396709972179035666",
+        "jrVaultNotes": "900819451237665",
+        "refund": {
+          "underlyingAmt": "1",
+          "usdAmt": "2613",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "6",
+        "jrShare": "720034076849913344",
+        "targetSubDR": null,
+        "preSubDR": "1051903115281711119",
+        "postSubDR": "1052004239876985492"
+      },
+      "iterations": 1,
+      "firstMint": {
+        "srInput": "10343",
+        "jrInput": "71992",
+        "postVmDr": "1000352718497366103",
+        "srRate": "0",
+        "consumedUsd": "7903183"
+      }
+    },
+    {
+      "block": "71419463",
+      "input": {
+        "usd": "0",
+        "btc": "100000",
+        "bps": "7500"
+      },
+      "state": {
+        "price": "44828402437260000000000",
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117170001011401600747000",
+        "jrTvl": "379126998",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "srSupply": "6269494615810",
+        "srValue": "142417089",
+        "jrSupply": "44937622348471",
+        "jrValue": "426577327",
+        "spot": "44792332939887345479100",
+        "ratio": "2847475019000000000",
+        "vm": "1333859959228447226"
+      },
+      "quotes": {
+        "15761": "7056133",
+        "15768": "7059268",
+        "15769": "7059716"
+      },
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "100000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "15769",
+        "underlyingAmtIntoPerpSr": "9238",
+        "underlyingAmtIntoPerpJr": "74992"
+      },
+      "expected": {
+        "usdVaultNotes": "11072253241355295139",
+        "jrVaultNotes": "938357765914176",
+        "refund": {
+          "underlyingAmt": "1",
+          "usdAmt": "874",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "2",
+        "jrShare": "750002188992173056",
+        "targetSubDR": null,
+        "preSubDR": "1051903115281711119",
+        "postSubDR": "1052019799006573976"
+      },
+      "iterations": 1,
+      "firstMint": {
+        "srInput": "9238",
+        "jrInput": "74992",
+        "postVmDr": "1000350958145619534",
+        "srRate": "0",
+        "consumedUsd": "7058842"
+      }
+    },
+    {
+      "block": "71419464",
+      "input": {
+        "usd": "0",
+        "btc": "100000",
+        "bps": "7800"
+      },
+      "state": {
+        "price": "44828402437260000000000",
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117170001011401600747000",
+        "jrTvl": "379126998",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "srSupply": "6269494615810",
+        "srValue": "142417089",
+        "jrSupply": "44937622348471",
+        "jrValue": "426577327",
+        "spot": "44792332939887345479100",
+        "ratio": "2847475019000000000",
+        "vm": "1333859959228447226"
+      },
+      "quotes": {
+        "13870": "6209559",
+        "13876": "6212246",
+        "13877": "6212694"
+      },
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "100000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "13877",
+        "underlyingAmtIntoPerpSr": "8129",
+        "underlyingAmtIntoPerpJr": "77993"
+      },
+      "expected": {
+        "usdVaultNotes": "9743002530053305564",
+        "jrVaultNotes": "975908593408531",
+        "refund": {
+          "underlyingAmt": "1",
+          "usdAmt": "1249",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "3",
+        "jrShare": "780014195303855744",
+        "targetSubDR": null,
+        "preSubDR": "1051903115281711119",
+        "postSubDR": "1052035390389688237"
+      },
+      "iterations": 1,
+      "firstMint": {
+        "srInput": "8129",
+        "jrInput": "77993",
+        "postVmDr": "1000349197231857032",
+        "srRate": "0",
+        "consumedUsd": "6211445"
+      }
+    },
+    {
+      "block": "71419531",
+      "input": {
+        "usd": "0",
+        "btc": "1000000",
+        "bps": "7800"
+      },
+      "state": {
+        "price": "44828402437260000000000",
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117170001011401600747000",
+        "jrTvl": "379126998",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "srSupply": "6269494615810",
+        "srValue": "142417089",
+        "jrSupply": "44937622348471",
+        "jrValue": "426577327",
+        "spot": "44763577338398914121400",
+        "ratio": "2847475019000000000",
+        "vm": "1333859959228447226"
+      },
+      "quotes": {
+        "138729": "62068518",
+        "138799": "62099852",
+        "138800": "62100300"
+      },
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "1000000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "138800",
+        "underlyingAmtIntoPerpSr": "81264",
+        "underlyingAmtIntoPerpJr": "779935"
+      },
+      "expected": {
+        "usdVaultNotes": "97402333076207283821",
+        "jrVaultNotes": "9759066390713691",
+        "refund": {
+          "underlyingAmt": "1",
+          "usdAmt": "6240",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "14",
+        "jrShare": "780000708418598528",
+        "targetSubDR": null,
+        "preSubDR": "1051903115281711119",
+        "postSubDR": "1053225391731592604"
+      },
+      "iterations": 1,
+      "firstMint": {
+        "srInput": "81264",
+        "jrInput": "779935",
+        "postVmDr": "999937994166652749",
+        "srRate": "8413412379567",
+        "consumedUsd": "62094060"
+      }
+    },
+    {
+      "block": "71421702",
+      "input": {
+        "usd": "0",
+        "btc": "1750000",
+        "bps": "7600"
+      },
+      "state": {
+        "price": "44782321723820000000000",
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117169851761460435079400",
+        "jrTvl": "378996754",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "srSupply": "6251022550421",
+        "srValue": "142143594",
+        "jrSupply": "44937622348471",
+        "jrValue": "426430782",
+        "spot": "44750381132807325157300",
+        "ratio": "2847475019000000000",
+        "vm": "1333333333333333333"
+      },
+      "quotes": {
+        "264542": "118323343",
+        "264676": "118383308",
+        "264677": "118383755",
+        "264775": "118427610",
+        "264908": "118487127",
+        "264909": "118487575"
+      },
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "1750000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "264677",
+        "underlyingAmtIntoPerpSr": "155210",
+        "underlyingAmtIntoPerpJr": "1330113"
+      },
+      "expected": {
+        "usdVaultNotes": "185699590563486167592",
+        "jrVaultNotes": "16636177214438814",
+        "refund": {
+          "underlyingAmt": "0",
+          "usdAmt": "351",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "0",
+        "jrShare": "760033962980713728",
+        "targetSubDR": null,
+        "preSubDR": "1053564993540686089",
+        "postSubDR": "1055698506497714720"
+      },
+      "iterations": 3,
+      "firstMint": {
+        "srInput": "155210",
+        "jrInput": "1329880",
+        "postVmDr": "999222766554576371",
+        "srRate": "777233195423710",
+        "consumedUsd": "118383420"
+      }
+    },
+    {
+      "block": "71421673",
+      "input": {
+        "usd": "0",
+        "btc": "225000",
+        "bps": "7300"
+      },
+      "state": {
+        "price": "44782321723820000000000",
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117169851761460435079400",
+        "jrTvl": "378996754",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "srSupply": "6251022550421",
+        "srValue": "142143594",
+        "jrSupply": "44937622348471",
+        "jrValue": "426430782",
+        "spot": "44750381132807325157300",
+        "ratio": "2847475019000000000",
+        "vm": "1333333333333333333"
+      },
+      "quotes": {
+        "38298": "17129536",
+        "38317": "17138038",
+        "38318": "17138486"
+      },
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "225000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "38318",
+        "underlyingAmtIntoPerpSr": "22449",
+        "underlyingAmtIntoPerpJr": "164232"
+      },
+      "expected": {
+        "usdVaultNotes": "26876860385673716516",
+        "jrVaultNotes": "2055505859327062",
+        "refund": {
+          "underlyingAmt": "1",
+          "usdAmt": "4277",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "10",
+        "jrShare": "730007291763653248",
+        "targetSubDR": null,
+        "preSubDR": "1053564993540686089",
+        "postSubDR": "1053804325527062023"
+      },
+      "iterations": 1,
+      "firstMint": {
+        "srInput": "22449",
+        "jrInput": "164232",
+        "postVmDr": "999903754399338781",
+        "srRate": "96245350661869",
+        "consumedUsd": "17134209"
+      }
+    },
+    {
+      "block": "71421702",
+      "input": {
+        "usd": "100000000",
+        "btc": "0",
+        "bps": "8000"
+      },
+      "state": {
+        "price": "44782321723820000000000",
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117169851761460435079400",
+        "jrTvl": "378996754",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "srSupply": "6251022550421",
+        "srValue": "142143594",
+        "jrSupply": "44937622348471",
+        "jrValue": "426430782",
+        "spot": "44750381132807325157300",
+        "ratio": "2847475019000000000",
+        "vm": "1333333333333333333"
+      },
+      "quotes": {
+        "87391744": "195188",
+        "87400369": "195207"
+      },
+      "order": {
+        "usdAmtIn": "100000000",
+        "underlyingAmtIn": "0",
+        "usdAmtToSwap": "87400369",
+        "underlyingAmtToSwap": "0",
+        "underlyingAmtIntoPerpSr": "16508",
+        "underlyingAmtIntoPerpJr": "178699"
+      },
+      "expected": {
+        "usdVaultNotes": "19764037633081222707",
+        "jrVaultNotes": "2236553950288918",
+        "refund": {
+          "underlyingAmt": "0",
+          "usdAmt": "0",
+          "perpSrAmt": "31",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "0",
+        "jrShare": "800030227298623232",
+        "targetSubDR": null,
+        "preSubDR": "1053564993540686089",
+        "postSubDR": "1053884103839862760"
+      },
+      "iterations": 3,
+      "firstMint": {
+        "srInput": "16508",
+        "jrInput": "178679",
+        "postVmDr": "999895291484501788",
+        "srRate": "104708265498809",
+        "consumedUsd": "12599631"
+      }
+    },
+    {
+      "block": "71421671",
+      "input": {
+        "usd": "17300000",
+        "btc": "0",
+        "bps": "7700"
+      },
+      "state": {
+        "price": "44782321723820000000000",
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117169851761460435079400",
+        "jrTvl": "378996754",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "srSupply": "6251022550421",
+        "srValue": "142143594",
+        "jrSupply": "44937622348471",
+        "jrValue": "426430782",
+        "spot": "44750381132807325157300",
+        "ratio": "2847475019000000000",
+        "vm": "1333333333333333333"
+      },
+      "quotes": {
+        "14791636": "33037"
+      },
+      "order": {
+        "usdAmtIn": "17300000",
+        "underlyingAmtIn": "0",
+        "usdAmtToSwap": "14791636",
+        "underlyingAmtToSwap": "0",
+        "underlyingAmtIntoPerpSr": "3284",
+        "underlyingAmtIntoPerpJr": "29752"
+      },
+      "expected": {
+        "usdVaultNotes": "3931685924728222814",
+        "jrVaultNotes": "372401420726883",
+        "refund": {
+          "underlyingAmt": "1",
+          "usdAmt": "1652",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "4",
+        "jrShare": "770026304894503040",
+        "targetSubDR": null,
+        "preSubDR": "1053564993540686089",
+        "postSubDR": "1053614158516300161"
+      },
+      "iterations": 1,
+      "firstMint": {
+        "srInput": "3284",
+        "jrInput": "29752",
+        "postVmDr": "999982559011224410",
+        "srRate": "17440738779174",
+        "consumedUsd": "2506712"
+      }
+    },
+    {
+      "block": "71421702",
+      "input": {
+        "usd": "4500000",
+        "btc": "200000",
+        "bps": "7400"
+      },
+      "state": {
+        "price": "44782321723820000000000",
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117169851761460435079400",
+        "jrTvl": "378996754",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "srSupply": "6251022550421",
+        "srValue": "142143594",
+        "jrSupply": "44937622348471",
+        "jrValue": "426430782",
+        "spot": "44750381132807325157300",
+        "ratio": "2847475019000000000",
+        "vm": "1333333333333333333"
+      },
+      "quotes": {
+        "24374": "10901634",
+        "24386": "10907004",
+        "24387": "10907452"
+      },
+      "order": {
+        "usdAmtIn": "4500000",
+        "underlyingAmtIn": "200000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "24387",
+        "underlyingAmtIntoPerpSr": "20182",
+        "underlyingAmtIntoPerpJr": "155430"
+      },
+      "expected": {
+        "usdVaultNotes": "24163101766457200823",
+        "jrVaultNotes": "1945351230452358",
+        "refund": {
+          "underlyingAmt": "1",
+          "usdAmt": "3453",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "8",
+        "jrShare": "740011808265633792",
+        "targetSubDR": null,
+        "preSubDR": "1053564993540686089",
+        "postSubDR": "1053799386256983276"
+      },
+      "iterations": 1,
+      "firstMint": {
+        "srInput": "20182",
+        "jrInput": "155430",
+        "postVmDr": "999908910808014672",
+        "srRate": "91088941986015",
+        "consumedUsd": "15403999"
+      }
+    },
+    {
+      "block": "71419530",
+      "input": {
+        "usd": "5000000",
+        "btc": "0",
+        "bps": "7200"
+      },
+      "state": {
+        "price": "44828402437260000000000",
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117170001011401600747000",
+        "jrTvl": "379126998",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "srSupply": "6269494615810",
+        "srValue": "142417089",
+        "jrSupply": "44937622348471",
+        "jrValue": "426577327",
+        "spot": "44763577338398914121400",
+        "ratio": "2847475019000000000",
+        "vm": "1333859959228447226"
+      },
+      "quotes": {
+        "4117242": "9193"
+      },
+      "order": {
+        "usdAmtIn": "5000000",
+        "underlyingAmtIn": "0",
+        "usdAmtToSwap": "4117242",
+        "underlyingAmtToSwap": "0",
+        "underlyingAmtIntoPerpSr": "1154",
+        "underlyingAmtIntoPerpJr": "8038"
+      },
+      "expected": {
+        "usdVaultNotes": "1382744749711672775",
+        "jrVaultNotes": "100577657806641",
+        "refund": {
+          "underlyingAmt": "1",
+          "usdAmt": "976",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "3",
+        "jrShare": "720130527869503872",
+        "targetSubDR": null,
+        "preSubDR": "1051903115281711119",
+        "postSubDR": "1051914412679973444"
+      },
+      "iterations": 1,
+      "firstMint": {
+        "srInput": "1154",
+        "jrInput": "8038",
+        "postVmDr": "1000390251565915675",
+        "srRate": "0",
+        "consumedUsd": "881782"
+      }
+    },
+    {
+      "block": "71419530",
+      "input": {
+        "usd": "5000000",
+        "btc": "100000",
+        "bps": "7500"
+      },
+      "state": {
+        "price": "44828402437260000000000",
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117170001011401600747000",
+        "jrTvl": "379126998",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "srSupply": "6269494615810",
+        "srValue": "142417089",
+        "jrSupply": "44937622348471",
+        "jrValue": "426577327",
+        "spot": "44763577338398914121400",
+        "ratio": "2847475019000000000",
+        "vm": "1333859959228447226"
+      },
+      "quotes": {
+        "6356": "2843381",
+        "6359": "2844724",
+        "6360": "2845172"
+      },
+      "order": {
+        "usdAmtIn": "5000000",
+        "underlyingAmtIn": "100000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "6360",
+        "underlyingAmtIntoPerpSr": "10265",
+        "underlyingAmtIntoPerpJr": "83374"
+      },
+      "expected": {
+        "usdVaultNotes": "12303218455222047253",
+        "jrVaultNotes": "1043239817261222",
+        "refund": {
+          "underlyingAmt": "1",
+          "usdAmt": "1590",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "4",
+        "jrShare": "750027599706581888",
+        "targetSubDR": null,
+        "preSubDR": "1051903115281711119",
+        "postSubDR": "1052032881017901469"
+      },
+      "iterations": 1,
+      "firstMint": {
+        "srInput": "10265",
+        "jrInput": "83374",
+        "postVmDr": "1000346039854048065",
+        "srRate": "0",
+        "consumedUsd": "7843582"
+      }
+    },
+    {
+      "block": "71419506",
+      "input": {
+        "usd": "50000000",
+        "btc": "0",
+        "bps": "7500"
+      },
+      "state": {
+        "price": "44828402437260000000000",
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117170001011401600747000",
+        "jrTvl": "379126998",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "srSupply": "6269494615810",
+        "srValue": "142417089",
+        "jrSupply": "44937622348471",
+        "jrValue": "426577327",
+        "spot": "44769136722198587134000",
+        "ratio": "2847475019000000000",
+        "vm": "1333859959228447226"
+      },
+      "quotes": {
+        "42118044": "94031"
+      },
+      "order": {
+        "usdAmtIn": "50000000",
+        "underlyingAmtIn": "0",
+        "usdAmtToSwap": "42118044",
+        "underlyingAmtToSwap": "0",
+        "underlyingAmtIntoPerpSr": "10309",
+        "underlyingAmtIntoPerpJr": "83721"
+      },
+      "expected": {
+        "usdVaultNotes": "12355957183611193435",
+        "jrVaultNotes": "1047581749017597",
+        "refund": {
+          "underlyingAmt": "1",
+          "usdAmt": "4753",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "11",
+        "jrShare": "750019048238232448",
+        "targetSubDR": null,
+        "preSubDR": "1051903115281711119",
+        "postSubDR": "1052033411624408475"
+      },
+      "iterations": 1,
+      "firstMint": {
+        "srInput": "10309",
+        "jrInput": "83721",
+        "postVmDr": "1000345836249626777",
+        "srRate": "0",
+        "consumedUsd": "7877203"
+      }
+    },
+    {
+      "block": "71419506",
+      "input": {
+        "usd": "50000000",
+        "btc": "0",
+        "bps": "7800"
+      },
+      "state": {
+        "price": "44828402437260000000000",
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117170001011401600747000",
+        "jrTvl": "379126998",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "srSupply": "6269494615810",
+        "srValue": "142417089",
+        "jrSupply": "44937622348471",
+        "jrValue": "426577327",
+        "spot": "44769136722198587134000",
+        "ratio": "2847475019000000000",
+        "vm": "1333859959228447226"
+      },
+      "quotes": {
+        "43063878": "96142"
+      },
+      "order": {
+        "usdAmtIn": "50000000",
+        "underlyingAmtIn": "0",
+        "usdAmtToSwap": "43063878",
+        "underlyingAmtToSwap": "0",
+        "underlyingAmtIntoPerpSr": "9072",
+        "underlyingAmtIntoPerpJr": "87069"
+      },
+      "expected": {
+        "usdVaultNotes": "10873285256245695694",
+        "jrVaultNotes": "1089474508268327",
+        "refund": {
+          "underlyingAmt": "1",
+          "usdAmt": "4122",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "10",
+        "jrShare": "780014264317601408",
+        "targetSubDR": null,
+        "preSubDR": "1051903115281711119",
+        "postSubDR": "1052050804102346365"
+      },
+      "iterations": 1,
+      "firstMint": {
+        "srInput": "9072",
+        "jrInput": "87069",
+        "postVmDr": "1000343871806689908",
+        "srRate": "0",
+        "consumedUsd": "6932000"
+      }
+    },
+    {
+      "block": "71419506",
+      "input": {
+        "usd": "50000000",
+        "btc": "100000",
+        "bps": "7800"
+      },
+      "state": {
+        "price": "44828402437260000000000",
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117170001011401600747000",
+        "jrTvl": "379126998",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "srSupply": "6269494615810",
+        "srValue": "142417089",
+        "jrSupply": "44937622348471",
+        "jrValue": "426577327",
+        "spot": "44769136722198587134000",
+        "ratio": "2847475019000000000",
+        "vm": "1333859959228447226"
+      },
+      "quotes": {
+        "36853390": "82277"
+      },
+      "order": {
+        "usdAmtIn": "50000000",
+        "underlyingAmtIn": "100000",
+        "usdAmtToSwap": "36853390",
+        "underlyingAmtToSwap": "0",
+        "underlyingAmtIntoPerpSr": "17201",
+        "underlyingAmtIntoPerpJr": "165075"
+      },
+      "expected": {
+        "usdVaultNotes": "20616730971398026501",
+        "jrVaultNotes": "2065545767714923",
+        "refund": {
+          "underlyingAmt": "1",
+          "usdAmt": "3165",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "8",
+        "jrShare": "780001263139515520",
+        "targetSubDR": null,
+        "preSubDR": "1051903115281711119",
+        "postSubDR": "1052183094409515354"
+      },
+      "iterations": 1,
+      "firstMint": {
+        "srInput": "17201",
+        "jrInput": "165075",
+        "postVmDr": "1000298110420059463",
+        "srRate": "0",
+        "consumedUsd": "13143445"
+      }
+    },
+    {
+      "block": "71421673",
+      "input": {
+        "usd": "70700000",
+        "btc": "41657",
+        "bps": "7500"
+      },
+      "state": {
+        "price": "44782321723820000000000",
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117169851761460435079400",
+        "jrTvl": "378996754",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "srSupply": "6251022550421",
+        "srValue": "142143594",
+        "jrSupply": "44937622348471",
+        "jrValue": "426430782",
+        "spot": "44750381132807325157300",
+        "ratio": "2847475019000000000",
+        "vm": "1333333333333333333"
+      },
+      "quotes": {
+        "56619453": "126459",
+        "56626306": "126474"
+      },
+      "order": {
+        "usdAmtIn": "70700000",
+        "underlyingAmtIn": "41657",
+        "usdAmtToSwap": "56626306",
+        "underlyingAmtToSwap": "0",
+        "underlyingAmtIntoPerpSr": "18439",
+        "underlyingAmtIntoPerpJr": "149692"
+      },
+      "expected": {
+        "usdVaultNotes": "22076247844772131877",
+        "jrVaultNotes": "1873541114215526",
+        "refund": {
+          "underlyingAmt": "0",
+          "usdAmt": "0",
+          "perpSrAmt": "47",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "0",
+        "jrShare": "750023465368713728",
+        "targetSubDR": null,
+        "preSubDR": "1053564993540686089",
+        "postSubDR": "1053798131728539199"
+      },
+      "iterations": 3,
+      "firstMint": {
+        "srInput": "18439",
+        "jrInput": "149676",
+        "postVmDr": "999912281745067092",
+        "srRate": "87718004933621",
+        "consumedUsd": "14073694"
+      }
+    },
+    {
+      "block": "71426065",
+      "input": {
+        "usd": "0",
+        "btc": "2100000",
+        "bps": "7200"
+      },
+      "state": {
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117170288558811916325000",
+        "jrTvl": "379376336",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "price": "44917281806950000000000",
+        "srSupply": "6251022550421",
+        "srValue": "141716505",
+        "srVm": "0",
+        "jrSupply": "44937622348471",
+        "jrValue": "426857871",
+        "vm": "1331999278045408234",
+        "spot": "44787369622799134662300",
+        "ratio": "2847475019000000000",
+        "target": "1333333333000000000"
+      },
+      "quotes": {
+        "369874": "165572484",
+        "370062": "165656235",
+        "370063": "165656683",
+        "370983": "166068719",
+        "371172": "166153365",
+        "371173": "166153813"
+      },
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "2100000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "370063",
+        "underlyingAmtIntoPerpSr": "216993",
+        "underlyingAmtIntoPerpJr": "1512944"
+      },
+      "expected": {
+        "usdVaultNotes": "259852445336230416457",
+        "jrVaultNotes": "18864185068711339",
+        "refund": {
+          "underlyingAmt": "0",
+          "usdAmt": "118",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "0",
+        "jrShare": "720148124424406912",
+        "targetSubDR": null,
+        "preSubDR": "1057798478502100645",
+        "postSubDR": "1059924780027365200"
+      },
+      "iterations": 3,
+      "firstMint": {
+        "srInput": "216993",
+        "jrInput": "1511833",
+        "postVmDr": "998120672083969701",
+        "srRate": "2879869132224259",
+        "consumedUsd": "165656672"
+      },
+      "holdout": true
+    },
+    {
+      "block": "71426064",
+      "input": {
+        "usd": "0",
+        "btc": "335000",
+        "bps": "7500"
+      },
+      "state": {
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117170288558811916325000",
+        "jrTvl": "379376336",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "price": "44917281806950000000000",
+        "srSupply": "6251022550421",
+        "srValue": "141716505",
+        "srVm": "0",
+        "jrSupply": "44937622348471",
+        "jrValue": "426857871",
+        "vm": "1331999278045408234",
+        "spot": "44787369622799134662300",
+        "ratio": "2847475019000000000",
+        "target": "1333333333000000000"
+      },
+      "quotes": {
+        "52721": "23600226",
+        "52748": "23612318",
+        "52749": "23612766",
+        "52840": "23653523",
+        "52866": "23665167",
+        "52867": "23665615"
+      },
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "335000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "52749",
+        "underlyingAmtIntoPerpSr": "30907",
+        "underlyingAmtIntoPerpJr": "251344"
+      },
+      "expected": {
+        "usdVaultNotes": "37038593003073302545",
+        "jrVaultNotes": "3136193237256184",
+        "refund": {
+          "underlyingAmt": "0",
+          "usdAmt": "435",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "0",
+        "jrShare": "750089314522802816",
+        "targetSubDR": null,
+        "preSubDR": "1057798478502100645",
+        "postSubDR": "1058190554107241845"
+      },
+      "iterations": 3,
+      "firstMint": {
+        "srInput": "30907",
+        "jrInput": "251225",
+        "postVmDr": "998852997634718601",
+        "srRate": "2147543581475359",
+        "consumedUsd": "23612333"
+      },
+      "holdout": true
+    },
+    {
+      "block": "71426069",
+      "input": {
+        "usd": "0",
+        "btc": "410000",
+        "bps": "7700"
+      },
+      "state": {
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117170288558811916325000",
+        "jrTvl": "379376336",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "price": "44917281806950000000000",
+        "srSupply": "6251022550421",
+        "srValue": "141716505",
+        "srVm": "0",
+        "jrSupply": "44937622348471",
+        "jrValue": "426857871",
+        "vm": "1331999278045408234",
+        "spot": "44787369622799134662300",
+        "ratio": "2847475019000000000",
+        "target": "1333333333000000000"
+      },
+      "quotes": {
+        "59360": "26572307",
+        "59389": "26585296",
+        "59390": "26585744",
+        "59497": "26633666",
+        "59526": "26646654",
+        "59527": "26647102"
+      },
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "410000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "59390",
+        "underlyingAmtIntoPerpSr": "34800",
+        "underlyingAmtIntoPerpJr": "315810"
+      },
+      "expected": {
+        "usdVaultNotes": "41702237400020979617",
+        "jrVaultNotes": "3940431878537949",
+        "refund": {
+          "underlyingAmt": "0",
+          "usdAmt": "239",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "0",
+        "jrShare": "770081640102281472",
+        "targetSubDR": null,
+        "preSubDR": "1057798478502100645",
+        "postSubDR": "1058321206668999390"
+      },
+      "iterations": 3,
+      "firstMint": {
+        "srInput": "34800",
+        "jrInput": "315672",
+        "postVmDr": "998815453574724040",
+        "srRate": "2185087641469920",
+        "consumedUsd": "26585507"
+      },
+      "holdout": true
+    },
+    {
+      "block": "71426066",
+      "input": {
+        "usd": "10000000",
+        "btc": "1000000",
+        "bps": "7800"
+      },
+      "state": {
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117170288558811916325000",
+        "jrTvl": "379376336",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "price": "44917281806950000000000",
+        "srSupply": "6251022550421",
+        "srValue": "141716505",
+        "srVm": "0",
+        "jrSupply": "44937622348471",
+        "jrValue": "426857871",
+        "vm": "1331999278045408234",
+        "spot": "44787369622799134662300",
+        "ratio": "2847475019000000000",
+        "target": "1333333333000000000"
+      },
+      "quotes": {
+        "119214": "53365787",
+        "119273": "53392211",
+        "119274": "53392659",
+        "119575": "53527468",
+        "119634": "53553892",
+        "119635": "53554340"
+      },
+      "order": {
+        "usdAmtIn": "10000000",
+        "underlyingAmtIn": "1000000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "119274",
+        "underlyingAmtIntoPerpSr": "83003",
+        "underlyingAmtIntoPerpJr": "797723"
+      },
+      "expected": {
+        "usdVaultNotes": "99438735373830294764",
+        "jrVaultNotes": "9950571105679068",
+        "refund": {
+          "underlyingAmt": "0",
+          "usdAmt": "227",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "0",
+        "jrShare": "780080154269784576",
+        "targetSubDR": null,
+        "preSubDR": "1057798478502100645",
+        "postSubDR": "1059154975183337196"
+      },
+      "iterations": 3,
+      "firstMint": {
+        "srInput": "83003",
+        "jrInput": "797361",
+        "postVmDr": "998535200562581216",
+        "srRate": "2465340653612744",
+        "consumedUsd": "63392445"
+      },
+      "holdout": true
+    },
+    {
+      "block": "71426071",
+      "input": {
+        "usd": "1000000000",
+        "btc": "0",
+        "bps": "7500"
+      },
+      "state": {
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117170288558811916325000",
+        "jrTvl": "379376336",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "price": "44917281806950000000000",
+        "srSupply": "6251022550421",
+        "srValue": "141716505",
+        "srVm": "0",
+        "jrSupply": "44937622348471",
+        "jrValue": "426857871",
+        "vm": "1331999278045408234",
+        "spot": "44787369622799134662300",
+        "ratio": "2847475019000000000",
+        "target": "1333333333000000000"
+      },
+      "quotes": {
+        "842269167": "1879568",
+        "842825184": "1880809"
+      },
+      "order": {
+        "usdAmtIn": "1000000000",
+        "underlyingAmtIn": "0",
+        "usdAmtToSwap": "842825184",
+        "underlyingAmtToSwap": "0",
+        "underlyingAmtIntoPerpSr": "205902",
+        "underlyingAmtIntoPerpJr": "1674907"
+      },
+      "expected": {
+        "usdVaultNotes": "246547751808613316776",
+        "jrVaultNotes": "20881661267806123",
+        "refund": {
+          "underlyingAmt": "0",
+          "usdAmt": "114",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "0",
+        "jrShare": "750140443150820736",
+        "targetSubDR": null,
+        "preSubDR": "1057798478502100645",
+        "postSubDR": "1060408390352676459"
+      },
+      "iterations": 3,
+      "firstMint": {
+        "srInput": "205902",
+        "jrInput": "1673665",
+        "postVmDr": "998026971011350510",
+        "srRate": "2973570204843450",
+        "consumedUsd": "157174816"
+      },
+      "holdout": true
+    },
+    {
+      "block": "71426061",
+      "input": {
+        "usd": "135000000",
+        "btc": "0",
+        "bps": "7400"
+      },
+      "state": {
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117170288558811916325000",
+        "jrTvl": "379376336",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "price": "44917281806950000000000",
+        "srSupply": "6251022550421",
+        "srValue": "141716505",
+        "srVm": "0",
+        "jrSupply": "44937622348471",
+        "jrValue": "426857871",
+        "vm": "1331999278045408234",
+        "spot": "44787369622799134662300",
+        "ratio": "2847475019000000000",
+        "target": "1333333333000000000"
+      },
+      "quotes": {
+        "112854607": "251851",
+        "112913735": "251983"
+      },
+      "order": {
+        "usdAmtIn": "135000000",
+        "underlyingAmtIn": "0",
+        "usdAmtToSwap": "112913735",
+        "underlyingAmtToSwap": "0",
+        "underlyingAmtIntoPerpSr": "28909",
+        "underlyingAmtIntoPerpJr": "223074"
+      },
+      "expected": {
+        "usdVaultNotes": "34644870729769833379",
+        "jrVaultNotes": "2783494808688057",
+        "refund": {
+          "underlyingAmt": "0",
+          "usdAmt": "1",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "0",
+        "jrShare": "740121366916073472",
+        "targetSubDR": null,
+        "preSubDR": "1057798478502100645",
+        "postSubDR": "1058135428306873032"
+      },
+      "iterations": 3,
+      "firstMint": {
+        "srInput": "28909",
+        "jrInput": "222941",
+        "postVmDr": "998869478258483541",
+        "srRate": "2131062957710419",
+        "consumedUsd": "22086265"
+      },
+      "holdout": true
+    },
+    {
+      "block": "71426068",
+      "input": {
+        "usd": "200000000",
+        "btc": "0",
+        "bps": "7600"
+      },
+      "state": {
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117170288558811916325000",
+        "jrTvl": "379376336",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "price": "44917281806950000000000",
+        "srSupply": "6251022550421",
+        "srValue": "141716505",
+        "srVm": "0",
+        "jrSupply": "44937622348471",
+        "jrValue": "426857871",
+        "vm": "1331999278045408234",
+        "spot": "44787369622799134662300",
+        "ratio": "2847475019000000000",
+        "target": "1333333333000000000"
+      },
+      "quotes": {
+        "169715707": "378743",
+        "169798362": "378928"
+      },
+      "order": {
+        "usdAmtIn": "200000000",
+        "underlyingAmtIn": "0",
+        "usdAmtToSwap": "169798362",
+        "underlyingAmtToSwap": "0",
+        "underlyingAmtIntoPerpSr": "39534",
+        "underlyingAmtIntoPerpJr": "339394"
+      },
+      "expected": {
+        "usdVaultNotes": "47374979775857673717",
+        "jrVaultNotes": "4234636416070162",
+        "refund": {
+          "underlyingAmt": "0",
+          "usdAmt": "3",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "0",
+        "jrShare": "760103947035090048",
+        "targetSubDR": null,
+        "preSubDR": "1057798478502100645",
+        "postSubDR": "1058344290927231122"
+      },
+      "iterations": 3,
+      "firstMint": {
+        "srInput": "39534",
+        "jrInput": "339208",
+        "postVmDr": "998801745333729908",
+        "srRate": "2198795882464052",
+        "consumedUsd": "30201638"
+      },
+      "holdout": true
+    },
+    {
+      "block": "71426062",
+      "input": {
+        "usd": "33000000",
+        "btc": "100000",
+        "bps": "7600"
+      },
+      "state": {
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117170288558811916325000",
+        "jrTvl": "379376336",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "price": "44917281806950000000000",
+        "srSupply": "6251022550421",
+        "srValue": "141716505",
+        "srVm": "0",
+        "jrSupply": "44937622348471",
+        "jrValue": "426857871",
+        "vm": "1331999278045408234",
+        "spot": "44787369622799134662300",
+        "ratio": "2847475019000000000",
+        "target": "1333333333000000000"
+      },
+      "quotes": {
+        "21221343": "47358",
+        "21248404": "47419"
+      },
+      "order": {
+        "usdAmtIn": "33000000",
+        "underlyingAmtIn": "100000",
+        "usdAmtToSwap": "21248404",
+        "underlyingAmtToSwap": "0",
+        "underlyingAmtIntoPerpSr": "15381",
+        "underlyingAmtIntoPerpJr": "132038"
+      },
+      "expected": {
+        "usdVaultNotes": "18433819373574784364",
+        "jrVaultNotes": "1647644414773707",
+        "refund": {
+          "underlyingAmt": "0",
+          "usdAmt": "0",
+          "perpSrAmt": "10",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "0",
+        "jrShare": "760095953854867840",
+        "targetSubDR": null,
+        "preSubDR": "1057798478502100645",
+        "postSubDR": "1058010852776683672"
+      },
+      "iterations": 3,
+      "firstMint": {
+        "srInput": "15381",
+        "jrInput": "131976",
+        "postVmDr": "998922496877618827",
+        "srRate": "2078044338575133",
+        "consumedUsd": "11751596"
+      },
+      "holdout": true
+    },
+    {
+      "block": "71435397",
+      "input": {
+        "usd": "0",
+        "btc": "100000",
+        "bps": "7500"
+      },
+      "state": {
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117170043331293070960000",
+        "jrTvl": "379163307",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "price": "44841439628000000000000",
+        "srSupply": "6251022550421",
+        "srValue": "141956196",
+        "srVm": "0",
+        "jrSupply": "44937622348471",
+        "jrValue": "426618180",
+        "vm": "1332747648025688919",
+        "spot": "44821138053636756200100",
+        "ratio": "2847475019000000000",
+        "target": "1333333333000000000"
+      },
+      "quotes": {
+        "15743": "7052603",
+        "15750": "7055740",
+        "15751": "7056189",
+        "15759": "7059774",
+        "15766": "7062912",
+        "15767": "7063360"
+      },
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "100000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "15751",
+        "underlyingAmtIntoPerpSr": "9240",
+        "underlyingAmtIntoPerpJr": "75009"
+      },
+      "expected": {
+        "usdVaultNotes": "11067880268604801480",
+        "jrVaultNotes": "937614952807815",
+        "refund": {
+          "underlyingAmt": "0",
+          "usdAmt": "280",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "0",
+        "jrShare": "750045714973509632",
+        "targetSubDR": null,
+        "preSubDR": "1055419424491667968",
+        "postSubDR": "1055536285401750298"
+      },
+      "iterations": 3,
+      "firstMint": {
+        "srInput": "9240",
+        "jrInput": "74992",
+        "postVmDr": "999516875574989881",
+        "srRate": "922388155853246",
+        "consumedUsd": "7055909"
+      },
+      "holdout": false,
+      "series": "boundary"
+    },
+    {
+      "block": "71435392",
+      "input": {
+        "usd": "0",
+        "btc": "25000",
+        "bps": "7500"
+      },
+      "state": {
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117170043331293070960000",
+        "jrTvl": "379163307",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "price": "44841439628000000000000",
+        "srSupply": "6251022550421",
+        "srValue": "141956196",
+        "srVm": "0",
+        "jrSupply": "44937622348471",
+        "jrValue": "426618180",
+        "vm": "1332747648025688919",
+        "spot": "44821138053636756200100",
+        "ratio": "2847475019000000000",
+        "target": "1333333333000000000"
+      },
+      "quotes": {
+        "3940": "1765056",
+        "3941": "1765504",
+        "3942": "1765952"
+      },
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "25000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "3942",
+        "underlyingAmtIntoPerpSr": "2309",
+        "underlyingAmtIntoPerpJr": "18748"
+      },
+      "expected": {
+        "usdVaultNotes": "2765496051317078891",
+        "jrVaultNotes": "234358331176149",
+        "refund": {
+          "underlyingAmt": "1",
+          "usdAmt": "2681",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "6",
+        "jrShare": "750084394949614976",
+        "targetSubDR": null,
+        "preSubDR": "1055419424491667968",
+        "postSubDR": "1055448638066309485"
+      },
+      "iterations": 1,
+      "firstMint": {
+        "srInput": "2309",
+        "jrInput": "18748",
+        "postVmDr": "999549769650064633",
+        "srRate": "889494080778494",
+        "consumedUsd": "1763271"
+      },
+      "holdout": false,
+      "series": "boundary"
+    },
+    {
+      "block": "71435392",
+      "input": {
+        "usd": "0",
+        "btc": "40000",
+        "bps": "7500"
+      },
+      "state": {
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117170043331293070960000",
+        "jrTvl": "379163307",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "price": "44841439628000000000000",
+        "srSupply": "6251022550421",
+        "srValue": "141956196",
+        "srVm": "0",
+        "jrSupply": "44937622348471",
+        "jrValue": "426618180",
+        "vm": "1332747648025688919",
+        "spot": "44821138053636756200100",
+        "ratio": "2847475019000000000",
+        "target": "1333333333000000000"
+      },
+      "quotes": {
+        "6304": "2823731",
+        "6307": "2825075",
+        "6308": "2825524"
+      },
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "40000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "6308",
+        "underlyingAmtIntoPerpSr": "3695",
+        "underlyingAmtIntoPerpJr": "29996"
+      },
+      "expected": {
+        "usdVaultNotes": "4425849712059221130",
+        "jrVaultNotes": "374960860513507",
+        "refund": {
+          "underlyingAmt": "1",
+          "usdAmt": "3850",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "9",
+        "jrShare": "750048951631572096",
+        "targetSubDR": null,
+        "preSubDR": "1055419424491667968",
+        "postSubDR": "1055466159314876485"
+      },
+      "iterations": 1,
+      "firstMint": {
+        "srInput": "3695",
+        "jrInput": "29996",
+        "postVmDr": "999543190609147991",
+        "srRate": "896073121695136",
+        "consumedUsd": "2821674"
+      },
+      "holdout": false,
+      "series": "boundary"
+    },
+    {
+      "block": "71435395",
+      "input": {
+        "usd": "0",
+        "btc": "50000",
+        "bps": "7500"
+      },
+      "state": {
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117170043331293070960000",
+        "jrTvl": "379163307",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "price": "44841439628000000000000",
+        "srSupply": "6251022550421",
+        "srValue": "141956196",
+        "srVm": "0",
+        "jrSupply": "44937622348471",
+        "jrValue": "426618180",
+        "vm": "1332747648025688919",
+        "spot": "44821138053636756200100",
+        "ratio": "2847475019000000000",
+        "target": "1333333333000000000"
+      },
+      "quotes": {
+        "7870": "3525630",
+        "7873": "3526974",
+        "7874": "3527422",
+        "7880": "3530112",
+        "7883": "3531456",
+        "7884": "3531904"
+      },
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "50000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "7874",
+        "underlyingAmtIntoPerpSr": "4619",
+        "underlyingAmtIntoPerpJr": "37497"
+      },
+      "expected": {
+        "usdVaultNotes": "5532596472275414140",
+        "jrVaultNotes": "468724018242908",
+        "refund": {
+          "underlyingAmt": "10",
+          "usdAmt": "154",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "10",
+        "jrShare": "750048804142440704",
+        "targetSubDR": null,
+        "preSubDR": "1055419424491667968",
+        "postSubDR": "1055477845729476007"
+      },
+      "iterations": 2,
+      "firstMint": {
+        "srInput": "4619",
+        "jrInput": "37496",
+        "postVmDr": "999538803994757415",
+        "srRate": "900459736085712",
+        "consumedUsd": "3527268"
+      },
+      "holdout": false,
+      "series": "boundary"
+    },
+    {
+      "block": "71435395",
+      "input": {
+        "usd": "0",
+        "btc": "65000",
+        "bps": "7500"
+      },
+      "state": {
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117170043331293070960000",
+        "jrTvl": "379163307",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "price": "44841439628000000000000",
+        "srSupply": "6251022550421",
+        "srValue": "141956196",
+        "srVm": "0",
+        "jrSupply": "44937622348471",
+        "jrValue": "426618180",
+        "vm": "1332747648025688919",
+        "spot": "44821138053636756200100",
+        "ratio": "2847475019000000000",
+        "target": "1333333333000000000"
+      },
+      "quotes": {
+        "10231": "4582960",
+        "10236": "4585201",
+        "10237": "4585649",
+        "10238": "4586097",
+        "10244": "4588786",
+        "10249": "4591028",
+        "10250": "4591476"
+      },
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "65000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "10237",
+        "underlyingAmtIntoPerpSr": "6005",
+        "underlyingAmtIntoPerpJr": "48758"
+      },
+      "expected": {
+        "usdVaultNotes": "7192926406009774239",
+        "jrVaultNotes": "609485959418602",
+        "refund": {
+          "underlyingAmt": "0",
+          "usdAmt": "2",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "0",
+        "jrShare": "750085197516418688",
+        "targetSubDR": null,
+        "preSubDR": "1055419424491667968",
+        "postSubDR": "1055495398567384173"
+      },
+      "iterations": 3,
+      "firstMint": {
+        "srInput": "6005",
+        "jrInput": "48744",
+        "postVmDr": "999532225532009682",
+        "srRate": "907038198833445",
+        "consumedUsd": "4585648"
+      },
+      "holdout": false,
+      "series": "boundary"
+    },
+    {
+      "block": "71435397",
+      "input": {
+        "usd": "20000000",
+        "btc": "0",
+        "bps": "7500"
+      },
+      "state": {
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117170043331293070960000",
+        "jrTvl": "379163307",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "price": "44841439628000000000000",
+        "srSupply": "6251022550421",
+        "srValue": "141956196",
+        "srVm": "0",
+        "jrSupply": "44937622348471",
+        "jrValue": "426618180",
+        "vm": "1332747648025688919",
+        "spot": "44821138053636756200100",
+        "ratio": "2847475019000000000",
+        "target": "1333333333000000000"
+      },
+      "quotes": {
+        "16848285": "37571",
+        "16853019": "37581"
+      },
+      "order": {
+        "usdAmtIn": "20000000",
+        "underlyingAmtIn": "0",
+        "usdAmtToSwap": "16853019",
+        "underlyingAmtToSwap": "0",
+        "underlyingAmtIntoPerpSr": "4121",
+        "underlyingAmtIntoPerpJr": "33450"
+      },
+      "expected": {
+        "usdVaultNotes": "4936308141112246981",
+        "jrVaultNotes": "418136265610355",
+        "refund": {
+          "underlyingAmt": "10",
+          "usdAmt": "0",
+          "perpSrAmt": "37",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "10",
+        "jrShare": "750025038212110720",
+        "targetSubDR": null,
+        "preSubDR": "1055419424491667968",
+        "postSubDR": "1055471536704334050"
+      },
+      "iterations": 2,
+      "firstMint": {
+        "srInput": "4121",
+        "jrInput": "33449",
+        "postVmDr": "999541170992725699",
+        "srRate": "898092738117428",
+        "consumedUsd": "3146981"
+      },
+      "holdout": false,
+      "series": "boundary"
+    },
+    {
+      "block": "71436168",
+      "input": {
+        "usd": "0",
+        "btc": "34560",
+        "bps": "7200"
+      },
+      "state": {
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117170043331293070960000",
+        "jrTvl": "379163307",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "price": "44841439628000000000000",
+        "srSupply": "6251022550421",
+        "srValue": "141956196",
+        "srVm": "0",
+        "jrSupply": "44937622348471",
+        "jrValue": "426618180",
+        "vm": "1332747648025688919",
+        "spot": "44790204647084889803700",
+        "ratio": "2847475019000000000",
+        "target": "1333333333000000000"
+      },
+      "quotes": {
+        "6102": "2731306",
+        "6105": "2732649",
+        "6106": "2733097"
+      },
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "34560",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "6106",
+        "underlyingAmtIntoPerpSr": "3574",
+        "underlyingAmtIntoPerpJr": "24879"
+      },
+      "expected": {
+        "usdVaultNotes": "4280866679296530440",
+        "jrVaultNotes": "310997439520041",
+        "refund": {
+          "underlyingAmt": "1",
+          "usdAmt": "3816",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "9",
+        "jrShare": "720046707729331840",
+        "targetSubDR": null,
+        "preSubDR": "1055419424491667968",
+        "postSubDR": "1055454400213791917"
+      },
+      "iterations": 1,
+      "firstMint": {
+        "srInput": "3574",
+        "jrInput": "24879",
+        "postVmDr": "999546183538432674",
+        "srRate": "893080192410453",
+        "consumedUsd": "2729281"
+      },
+      "holdout": true,
+      "series": "blind"
+    },
+    {
+      "block": "71436168",
+      "input": {
+        "usd": "0",
+        "btc": "48500",
+        "bps": "7500"
+      },
+      "state": {
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117170043331293070960000",
+        "jrTvl": "379163307",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "price": "44841439628000000000000",
+        "srSupply": "6251022550421",
+        "srValue": "141956196",
+        "srVm": "0",
+        "jrSupply": "44937622348471",
+        "jrValue": "426618180",
+        "vm": "1332747648025688919",
+        "spot": "44790204647084889803700",
+        "ratio": "2847475019000000000",
+        "target": "1333333333000000000"
+      },
+      "quotes": {
+        "7645": "3422418",
+        "7648": "3423762",
+        "7649": "3424210",
+        "7650": "3424658"
+      },
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "48500",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "7650",
+        "underlyingAmtIntoPerpSr": "4479",
+        "underlyingAmtIntoPerpJr": "36370"
+      },
+      "expected": {
+        "usdVaultNotes": "5364840580200606987",
+        "jrVaultNotes": "454636471924950",
+        "refund": {
+          "underlyingAmt": "1",
+          "usdAmt": "4298",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "10",
+        "jrShare": "750016276807237760",
+        "targetSubDR": null,
+        "preSubDR": "1055419424491667968",
+        "postSubDR": "1055476098609360961"
+      },
+      "iterations": 1,
+      "firstMint": {
+        "srInput": "4479",
+        "jrInput": "36370",
+        "postVmDr": "999539462561959118",
+        "srRate": "899801168884009",
+        "consumedUsd": "3420360"
+      },
+      "holdout": true,
+      "series": "blind"
+    },
+    {
+      "block": "71436170",
+      "input": {
+        "usd": "0",
+        "btc": "56000",
+        "bps": "7700"
+      },
+      "state": {
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117170043331293070960000",
+        "jrTvl": "379163307",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "price": "44841439628000000000000",
+        "srSupply": "6251022550421",
+        "srValue": "141956196",
+        "srVm": "0",
+        "jrSupply": "44937622348471",
+        "jrValue": "426618180",
+        "vm": "1332747648025688919",
+        "spot": "44790204647084889803700",
+        "ratio": "2847475019000000000",
+        "target": "1333333333000000000"
+      },
+      "quotes": {
+        "8111": "3630693",
+        "8115": "3632484",
+        "8116": "3632932",
+        "8122": "3635620",
+        "8126": "3637411",
+        "8127": "3637859"
+      },
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "56000",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "8116",
+        "underlyingAmtIntoPerpSr": "4757",
+        "underlyingAmtIntoPerpJr": "43127"
+      },
+      "expected": {
+        "usdVaultNotes": "5697946219570993441",
+        "jrVaultNotes": "539098970752737",
+        "refund": {
+          "underlyingAmt": "0",
+          "usdAmt": "293",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "0",
+        "jrShare": "770101900986603520",
+        "targetSubDR": null,
+        "preSubDR": "1055419424491667968",
+        "postSubDR": "1055490747406473301"
+      },
+      "iterations": 3,
+      "firstMint": {
+        "srInput": "4757",
+        "jrInput": "43115",
+        "postVmDr": "999535517644307949",
+        "srRate": "903746086535178",
+        "consumedUsd": "3632639"
+      },
+      "holdout": true,
+      "series": "blind"
+    },
+    {
+      "block": "71436170",
+      "input": {
+        "usd": "0",
+        "btc": "62500",
+        "bps": "7300"
+      },
+      "state": {
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117170043331293070960000",
+        "jrTvl": "379163307",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "price": "44841439628000000000000",
+        "srSupply": "6251022550421",
+        "srValue": "141956196",
+        "srVm": "0",
+        "jrSupply": "44937622348471",
+        "jrValue": "426618180",
+        "vm": "1332747648025688919",
+        "spot": "44790204647084889803700",
+        "ratio": "2847475019000000000",
+        "target": "1333333333000000000"
+      },
+      "quotes": {
+        "10629": "4758062",
+        "10634": "4760301",
+        "10635": "4760749",
+        "10640": "4762989",
+        "10645": "4765228",
+        "10646": "4765676"
+      },
+      "order": {
+        "usdAmtIn": "0",
+        "underlyingAmtIn": "62500",
+        "usdAmtToSwap": "0",
+        "underlyingAmtToSwap": "10635",
+        "underlyingAmtIntoPerpSr": "6234",
+        "underlyingAmtIntoPerpJr": "45631"
+      },
+      "expected": {
+        "usdVaultNotes": "7467338046560722711",
+        "jrVaultNotes": "570398800678232",
+        "refund": {
+          "underlyingAmt": "0",
+          "usdAmt": "220",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "0",
+        "jrShare": "730059362807917440",
+        "targetSubDR": null,
+        "preSubDR": "1055419424491667968",
+        "postSubDR": "1055485960335326068"
+      },
+      "iterations": 3,
+      "firstMint": {
+        "srInput": "6234",
+        "jrInput": "45619",
+        "postVmDr": "999534053172897026",
+        "srRate": "905210557946101",
+        "consumedUsd": "4760529"
+      },
+      "holdout": true,
+      "series": "blind"
+    },
+    {
+      "block": "71436172",
+      "input": {
+        "usd": "24000000",
+        "btc": "0",
+        "bps": "7600"
+      },
+      "state": {
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117170043331293070960000",
+        "jrTvl": "379163307",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "price": "44841439628000000000000",
+        "srSupply": "6251022550421",
+        "srValue": "141956196",
+        "srVm": "0",
+        "jrSupply": "44937622348471",
+        "jrValue": "426618180",
+        "vm": "1332747648025688919",
+        "spot": "44790204647084889803700",
+        "ratio": "2847475019000000000",
+        "target": "1333333333000000000"
+      },
+      "quotes": {
+        "20368242": "45451",
+        "20374229": "45465"
+      },
+      "order": {
+        "usdAmtIn": "24000000",
+        "underlyingAmtIn": "0",
+        "usdAmtToSwap": "20374229",
+        "underlyingAmtToSwap": "0",
+        "underlyingAmtIntoPerpSr": "4748",
+        "underlyingAmtIntoPerpJr": "40717"
+      },
+      "expected": {
+        "usdVaultNotes": "5687166516392694516",
+        "jrVaultNotes": "508974047920578",
+        "refund": {
+          "underlyingAmt": "0",
+          "usdAmt": "0",
+          "perpSrAmt": "41",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "0",
+        "jrShare": "760108941064581632",
+        "targetSubDR": null,
+        "preSubDR": "1055419424491667968",
+        "postSubDR": "1055484852373389992"
+      },
+      "iterations": 3,
+      "firstMint": {
+        "srInput": "4748",
+        "jrInput": "40702",
+        "postVmDr": "999536928910377932",
+        "srRate": "902334820465195",
+        "consumedUsd": "3625771"
+      },
+      "holdout": true,
+      "series": "blind"
+    },
+    {
+      "block": "71436172",
+      "input": {
+        "usd": "6500000",
+        "btc": "30100",
+        "bps": "7200"
+      },
+      "state": {
+        "cash": "73754883445",
+        "sr": "4249185476725",
+        "idle": "0",
+        "jr": "39938985966732",
+        "usdTvl": "117170043331293070960000",
+        "jrTvl": "379163307",
+        "usdNotes": "115837272081471517865352",
+        "jrNotes": "4743929529114137497",
+        "price": "44841439628000000000000",
+        "srSupply": "6251022550421",
+        "srValue": "141956196",
+        "srVm": "0",
+        "jrSupply": "44937622348471",
+        "jrValue": "426618180",
+        "vm": "1332747648025688919",
+        "spot": "44790204647084889803700",
+        "ratio": "2847475019000000000",
+        "target": "1333333333000000000"
+      },
+      "quotes": {
+        "2972327": "6632"
+      },
+      "order": {
+        "usdAmtIn": "6500000",
+        "underlyingAmtIn": "30100",
+        "usdAmtToSwap": "2972327",
+        "underlyingAmtToSwap": "0",
+        "underlyingAmtIntoPerpSr": "4614",
+        "underlyingAmtIntoPerpJr": "32117"
+      },
+      "expected": {
+        "usdVaultNotes": "5526616206526355593",
+        "jrVaultNotes": "401473629961045",
+        "refund": {
+          "underlyingAmt": "1",
+          "usdAmt": "4212",
+          "perpSrAmt": "0",
+          "perpJrAmt": "0"
+        },
+        "refundValue": "10",
+        "jrShare": "720036964850436352",
+        "targetSubDR": null,
+        "preSubDR": "1055419424491667968",
+        "postSubDR": "1055464573645211899"
+      },
+      "iterations": 1,
+      "firstMint": {
+        "srInput": "4614",
+        "jrInput": "32117",
+        "postVmDr": "999541950058958279",
+        "srRate": "897313671884848",
+        "consumedUsd": "3523461"
+      },
+      "holdout": true,
+      "series": "blind"
+    }
+  ],
+  "receipts": [
+    {
+      "receipt": {
+        "from": "0xd7daaa0648d72afd2470e5b68b3cf1c9fd88c92b",
+        "to": "0x97c521d21468022e205d8a57b2fcaee33d6714d6",
+        "status": "0x1",
+        "transactionHash": "0xb9a6c480839f914adaadc8c879abb0198fad386a7ef54768cecfc8ca9c21925c",
+        "blockHash": "0x39242ac8a47f11c8f129fe58e10eaf9471fb182aeb944c9e8e97b2f7cbfe1f06",
+        "blockNumber": "0x31f6f8d",
+        "gasUsed": "0x13317a",
+        "effectiveGasPrice": "0x5ba66c",
+        "l1Fee": "0x153a02d0b",
+        "logs": [
+          {
+            "address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x000000000000000000000000d7daaa0648d72afd2470e5b68b3cf1c9fd88c92b",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000000000000186a0"
+          },
+          {
+            "address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x000000000000000000000000e0fc0566adcd6b83149874619a1fafdf3345144f"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000000000000000003"
+          },
+          {
+            "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x000000000000000000000000fbb6eed8e7aa03b138556eedaf5d271a5e1e43ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000000000000000671"
+          },
+          {
+            "address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x000000000000000000000000e0fc0566adcd6b83149874619a1fafdf3345144f",
+              "0x000000000000000000000000fbb6eed8e7aa03b138556eedaf5d271a5e1e43ef"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000000000000000003"
+          },
+          {
+            "address": "0xfbb6eed8e7aa03b138556eedaf5d271a5e1e43ef",
+            "topics": [
+              "0xc42079f94a6350d7e6235f29174924f928cc2ac818eb64fed8004e115fbcca67",
+              "0x000000000000000000000000e0fc0566adcd6b83149874619a1fafdf3345144f",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6"
+            ],
+            "data": "0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff98f0000000000000000000000000000000000000000000000000000000000000003000000000000000000000000000000000000000008ea1554ed86209e3297385d0000000000000000000000000000000000000000000000000000028ca7c0a22afffffffffffffffffffffffffffffffffffffffffffffffffffffffffffef9ae"
+          },
+          {
+            "address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x0000000000000000000000004be28e7597a928835245a10e9161e0c44687b70b"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000000000000001387"
+          },
+          {
+            "address": "0x4be28e7597a928835245a10e9161e0c44687b70b",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "0x000000000000000000000000682f3a053b0260dad4ebeee3924b1618b330a200"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000000000187cf99e"
+          },
+          {
+            "address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x0000000000000000000000008cd04668292dc32f519972495c179e4f02c0e8ab"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000000000000017316"
+          },
+          {
+            "address": "0x8cd04668292dc32f519972495c179e4f02c0e8ab",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "0x000000000000000000000000682f3a053b0260dad4ebeee3924b1618b330a200"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000000001df9d0a8a"
+          },
+          {
+            "address": "0x4be28e7597a928835245a10e9161e0c44687b70b",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x000000000000000000000000682f3a053b0260dad4ebeee3924b1618b330a200",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000000000187267f9"
+          },
+          {
+            "address": "0x682f3a053b0260dad4ebeee3924b1618b330a200",
+            "topics": [
+              "0x9e03bc7cc34768c06442831b31f8f3b829f42a93c54a2c0777d51287ac154ca5",
+              "0x0000000000000000000000004be28e7597a928835245a10e9161e0c44687b70b"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000000000000a91a50000000000000000000000000000000000000000000000000000000000000000"
+          },
+          {
+            "address": "0x8cd04668292dc32f519972495c179e4f02c0e8ab",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x000000000000000000000000682f3a053b0260dad4ebeee3924b1618b330a200",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000000001df9d0a8a"
+          },
+          {
+            "address": "0x682f3a053b0260dad4ebeee3924b1618b330a200",
+            "topics": [
+              "0x9e03bc7cc34768c06442831b31f8f3b829f42a93c54a2c0777d51287ac154ca5",
+              "0x0000000000000000000000008cd04668292dc32f519972495c179e4f02c0e8ab"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+          },
+          {
+            "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x000000000000000000000000e356d1ed9ad82ccc79e70f50abce08057e8d75f3"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000000000000000587"
+          },
+          {
+            "address": "0x4be28e7597a928835245a10e9161e0c44687b70b",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x000000000000000000000000e356d1ed9ad82ccc79e70f50abce08057e8d75f3"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000000000187267f9"
+          },
+          {
+            "address": "0xe356d1ed9ad82ccc79e70f50abce08057e8d75f3",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000003911257170751040"
+          },
+          {
+            "address": "0x8cd04668292dc32f519972495c179e4f02c0e8ab",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x000000000000000000000000ebee489b84c1b3408838a87a691a4370aed139db"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000000001df9d0a8a"
+          },
+          {
+            "address": "0xebee489b84c1b3408838a87a691a4370aed139db",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6"
+            ],
+            "data": "0x000000000000000000000000000000000000000000000000000365a5d85884a2"
+          },
+          {
+            "address": "0xe356d1ed9ad82ccc79e70f50abce08057e8d75f3",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x000000000000000000000000d7daaa0648d72afd2470e5b68b3cf1c9fd88c92b"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000003911257170751040"
+          },
+          {
+            "address": "0xebee489b84c1b3408838a87a691a4370aed139db",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x000000000000000000000000d7daaa0648d72afd2470e5b68b3cf1c9fd88c92b"
+            ],
+            "data": "0x000000000000000000000000000000000000000000000000000365a5d85884a2"
+          },
+          {
+            "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x000000000000000000000000d7daaa0648d72afd2470e5b68b3cf1c9fd88c92b"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000000000000000ea"
+          }
+        ]
+      },
+      "markBlock": 52391820,
+      "reserve": {
+        "price": "82482966550640000000000",
+        "cash": "6201132",
+        "sr": "1796868097620",
+        "idle": "0",
+        "jr": "5970743559145",
+        "usdTvl": "18039995671715991917600",
+        "jrTvl": "70490670",
+        "usdNotes": "18021011556023908424465",
+        "jrNotes": "709513105482138198",
+        "srSupply": "1933401641558",
+        "srValue": "23524952",
+        "jrSupply": "5970743559145",
+        "jrValue": "70490670"
+      },
+      "orderWords": [
+        "0",
+        "100000",
+        "0",
+        "3",
+        "4999",
+        "94998"
+      ]
+    },
+    {
+      "receipt": {
+        "from": "0xd7daaa0648d72afd2470e5b68b3cf1c9fd88c92b",
+        "to": "0x97c521d21468022e205d8a57b2fcaee33d6714d6",
+        "status": "0x1",
+        "transactionHash": "0x9332e8818524e3e791f77877df8e1bfca3017483af3aaeaf017ca12c641456f7",
+        "blockHash": "0x4bbf065bce620506ad0bbb683ed99f330bba63f377c632f074f81a88abb31cea",
+        "blockNumber": "0x327f83a",
+        "gasUsed": "0x15824d",
+        "effectiveGasPrice": "0x5dd770",
+        "l1Fee": "0x1281b473f",
+        "logs": [
+          {
+            "address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x000000000000000000000000d7daaa0648d72afd2470e5b68b3cf1c9fd88c92b",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6"
+            ],
+            "data": "0x000000000000000000000000000000000000000000000000000000000000ea60"
+          },
+          {
+            "address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x000000000000000000000000e0fc0566adcd6b83149874619a1fafdf3345144f"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000000000000000006"
+          },
+          {
+            "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x000000000000000000000000fbb6eed8e7aa03b138556eedaf5d271a5e1e43ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000000000000000fdc"
+          },
+          {
+            "address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x000000000000000000000000e0fc0566adcd6b83149874619a1fafdf3345144f",
+              "0x000000000000000000000000fbb6eed8e7aa03b138556eedaf5d271a5e1e43ef"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000000000000000006"
+          },
+          {
+            "address": "0xfbb6eed8e7aa03b138556eedaf5d271a5e1e43ef",
+            "topics": [
+              "0xc42079f94a6350d7e6235f29174924f928cc2ac818eb64fed8004e115fbcca67",
+              "0x000000000000000000000000e0fc0566adcd6b83149874619a1fafdf3345144f",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6"
+            ],
+            "data": "0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0240000000000000000000000000000000000000000000000000000000000000006000000000000000000000000000000000000000008fbd59af29ec58e3999fc0c00000000000000000000000000000000000000000000000000000257377a80eafffffffffffffffffffffffffffffffffffffffffffffffffffffffffffefa49"
+          },
+          {
+            "address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x0000000000000000000000004be28e7597a928835245a10e9161e0c44687b70b"
+            ],
+            "data": "0x000000000000000000000000000000000000000000000000000000000000338a"
+          },
+          {
+            "address": "0x4be28e7597a928835245a10e9161e0c44687b70b",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "0x000000000000000000000000682f3a053b0260dad4ebeee3924b1618b330a200"
+            ],
+            "data": "0x000000000000000000000000000000000000000000000000000000003f6ebeef"
+          },
+          {
+            "address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x0000000000000000000000008cd04668292dc32f519972495c179e4f02c0e8ab"
+            ],
+            "data": "0x000000000000000000000000000000000000000000000000000000000000b6cf"
+          },
+          {
+            "address": "0x8cd04668292dc32f519972495c179e4f02c0e8ab",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "0x000000000000000000000000682f3a053b0260dad4ebeee3924b1618b330a200"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000000000eded618c"
+          },
+          {
+            "address": "0x4be28e7597a928835245a10e9161e0c44687b70b",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x000000000000000000000000682f3a053b0260dad4ebeee3924b1618b330a200",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6"
+            ],
+            "data": "0x000000000000000000000000000000000000000000000000000000003f6ebeef"
+          },
+          {
+            "address": "0x682f3a053b0260dad4ebeee3924b1618b330a200",
+            "topics": [
+              "0x9e03bc7cc34768c06442831b31f8f3b829f42a93c54a2c0777d51287ac154ca5",
+              "0x0000000000000000000000004be28e7597a928835245a10e9161e0c44687b70b"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+          },
+          {
+            "address": "0x8cd04668292dc32f519972495c179e4f02c0e8ab",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x000000000000000000000000682f3a053b0260dad4ebeee3924b1618b330a200",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000000000eded618c"
+          },
+          {
+            "address": "0x682f3a053b0260dad4ebeee3924b1618b330a200",
+            "topics": [
+              "0x9e03bc7cc34768c06442831b31f8f3b829f42a93c54a2c0777d51287ac154ca5",
+              "0x0000000000000000000000008cd04668292dc32f519972495c179e4f02c0e8ab"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+          },
+          {
+            "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x000000000000000000000000e356d1ed9ad82ccc79e70f50abce08057e8d75f3"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000000000000000e58"
+          },
+          {
+            "address": "0x4be28e7597a928835245a10e9161e0c44687b70b",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x000000000000000000000000e356d1ed9ad82ccc79e70f50abce08057e8d75f3"
+            ],
+            "data": "0x000000000000000000000000000000000000000000000000000000003f6ebeef"
+          },
+          {
+            "address": "0xe356d1ed9ad82ccc79e70f50abce08057e8d75f3",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6"
+            ],
+            "data": "0x000000000000000000000000000000000000000000000000941c022ab185c8d7"
+          },
+          {
+            "address": "0x8cd04668292dc32f519972495c179e4f02c0e8ab",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x000000000000000000000000ebee489b84c1b3408838a87a691a4370aed139db"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000000000eded618c"
+          },
+          {
+            "address": "0xebee489b84c1b3408838a87a691a4370aed139db",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000001af5904806b5a"
+          },
+          {
+            "address": "0xe356d1ed9ad82ccc79e70f50abce08057e8d75f3",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x000000000000000000000000d7daaa0648d72afd2470e5b68b3cf1c9fd88c92b"
+            ],
+            "data": "0x000000000000000000000000000000000000000000000000941c022ab185c8d7"
+          },
+          {
+            "address": "0xebee489b84c1b3408838a87a691a4370aed139db",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x000000000000000000000000d7daaa0648d72afd2470e5b68b3cf1c9fd88c92b"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000001af5904806b5a"
+          },
+          {
+            "address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x000000000000000000000000d7daaa0648d72afd2470e5b68b3cf1c9fd88c92b"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000000000000000001"
+          },
+          {
+            "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x000000000000000000000000d7daaa0648d72afd2470e5b68b3cf1c9fd88c92b"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000000000000000184"
+          }
+        ]
+      },
+      "markBlock": 52951097,
+      "reserve": {
+        "price": "81175649509330000000000",
+        "cash": "20538007",
+        "sr": "5951186612484",
+        "idle": "0",
+        "jr": "18640550135700",
+        "usdTvl": "59913170143638691282500",
+        "jrTvl": "218540122",
+        "usdNotes": "59685176998854211901260",
+        "jrNotes": "2214735907572649071",
+        "srSupply": "5952509513110",
+        "srValue": "73797927",
+        "jrSupply": "18641747494076",
+        "jrValue": "218554160"
+      },
+      "orderWords": [
+        "0",
+        "60000",
+        "0",
+        "6",
+        "13194",
+        "46799"
+      ]
+    },
+    {
+      "receipt": {
+        "from": "0x24d02e64d4a2580d570666546ac937adab2b3e08",
+        "to": "0x97c521d21468022e205d8a57b2fcaee33d6714d6",
+        "status": "0x1",
+        "transactionHash": "0x0207d15ffae77295be006823bea466e5679bf989811ca86857561e766316b0da",
+        "blockHash": "0x460ab9d562655ab5217bee22615fa53f342e313fbe84e59febab830fecb192c0",
+        "blockNumber": "0x33a622c",
+        "gasUsed": "0x143adb",
+        "effectiveGasPrice": "0x5e63b4",
+        "l1Fee": "0x362a986f",
+        "logs": [
+          {
+            "address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000024d02e64d4a2580d570666546ac937adab2b3e08",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000000000003567e0"
+          },
+          {
+            "address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x000000000000000000000000e0fc0566adcd6b83149874619a1fafdf3345144f"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000000000000003681"
+          },
+          {
+            "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x000000000000000000000000fbb6eed8e7aa03b138556eedaf5d271a5e1e43ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000000000000a18e01"
+          },
+          {
+            "address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x000000000000000000000000e0fc0566adcd6b83149874619a1fafdf3345144f",
+              "0x000000000000000000000000fbb6eed8e7aa03b138556eedaf5d271a5e1e43ef"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000000000000003681"
+          },
+          {
+            "address": "0xfbb6eed8e7aa03b138556eedaf5d271a5e1e43ef",
+            "topics": [
+              "0xc42079f94a6350d7e6235f29174924f928cc2ac818eb64fed8004e115fbcca67",
+              "0x000000000000000000000000e0fc0566adcd6b83149874619a1fafdf3345144f",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6"
+            ],
+            "data": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffff5e71ff00000000000000000000000000000000000000000000000000000000000036810000000000000000000000000000000000000000094a8297d8efa2d60a822c7600000000000000000000000000000000000000000000000000000276f8b5d0affffffffffffffffffffffffffffffffffffffffffffffffffffffffffffefcea"
+          },
+          {
+            "address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x0000000000000000000000004be28e7597a928835245a10e9161e0c44687b70b"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000000000000ebda4"
+          },
+          {
+            "address": "0x4be28e7597a928835245a10e9161e0c44687b70b",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "0x000000000000000000000000682f3a053b0260dad4ebeee3924b1618b330a200"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000000010eb121b69"
+          },
+          {
+            "address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x0000000000000000000000008cd04668292dc32f519972495c179e4f02c0e8ab"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000000000002673ba"
+          },
+          {
+            "address": "0x8cd04668292dc32f519972495c179e4f02c0e8ab",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "0x000000000000000000000000682f3a053b0260dad4ebeee3924b1618b330a200"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000000033200df324"
+          },
+          {
+            "address": "0x4be28e7597a928835245a10e9161e0c44687b70b",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x000000000000000000000000682f3a053b0260dad4ebeee3924b1618b330a200",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000000010eb0b2cbb"
+          },
+          {
+            "address": "0x682f3a053b0260dad4ebeee3924b1618b330a200",
+            "topics": [
+              "0x9e03bc7cc34768c06442831b31f8f3b829f42a93c54a2c0777d51287ac154ca5",
+              "0x0000000000000000000000004be28e7597a928835245a10e9161e0c44687b70b"
+            ],
+            "data": "0x000000000000000000000000000000000000000000000000000000000006eeae0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          {
+            "address": "0x8cd04668292dc32f519972495c179e4f02c0e8ab",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x000000000000000000000000682f3a053b0260dad4ebeee3924b1618b330a200",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6"
+            ],
+            "data": "0x000000000000000000000000000000000000000000000000000000331ff9003c"
+          },
+          {
+            "address": "0x682f3a053b0260dad4ebeee3924b1618b330a200",
+            "topics": [
+              "0x9e03bc7cc34768c06442831b31f8f3b829f42a93c54a2c0777d51287ac154ca5",
+              "0x0000000000000000000000008cd04668292dc32f519972495c179e4f02c0e8ab"
+            ],
+            "data": "0x000000000000000000000000000000000000000000000000000000000014f2e80000000000000000000000000000000000000000000000000000000000000000"
+          },
+          {
+            "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x000000000000000000000000e356d1ed9ad82ccc79e70f50abce08057e8d75f3"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000000000000a18c50"
+          },
+          {
+            "address": "0x4be28e7597a928835245a10e9161e0c44687b70b",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x000000000000000000000000e356d1ed9ad82ccc79e70f50abce08057e8d75f3"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000000010eb0b2cbb"
+          },
+          {
+            "address": "0xe356d1ed9ad82ccc79e70f50abce08057e8d75f3",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6"
+            ],
+            "data": "0x000000000000000000000000000000000000000000000028111600f075ae7cca"
+          },
+          {
+            "address": "0x8cd04668292dc32f519972495c179e4f02c0e8ab",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x000000000000000000000000ebee489b84c1b3408838a87a691a4370aed139db"
+            ],
+            "data": "0x000000000000000000000000000000000000000000000000000000331ff9003c"
+          },
+          {
+            "address": "0xebee489b84c1b3408838a87a691a4370aed139db",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6"
+            ],
+            "data": "0x000000000000000000000000000000000000000000000000005ca909160b4026"
+          },
+          {
+            "address": "0xe356d1ed9ad82ccc79e70f50abce08057e8d75f3",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x00000000000000000000000024d02e64d4a2580d570666546ac937adab2b3e08"
+            ],
+            "data": "0x000000000000000000000000000000000000000000000028111600f075ae7cca"
+          },
+          {
+            "address": "0xebee489b84c1b3408838a87a691a4370aed139db",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x00000000000000000000000024d02e64d4a2580d570666546ac937adab2b3e08"
+            ],
+            "data": "0x000000000000000000000000000000000000000000000000005ca909160b4026"
+          },
+          {
+            "address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x00000000000000000000000024d02e64d4a2580d570666546ac937adab2b3e08"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000000000000000001"
+          },
+          {
+            "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x00000000000000000000000024d02e64d4a2580d570666546ac937adab2b3e08"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000000000000001b1"
+          }
+        ]
+      },
+      "markBlock": 54157867,
+      "reserve": {
+        "price": "75925291071640000000000",
+        "cash": "1169455286",
+        "sr": "8026279689270",
+        "idle": "0",
+        "jr": "32507829757879",
+        "usdTvl": "82211823978268285200800",
+        "jrTvl": "373071860",
+        "usdNotes": "81663926285789848195135",
+        "jrNotes": "3861261115749884897",
+        "srSupply": "9691145615314",
+        "srValue": "128842888",
+        "jrSupply": "33474450309054",
+        "jrValue": "384165155"
+      },
+      "orderWords": [
+        "0",
+        "3500000",
+        "0",
+        "13953",
+        "966052",
+        "2519994"
+      ]
+    },
+    {
+      "receipt": {
+        "from": "0x24d02e64d4a2580d570666546ac937adab2b3e08",
+        "to": "0x97c521d21468022e205d8a57b2fcaee33d6714d6",
+        "status": "0x1",
+        "transactionHash": "0x4bbc45acaac6617d28c7c13feaa79b14aa8243c9a611ca224ed853e2d80640fa",
+        "blockHash": "0xb115c3f7263135ef77f37b87f458e384e2ad4ae5a1e58700b6d8f3ad2e2a3dcb",
+        "blockNumber": "0x33a6722",
+        "gasUsed": "0x13d135",
+        "effectiveGasPrice": "0x5cca2e",
+        "l1Fee": "0x3aa21b60",
+        "logs": [
+          {
+            "address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000024d02e64d4a2580d570666546ac937adab2b3e08",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000000000002625a1"
+          },
+          {
+            "address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x000000000000000000000000e0fc0566adcd6b83149874619a1fafdf3345144f"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000000000000026ee"
+          },
+          {
+            "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x000000000000000000000000fbb6eed8e7aa03b138556eedaf5d271a5e1e43ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000000000000736496"
+          },
+          {
+            "address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x000000000000000000000000e0fc0566adcd6b83149874619a1fafdf3345144f",
+              "0x000000000000000000000000fbb6eed8e7aa03b138556eedaf5d271a5e1e43ef"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000000000000026ee"
+          },
+          {
+            "address": "0xfbb6eed8e7aa03b138556eedaf5d271a5e1e43ef",
+            "topics": [
+              "0xc42079f94a6350d7e6235f29174924f928cc2ac818eb64fed8004e115fbcca67",
+              "0x000000000000000000000000e0fc0566adcd6b83149874619a1fafdf3345144f",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6"
+            ],
+            "data": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffff8c9b6a00000000000000000000000000000000000000000000000000000000000026ee0000000000000000000000000000000000000000094a7e38b28a6078f95f0bd400000000000000000000000000000000000000000000000000000276f8b5d0affffffffffffffffffffffffffffffffffffffffffffffffffffffffffffefcea"
+          },
+          {
+            "address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x0000000000000000000000004be28e7597a928835245a10e9161e0c44687b70b"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000000000000a8775"
+          },
+          {
+            "address": "0x4be28e7597a928835245a10e9161e0c44687b70b",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "0x000000000000000000000000682f3a053b0260dad4ebeee3924b1618b330a200"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000000000c159f0c9f"
+          },
+          {
+            "address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x0000000000000000000000008cd04668292dc32f519972495c179e4f02c0e8ab"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000000000001b773d"
+          },
+          {
+            "address": "0x8cd04668292dc32f519972495c179e4f02c0e8ab",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "0x000000000000000000000000682f3a053b0260dad4ebeee3924b1618b330a200"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000000024849df72a"
+          },
+          {
+            "address": "0x4be28e7597a928835245a10e9161e0c44687b70b",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x000000000000000000000000682f3a053b0260dad4ebeee3924b1618b330a200",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000000000c159f0c9f"
+          },
+          {
+            "address": "0x682f3a053b0260dad4ebeee3924b1618b330a200",
+            "topics": [
+              "0x9e03bc7cc34768c06442831b31f8f3b829f42a93c54a2c0777d51287ac154ca5",
+              "0x0000000000000000000000004be28e7597a928835245a10e9161e0c44687b70b"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+          },
+          {
+            "address": "0x8cd04668292dc32f519972495c179e4f02c0e8ab",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x000000000000000000000000682f3a053b0260dad4ebeee3924b1618b330a200",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000000024849df72a"
+          },
+          {
+            "address": "0x682f3a053b0260dad4ebeee3924b1618b330a200",
+            "topics": [
+              "0x9e03bc7cc34768c06442831b31f8f3b829f42a93c54a2c0777d51287ac154ca5",
+              "0x0000000000000000000000008cd04668292dc32f519972495c179e4f02c0e8ab"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+          },
+          {
+            "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x000000000000000000000000e356d1ed9ad82ccc79e70f50abce08057e8d75f3"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000000000000736467"
+          },
+          {
+            "address": "0x4be28e7597a928835245a10e9161e0c44687b70b",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x000000000000000000000000e356d1ed9ad82ccc79e70f50abce08057e8d75f3"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000000000c159f0c9f"
+          },
+          {
+            "address": "0xe356d1ed9ad82ccc79e70f50abce08057e8d75f3",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000001c9e87dc090ee2aed3"
+          },
+          {
+            "address": "0x8cd04668292dc32f519972495c179e4f02c0e8ab",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x000000000000000000000000ebee489b84c1b3408838a87a691a4370aed139db"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000000024849df72a"
+          },
+          {
+            "address": "0xebee489b84c1b3408838a87a691a4370aed139db",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000422fb7016a1141"
+          },
+          {
+            "address": "0xe356d1ed9ad82ccc79e70f50abce08057e8d75f3",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x00000000000000000000000024d02e64d4a2580d570666546ac937adab2b3e08"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000001c9e87dc090ee2aed3"
+          },
+          {
+            "address": "0xebee489b84c1b3408838a87a691a4370aed139db",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x00000000000000000000000024d02e64d4a2580d570666546ac937adab2b3e08"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000422fb7016a1141"
+          },
+          {
+            "address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x00000000000000000000000024d02e64d4a2580d570666546ac937adab2b3e08"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000000000000000001"
+          },
+          {
+            "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x00000000000000000000000024d02e64d4a2580d570666546ac937adab2b3e08"
+            ],
+            "data": "0x000000000000000000000000000000000000000000000000000000000000002f"
+          }
+        ]
+      },
+      "markBlock": 54159137,
+      "reserve": {
+        "price": "75925291071640000000000",
+        "cash": "1187133436",
+        "sr": "8147609499648",
+        "idle": "0",
+        "jr": "32727409502195",
+        "usdTvl": "83454230220957588548800",
+        "jrTvl": "375591837",
+        "usdNotes": "82898049531705665018299",
+        "jrNotes": "3887342670096901127",
+        "srSupply": "9812619040866",
+        "srValue": "130457867",
+        "jrSupply": "33694031426274",
+        "jrValue": "386685148"
+      },
+      "orderWords": [
+        "0",
+        "2500001",
+        "0",
+        "9966",
+        "690037",
+        "1799997"
+      ]
+    },
+    {
+      "receipt": {
+        "from": "0x5d13c850f3e8eb925b8ab73155b8d8b610e16e5a",
+        "to": "0x97c521d21468022e205d8a57b2fcaee33d6714d6",
+        "status": "0x1",
+        "transactionHash": "0x32132f8b4bac7260ff0f7948c55b2eb6de167777b07ae946a7b2e8e466ced4ac",
+        "blockHash": "0x46e43ee93b9b68d2614143262415c5255d4da0b3d8898b87b16adb855a2a64f5",
+        "blockNumber": "0x365f857",
+        "gasUsed": "0x151055",
+        "effectiveGasPrice": "0xe572a9",
+        "l1Fee": "0xa7a42eea",
+        "logs": [
+          {
+            "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x0000000000000000000000005d13c850f3e8eb925b8ab73155b8d8b610e16e5a",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000000000000da0c50"
+          },
+          {
+            "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x000000000000000000000000e0fc0566adcd6b83149874619a1fafdf3345144f"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000000000000d03961"
+          },
+          {
+            "address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x000000000000000000000000fbb6eed8e7aa03b138556eedaf5d271a5e1e43ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000000000000004d6d"
+          },
+          {
+            "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x000000000000000000000000e0fc0566adcd6b83149874619a1fafdf3345144f",
+              "0x000000000000000000000000fbb6eed8e7aa03b138556eedaf5d271a5e1e43ef"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000000000000d03961"
+          },
+          {
+            "address": "0xfbb6eed8e7aa03b138556eedaf5d271a5e1e43ef",
+            "topics": [
+              "0xc42079f94a6350d7e6235f29174924f928cc2ac818eb64fed8004e115fbcca67",
+              "0x000000000000000000000000e0fc0566adcd6b83149874619a1fafdf3345144f",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000000000000d03961ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffb293000000000000000000000000000000000000000009c25dfc4a657fc5c26db09100000000000000000000000000000000000000000000000000000125abf3aa2bffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00c1"
+          },
+          {
+            "address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x0000000000000000000000004be28e7597a928835245a10e9161e0c44687b70b"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000000000000000e2f"
+          },
+          {
+            "address": "0x4be28e7597a928835245a10e9161e0c44687b70b",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "0x000000000000000000000000682f3a053b0260dad4ebeee3924b1618b330a200"
+            ],
+            "data": "0x000000000000000000000000000000000000000000000000000000000ebbf7b8"
+          },
+          {
+            "address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x0000000000000000000000008cd04668292dc32f519972495c179e4f02c0e8ab"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000000000000003f3d"
+          },
+          {
+            "address": "0x8cd04668292dc32f519972495c179e4f02c0e8ab",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "0x000000000000000000000000682f3a053b0260dad4ebeee3924b1618b330a200"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000000000056fbd2cc"
+          },
+          {
+            "address": "0x4be28e7597a928835245a10e9161e0c44687b70b",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x000000000000000000000000682f3a053b0260dad4ebeee3924b1618b330a200",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6"
+            ],
+            "data": "0x000000000000000000000000000000000000000000000000000000000ebbf7b8"
+          },
+          {
+            "address": "0x682f3a053b0260dad4ebeee3924b1618b330a200",
+            "topics": [
+              "0x9e03bc7cc34768c06442831b31f8f3b829f42a93c54a2c0777d51287ac154ca5",
+              "0x0000000000000000000000004be28e7597a928835245a10e9161e0c44687b70b"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+          },
+          {
+            "address": "0x8cd04668292dc32f519972495c179e4f02c0e8ab",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x000000000000000000000000682f3a053b0260dad4ebeee3924b1618b330a200",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000000000056fbd2cc"
+          },
+          {
+            "address": "0x682f3a053b0260dad4ebeee3924b1618b330a200",
+            "topics": [
+              "0x9e03bc7cc34768c06442831b31f8f3b829f42a93c54a2c0777d51287ac154ca5",
+              "0x0000000000000000000000008cd04668292dc32f519972495c179e4f02c0e8ab"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+          },
+          {
+            "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x000000000000000000000000e356d1ed9ad82ccc79e70f50abce08057e8d75f3"
+            ],
+            "data": "0x000000000000000000000000000000000000000000000000000000000009d17d"
+          },
+          {
+            "address": "0x4be28e7597a928835245a10e9161e0c44687b70b",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x000000000000000000000000e356d1ed9ad82ccc79e70f50abce08057e8d75f3"
+            ],
+            "data": "0x000000000000000000000000000000000000000000000000000000000ebbf7b8"
+          },
+          {
+            "address": "0xe356d1ed9ad82ccc79e70f50abce08057e8d75f3",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000002b3c80042e8ca5da"
+          },
+          {
+            "address": "0x8cd04668292dc32f519972495c179e4f02c0e8ab",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x000000000000000000000000ebee489b84c1b3408838a87a691a4370aed139db"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000000000056fbd2cc"
+          },
+          {
+            "address": "0xebee489b84c1b3408838a87a691a4370aed139db",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000009da6df8dffcc"
+          },
+          {
+            "address": "0xe356d1ed9ad82ccc79e70f50abce08057e8d75f3",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x0000000000000000000000005d13c850f3e8eb925b8ab73155b8d8b610e16e5a"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000002b3c80042e8ca5da"
+          },
+          {
+            "address": "0xebee489b84c1b3408838a87a691a4370aed139db",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x0000000000000000000000005d13c850f3e8eb925b8ab73155b8d8b610e16e5a"
+            ],
+            "data": "0x00000000000000000000000000000000000000000000000000009da6df8dffcc"
+          },
+          {
+            "address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x0000000000000000000000005d13c850f3e8eb925b8ab73155b8d8b610e16e5a"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000000000000000001"
+          },
+          {
+            "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000097c521d21468022e205d8a57b2fcaee33d6714d6",
+              "0x0000000000000000000000005d13c850f3e8eb925b8ab73155b8d8b610e16e5a"
+            ],
+            "data": "0x0000000000000000000000000000000000000000000000000000000000000172"
+          }
+        ]
+      },
+      "markBlock": 57014358,
+      "reserve": {
+        "price": "68826497185000000000000",
+        "cash": "18325315030",
+        "sr": "7040154624911",
+        "idle": "0",
+        "jr": "32917096235969",
+        "usdTvl": "89636804596368946450000",
+        "jrTvl": "365160540",
+        "usdNotes": "88885068831206914123823",
+        "jrNotes": "3909873550034145347",
+        "srSupply": "8617711672122",
+        "srValue": "126581523",
+        "jrSupply": "34083705030749",
+        "jrValue": "378102128"
+      },
+      "orderWords": [
+        "14290000",
+        "0",
+        "13646177",
+        "0",
+        "3631",
+        "16189"
+      ]
+    }
+  ]
+}

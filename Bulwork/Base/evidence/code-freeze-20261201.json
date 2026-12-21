@@ -1,0 +1,60 @@
+{
+  "schema": "twofactor-cleanroom-code-freeze/v1",
+  "date": "2026-12-01",
+  "tag": "twofactor-audit-candidate-2026-12-01",
+  "branch": "codex/target-admin-abi-closure",
+  "preFreezeCommit": "6f2ba0118794ab0457a4f436fdd50e4c0e6ab9e4",
+  "latestProductionSolidityCommit": "1957d2b9eb90ec576e27929698c212d347598139",
+  "trees": {
+    "preFreezeRepository": "10c7239f4f457d03336dfb368b154e702e67afa9",
+    "src": "6ea6f349e5fbfd294d6bb0828001fc634f52a98b",
+    "frontend": "ce6b0597530d2116a3994454886bb9776cbe1d62",
+    "keeper": "5f378c386ddd2d9c4e7188cc7132fadfe86062a7",
+    "script": "df686bb6f07eb2a579ea56e468ef0bfe658a47a3"
+  },
+  "sha256": {
+    "foundry.toml": "028ac91a0fac2fdab65885b774c465f78267dfed28d125bf2a9c34f1da9c3a01",
+    "frontend/package-lock.json": "33ea4033e5b8c2b7ecad906c1e29c978fd2ce012f009581d6113dfffa89f0898",
+    "config/fee-policy-2factor-live-54990962.json": "2effb521fd346a5b3db5a51ea4292af92d4253e12234df34b570421db006252e",
+    "evidence/target-divergence-decisions.json": "8b2339e92c5ba8ebe77f2698fb1568b5bd14fe9e01a32f84caa7a623b87763f9",
+    "evidence/target-final-function-coverage.json": "56dab29deecd36dfefe55c0aec06a2b73b4eb83fbba55f39cc1931fb05e4463f"
+  },
+  "submodules": {
+    "lib/forge-std": "77041d2ce690e692d6e03cc812b57d1ddaa4d505",
+    "lib/openzeppelin-contracts": "c64a1edb67b6e3f4a15cca8909c9482ad33a02b0",
+    "lib/openzeppelin-contracts-upgradeable": "e725abddf1e01cf05ace496e950fc8e243cc7cab"
+  },
+  "toolchain": {
+    "solidity": "0.8.24",
+    "forge": "1.6.0-v1.7.0/f83bad912a9dba7bf0371def1e70bb1896048356",
+    "node": "v24.14.0",
+    "npm": "11.9.0",
+    "python": "3.9.6"
+  },
+  "freshFreezeGates": {
+    "solidityBuildAndSizes": "PASS",
+    "runtimePolicy": "PASS",
+    "controllerStorage84Of84": "PASS",
+    "usdVaultStorage": "PASS",
+    "underlyingVaultStorage": "PASS",
+    "underlyingVaultAbi": "PASS",
+    "targetDivergenceLedger": "PASS",
+    "forgeFmt": "PASS",
+    "gitDiffCheck": "PASS",
+    "frontendRc": "PASS",
+    "keeperUnitTests": {
+      "passed": 41,
+      "failed": 0,
+      "skippedOptInIntegration": 2
+    }
+  },
+  "runtimeBytes": {
+    "PerpController": 22461,
+    "UsdVault": 23832,
+    "UnderlyingPerpVault": 11806
+  },
+  "classification": "AUDIT_CANDIDATE_NOT_REAL_FUNDS_READY",
+  "excludedUntrackedPaths": [
+    "docs/diagrams/"
+  ]
+}

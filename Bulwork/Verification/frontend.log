@@ -1,0 +1,94 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> factor-cleanroom-production-ui@0.2.0 check
+> node --check src/model.js && node --check src/chart-data.js && node --check src/transaction-journal.js && node --check src/wallet-acceptance.js && node --check src/wallet-provider.js && node --check src/walletconnect-runtime.js && node --check src/wallet.js && node --check src/app.js && node --check src/pair-panel.js && node --check src/base-pair.js && node --check runtime.mjs && node --check server.mjs && node --check inventory-checkpoint.mjs && node --check scripts/generate-quote-fixtures.mjs && node --check scripts/observe-target-public-routes.mjs && node --check scripts/capture-target-visual-baseline.mjs && node --check scripts/observe-target-connected-data.mjs && node --check scripts/observe-target-apy-rpc.mjs && node --check scripts/probe-target-apy-rounding.mjs && node --check scripts/probe-target-chart-formulas.mjs && node --check scripts/probe-target-range-boundaries.mjs && node --check scripts/scan-target-natural-portfolio.mjs && node --check scripts/observe-target-natural-portfolio.mjs && node --check scripts/analyze-target-chart-semantics.mjs && node --check scripts/analyze-target-natural-portfolio.mjs && node --check scripts/probe-target-partial-tranche-boundary.mjs && node --check scripts/probe-target-natural-action-flows.mjs && node --check scripts/build-natural-action-local-differential.mjs && node --check scripts/fixed-term-inventory-regression.mjs && node --check scripts/transaction-journal-regression.mjs && node --check scripts/visual-parity-regression.mjs && node --check scripts/browser-regression.mjs && node --check scripts/failure-state-regression.mjs && node --check scripts/public-route-regression.mjs && node --check scripts/production-wallet-regression.mjs && node --check scripts/walletconnect-browser-regression.mjs && node --check scripts/run-release-candidate.mjs && node --check scripts/local-protocol-wallet-lifecycle.mjs && node --check scripts/local-router-dex-lifecycle.mjs && node --check scripts/local-direct-vault-wallet-matrix.mjs && node --check scripts/build-release-candidate.mjs && node --check tests/wallet-acceptance.mjs && node --check tests/desktop-wallet-acceptance.mjs && node --check tests/wallet-provider.mjs && node --check tests/walletconnect-runtime.mjs && node --check tests/local-direct-vault-wallet-matrix-report.mjs && node tests/smoke.mjs && node tests/runtime.mjs && node tests/inventory-checkpoint.mjs && node tests/chart-data.mjs && node tests/transaction-journal.mjs && node tests/transactions.mjs && node tests/base-pair.mjs && node tests/base-execution.mjs && node tests/keeper-market.mjs && node tests/keeper-live.mjs && node tests/keeper-orders.mjs && node tests/keeper-p0.mjs && node tests/keeper-simulation.mjs && node tests/wallet-provider.mjs && node tests/walletconnect-runtime.mjs && node tests/wallet-acceptance.mjs && node tests/desktop-wallet-acceptance.mjs && node tests/fixtures.mjs && node tests/abi-lock.mjs && node tests/target-route-evidence.mjs && node tests/target-connected-data-evidence.mjs && node tests/target-metric-portfolio-evidence.mjs && node tests/target-natural-action-evidence.mjs && node tests/natural-action-differential.mjs && node tests/fixed-term-inventory-report.mjs && node tests/transaction-journal-report.mjs && node tests/browser-report.mjs && node tests/failure-report.mjs && node tests/public-route-report.mjs && node tests/visual-parity-report.mjs && node tests/production-wallet-report.mjs && node tests/local-protocol-wallet-lifecycle-report.mjs && node tests/local-router-dex-lifecycle-report.mjs && node tests/local-direct-vault-wallet-matrix-report.mjs && node tests/release-candidate.mjs
+
+frontend smoke checks: ok
+frontend runtime checks: ok
+frontend fixed-term inventory checkpoint checks: ok
+frontend target chart semantics checks: 79 events, exact 7D display match
+frontend transaction journal checks: ok
+frontend transaction orchestration checks: ok
+PASS JR exit stops before approval on insufficient notes, expiry, or an incompatible router
+PASS unselected SR with zero note supply allowed, missing SR output or price on dual order blocked
+PASS Base pair allocation, protected minimums, pinned quotes, wallet and USD router compatibility
+PASS protected exit checks, USDC conversion, partial fill, stale deployments
+PASS Base auto allocation, 27 orders, fork outputs, limits, 4 changes from SR-only to mixed
+PASS 36/36 Base deposit orders and pre/post ratios, including 18 residual corrections
+PASS 4 extra allocations, 40/40 pairs of minimum note amounts verified
+PASS 5/5 actual Base settlements, pool fills, fee currencies, L1 and L2 costs
+PASS Base USDC exit block 57015384: both fee legs, partial balances, pool fill, user receipt and L1/L2 charges
+PASS fees: below, equal, one raw unit above 2%, missing data, consent, repricing, integrated rate
+PASS manual: inclusive endpoints, fractional share, invalid ranges, explicit zero leg vs bad quote
+PASS capacity: changing cap, fee curve, single vs dual, pauses, corrective exception, idle BTC and cash
+PASS stale and wrong-chain preview rejected, 27 initial splits matched order planner, 26 outside old display range
+PASS 71842764 share bps 7800 capacity sats 58749099 first failing probe 58805661 fee
+PASS 71842764 share bps 10000 capacity sats 27101359 first failing probe 27127451 fee
+PASS 71842764 share bps 0 capacity sats 44915959 first failing probe 44959202 fee
+PASS 71842764 share bps 5000 capacity sats 1401975341 first failing probe 1404180646 fee
+PASS 168 distinct Base simulation responses replayed and 18 fee quotes exact in sats
+PASS base charge, boundary equality, one sat above, no ceiling, zero room and unavailable distinguished
+COST 71847271 0.001166410661153772 0.02 0.007 970566131342223832138 96871594905694526
+COST 71847277 0 0.02 0.005 216311862204784630431 21587278618992156
+COST 71847282 0 0.02 0.005 233440683964398905970 19711722047875518
+COST 71847289 0.003615229482986649 0.02 0.009 2198531815054317022040 62073156020860045
+COST 71847294 0.000167 0.02 0.006 0 62151583040531694
+COST 71847298 0.0012832179849404902 0.02 0.007 2470396630568179217186 178852552960348948
+COST 71847961 0.0008381374438066007 0.02 0.006 274732191722312647108 21430393851881365
+COST 71847966 0.00007000286581692622 0.02 0.006 22101288758826452470 1864328070935132
+COST 71847972 0.0011571272040788916 0.02 0.007 134978902569522961393 3796897242304233
+COST 71847977 0.0009129290476325697 0.02 0.006 222958542973721505455 22230329256602271
+COST 71847984 0.03682420484790094 0.02 null 9321399732189427908509 936245911509485805
+COST 71847989 0.0013199108692040305 0.02 0.007 12273242310362688941 1035384820295628
+COST 71847994 0.0017314668570215575 0.02 0.007 620770403568150528195 44906472885507774
+COST 71847999 0.0010029791971886955 0.02 0.007 1490361890804630472500 74534334888365153
+COST 71848004 0.00039200016040705026 0.02 0.006 97245372759147011405 9695176381309392
+COST 71848008 0.0036439041736619497 0.02 0.009 1101039812209203020074 92959680177565027
+COST 71848671 0.019624678367507118 0.02 0.02 4776196668891141833937 478386092250577641
+COST 71848676 0.02799158141876596 0.02 null 9087164556039547460377 772371087210247033
+COST 71848682 0.08276583701583762 0.02 null 13212506287058298955101 1340216345573206528
+DIVERGENCE 71848682 published refund sats 4898 same-block router sats 18 requoted from final order
+COST 71848688 0.019893867806193906 0.02 0.02 8501113120174700874590 618691578098886160
+COST 71848693 0.04132934644588691 0.02 null 13147970741116302753918 1121148762672305409
+COST 71848698 0.0023740834743364676 0.02 0.008 22020503785525529690399 620993118010101905
+COST 71848703 0.026881319133119398 0.02 null 17782821468300113624230 1073769343442507199
+COST 71848708 0.1524128793861541 0.02 null 18081623191704496259801 1758720939818375411
+DIVERGENCE 71848708 published refund sats 34243 same-block router sats 147 requoted from final order
+COST 71870117 0.005181531778120455 0.02 0.011 955614685859639319528 96849097676954279
+COST 71870122 0.0019744251717797225 0.02 0.007 215849525728692097728 21864811971395574
+COST 71870128 0.0018518070946872294 0.02 0.007 231713523334970183653 19861835705151254
+COST 71870134 0.0005413345472211158 0.02 0.006 2184730077191064011405 62401280940264903
+COST 71870138 0.0880817741448428 0.02 null 12979983981313221538506 1337689907429030562
+DIVERGENCE 71870138 published refund sats 5527 same-block router sats 23 requoted from final order
+COST 71870143 0.15943567862156122 0.02 null 17713929781811909053023 1751176313910927075
+DIVERGENCE 71870143 published refund sats 36786 same-block router sats 181 requoted from final order
+COST 71925582 0.005553149284710728 0.02 0.011 963700440119008899659 96580366874730440
+COST 72045249 0.0006813067276805293 0.02 0.006 2074104193436291350796 65411566578925964
+PASS 32 planner orders and router results, 121 intermediate and final simulations, 32 protected reviews 4 stale projections corrected
+PASS fresh BTC price required, no stale conversion, separate withdrawals independent
+PASS partial basket availability, reduced output, no assets, stale block, cost thresholds, manual cap and dust
+PASS 3 pinned redemption plans: both, BTC only and USDC only; order fields, subDR bounds and UI health flag
+PASS server replay, slot verification, pinned block, chain reorganization, RPC guard and read-only request validation
+PASS 350 ms debounce, last input wins, late reply rejected, missing capacity, stale quote and wrong hash blocked
+frontend wallet-provider readiness checks: ok
+frontend WalletConnect runtime checks: ok
+frontend manual wallet-acceptance record checks: ok
+frontend desktop wallet acceptance report checks: ok
+frontend quote fixture checks: ok
+frontend read-only ABI lock checks: ok
+frontend target public-route evidence checks: ok
+frontend target connected/data evidence checks: 79 public rebalance points, read-only provider only
+frontend target metric/portfolio evidence checks: APY 7/7, Junior 5/5, ranges 12/12, natural rows 3/3, partial-mature boundary closed
+frontend target natural-action evidence checks: fixed redeem 1, Keeper withdraw 2, Perp redeem 2, signatures/broadcast 0
+frontend target/local natural action differential checks: ok
+frontend fixed-term event inventory report checks: ok
+frontend transaction journal Anvil report checks: ok
+frontend browser report checks: ok
+frontend failure-state report checks: ok
+frontend public-route report checks: ok
+frontend target/local visual parity report checks: ok
+frontend production wallet browser report checks: ok
+frontend local protocol wallet lifecycle report checks: ok
+frontend local Router/DEX lifecycle report checks: ok
+frontend local direct/vault wallet matrix report checks: ok
+frontend production release-candidate checks: ok

@@ -1,0 +1,24 @@
+import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
+
+const report = JSON.parse(await readFile(new URL("../fixtures/desktop-wallet-acceptance-status.json", import.meta.url), "utf8"));
+assert.equal(report.schemaVersion, 1);
+assert.equal(report.classification, "LOCAL-CLEANROOM/DESKTOP-WALLET-ACCEPTANCE");
+assert.equal(report.releaseStatus, "DESKTOP_LOCAL_TRANSACTION_AND_ACCOUNT_SWITCH_ACCEPTED");
+assert.equal(report.environment.chainId, 31337);
+assert.match(report.environment.account, /^0x[0-9a-f]{4}…[0-9a-f]{4}$/i);
+assert.equal(report.environment.manifestSha256.length, 64);
+assert.equal(report.environment.baselineCommit.length, 40);
+assert.equal(report.safety.publicChainTransactions, 0);
+assert.equal(report.safety.newConfirmedTransactions, 2);
+assert.equal(report.safety.localApprovalTransactions, 1);
+assert.equal(report.safety.localProtocolTransactions, 1);
+assert.equal(report.safety.privateKeysRead, false);
+assert.equal(report.safety.signaturesCaptured, false);
+assert.equal(report.cases.filter(({ status }) => status === "PASS").length, 11);
+assert.equal(report.cases.filter(({ status }) => status === "FAIL").length, 0);
+assert.equal(report.cases.filter(({ status }) => status === "NOT_RUN").length, 4);
+assert.equal(report.findings.filter(({ status }) => status === "FIXED_IN_BASELINE").length, 2);
+assert.equal(report.findings.filter(({ status }) => status === "CLOSED_FALSE_POSITIVE").length, 1);
+assert.equal(report.findings.filter(({ status }) => status === "TEST_INVALID").length, 1);
+console.log("frontend desktop wallet acceptance report checks: ok");

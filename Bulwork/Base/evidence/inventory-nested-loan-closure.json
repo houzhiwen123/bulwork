@@ -1,0 +1,61 @@
+{
+  "schema": "twofactor.cleanroom.inventory-nested-loan-closure.v1",
+  "evidenceLabel": "SYNTHETIC-FORK",
+  "versionLock": {
+    "chainId": 8453,
+    "blockNumber": 54990962,
+    "target": "0x7f3D9cA062371429666018E949FbCB39fa602e25",
+    "targetCodehash": "0x54114081a8b03124f3fd4e408aa34da7ae1e567fb99c78cc89640a4760cf3081",
+    "morphoCodehashBeforeEtch": "0xaa76348c0b91e5dfcece228ef6847b0c5081656d2def05c5617bcab659f0b819",
+    "cowRouterCodehashBeforeEtch": "0x36818dfe449cc81ffa4be896e54fb01763f35305b4c0a602193673920272d81d",
+    "cleanroomStartingCommit": "b2e2b6e2d9dc6e587137026218f263610ca47f77"
+  },
+  "constraints": {
+    "targetStorageModified": false,
+    "targetBalancesFabricated": false,
+    "dealUsed": false,
+    "storeUsed": false,
+    "walletOrPrivateKeyUsed": false,
+    "transactionBroadcast": false,
+    "dependencyCodeReplacedOnLocalFork": true
+  },
+  "cases": [
+    {
+      "case": "authorized_nested_request",
+      "targetSuccess": false,
+      "targetSelector": "0xaa3a2c7c",
+      "targetError": "LoanInFlight()",
+      "cleanroomSuccess": false,
+      "cleanroomSelector": "0xaa3a2c7c",
+      "result": "MATCH"
+    },
+    {
+      "case": "nested_wrong_lender",
+      "targetSuccess": false,
+      "targetSelector": "0x7bf6a16f",
+      "targetError": "UnauthorizedCall()",
+      "cleanroomSuccess": false,
+      "cleanroomSelector": "0x7bf6a16f",
+      "result": "MATCH"
+    },
+    {
+      "case": "nested_wrong_caller",
+      "targetSuccess": false,
+      "targetSelector": "0x7bf6a16f",
+      "targetError": "UnauthorizedCall()",
+      "cleanroomSuccess": false,
+      "cleanroomSelector": "0x7bf6a16f",
+      "result": "MATCH"
+    }
+  ],
+  "rollback": {
+    "allowanceUnchanged": true,
+    "postRevertProvideInventorySelector": "0x2b24eef8",
+    "postRevertProvideInventoryError": "NoLoanInFlight()",
+    "normalLocalFlashLoanAfterRevertSucceeded": true
+  },
+  "verification": {
+    "targetLocalDifferential": {"passed": 3, "failed": 0},
+    "inventoryUnit": {"passed": 11, "failed": 0}
+  }
+}

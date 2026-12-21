@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "classification": "LOCAL-CLEANROOM/BNB-DESIGN/REAL-ANVIL-EXECUTION",
+  "chainId": 8453,
+  "account": "0x00000000000000000000000000000000000A11cE",
+  "deployment": {
+    "blockNumber": 82,
+    "blockHash": "0x2952c48247385102098055acb29acab3699f3ef994705b5bf5302d861b402de2"
+  },
+  "contracts": {
+    "underlying": "0x6b182f1488E8EfEb2Eb298155ed5Bd7FF8A14042",
+    "perpJr": "0x76E3BE981B98A2de7e83622a2E696C778ba98429",
+    "jrVault": "0x6335066390B13fF33463010d95651F091FA6f6eE"
+  },
+  "vector": {
+    "deposit": {
+      "underlyingIn": "100000000",
+      "perpJrIn": "100000000",
+      "notesOut": "1000000000000000000"
+    },
+    "redeem": {
+      "notesIn": "1000000000000000000",
+      "underlyingOut": "100000000",
+      "perpJrOut": "100000000"
+    },
+    "failure": {
+      "notesIn": "10000000000000000",
+      "reason": "NATURAL_BALANCE_SHORT_BY_LOCKED_MINIMUM"
+    }
+  },
+  "balances": {
+    "initial": {
+      "underlying": "1000000999",
+      "perpJr": "11999899080000",
+      "notes": "9999990000000000"
+    },
+    "afterDeposit": {
+      "underlying": "900000999",
+      "perpJr": "11999799080000",
+      "notes": "1009999990000000000"
+    },
+    "afterRedeem": {
+      "underlying": "1000000999",
+      "perpJr": "11999899080000",
+      "notes": "9999990000000000"
+    },
+    "failureBefore": {
+      "underlying": "1000000999",
+      "perpJr": "11999899080000",
+      "notes": "9999990000000000"
+    },
+    "failureAfter": {
+      "underlying": "1000000999",
+      "perpJr": "11999899080000",
+      "notes": "9999990000000000"
+    }
+  },
+  "transactionCount": 4,
+  "transactions": [
+    {
+      "hash": "0x9cee15e34d7d4b1fbc1b52ca91f05510c35be0945c07cf81d08e32aae2d819c7",
+      "to": "0x6b182f1488E8EfEb2Eb298155ed5Bd7FF8A14042",
+      "selector": "0x095ea7b3"
+    },
+    {
+      "hash": "0x4177b88841419bdd97352b4afc24d9549a7bdcd2b98fc5af5d93eff134f00188",
+      "to": "0x76E3BE981B98A2de7e83622a2E696C778ba98429",
+      "selector": "0x095ea7b3"
+    },
+    {
+      "hash": "0x3c07fa79d19ac26e4caa0fc7fc77f7b65286d18628c70e3e29c382a713d3d0e9",
+      "to": "0x6335066390B13fF33463010d95651F091FA6f6eE",
+      "selector": "0xe2bbb158"
+    },
+    {
+      "hash": "0x1936f704af4c9621adb7a0375ccd51504a2213ea525f3a3edbec657d9e93bc18",
+      "to": "0x6335066390B13fF33463010d95651F091FA6f6eE",
+      "selector": "0xdb006a75"
+    }
+  ],
+  "journal": {
+    "recordCount": 4,
+    "statuses": [
+      "CONFIRMED",
+      "CONFIRMED",
+      "CONFIRMED",
+      "CONFIRMED"
+    ],
+    "kinds": [
+      "protocol",
+      "approval",
+      "approval",
+      "protocol"
+    ]
+  },
+  "finalSimulationFailure": {
+    "text": "FAILED\nExpected\n0.01 + 0.01\nMinimum cbBTC + PERP to receive\nNOT IN VAULT ABI\nProtection\nSIMULATION_ONLY_NO_ONCHAIN_MIN_OUT\nApprovals\nNONE\n\nFinal simulation is running before the wallet can broadcast.\n\ntransaction simulation failed: execution reverted: custom error 0xe450d38c: 00000000000000000000000000000000000000000000000000000000000a11ce000000000000000000000000000000000000000000000000002386f01bb51c00000000000000000000000000000000000000000000000000002386f26fc10000 (0xe450d38c)",
+    "broadcastCountBefore": 4,
+    "broadcastCountAfter": 4,
+    "atomicBalances": {
+      "underlying": "1000000999",
+      "perpJr": "11999899080000",
+      "notes": "9999990000000000"
+    }
+  },
+  "browser": "HeadlessChrome/158.0.8127.0",
+  "rpcMethods": [
+    "eth_accounts",
+    "eth_chainId",
+    "eth_call",
+    "eth_estimateGas",
+    "eth_sendTransaction",
+    "eth_blockNumber",
+    "eth_getTransactionReceipt",
+    "eth_getTransactionByHash",
+    "eth_getBlockByHash"
+  ],
+  "portfolioAfterDeposit": "Portfolio\n$159,996.98\nTOTAL USD VALUE\n1.99996 BTC\nTOTAL BTC CLAIMS\nCLASS\tBALANCE\tBTC CLAIM\tUSD VALUE\n\ncbBTC-Jr\n\t119997.9908\t1.49997\t$119,997.99\n\ncbBTC-Sr\n\t39998.99\t0.49999\t$39,998.99\n▱\nFixed-term Tranches\n\nThe table below displays maturing fixed-term tranches. They automatically mature into the underlying collateral over time. Fixed-term tranches typically only appear when you have used the advanced interface to redeem.\n\nCLASS\tMATURITY\tID\tBALANCE\tBTC CLAIM\tUSD VALUE\nNo fixed-term tranches",
+  "jrVaultNoteDisplay": "1.009999",
+  "screenshot": {
+    "file": "local-protocol-wallet-lifecycle.png",
+    "sha256": "637ca65a74b7f2bbbbe6121c7a497e597b3c03542325063182e072c343054d74"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "schema": "local-exit-entitlement-stress/v1",
+  "classification": "LOCAL-CLEANROOM",
+  "target_confirmed": false,
+  "production_release_approved": false,
+  "scope": {
+    "chain_access": "none",
+    "execution": "local Foundry and local mocks only",
+    "fee_policy_change": false,
+    "production_contract_change": false
+  },
+  "two_user_mixed_order": {
+    "test": "OperationalEconomicHardeningPhase2Test.testTwoUsersMixedOrderBasketExitHonorsExactQuotesAfterStress",
+    "price_sequence_usd": [82000, 79000, 84000, 8000, 800000, 40000, 160000, 80000],
+    "requires_successful_upkeep": true,
+    "requires_successful_rebalance": true,
+    "requires_successful_rollover": true,
+    "redeem_order": [
+      "userA senior one-third",
+      "userB junior all",
+      "userB senior all",
+      "userA junior one-half",
+      "userA senior remainder",
+      "userA junior remainder"
+    ],
+    "quote_assertion": "Each returned asset amount and user balance delta equals computeRedemptionAmts immediately before the corresponding redeem.",
+    "result": "PASS",
+    "postconditions": {
+      "user_a_notes_zero": true,
+      "user_b_notes_zero": true,
+      "vault_supply_returns_to_predeposit_baseline": true,
+      "underlying_and_perp_accounting_conserved": true,
+      "router_dust_zero": true
+    }
+  },
+  "existing_local_matrix": {
+    "paired_controller_basket_exit_1_to_100_percent": "PASS_BELOW_5_PERCENT_IN_FIXED_STATE",
+    "single_sided_sr_at_5_or_10_percent": "INCOMPLETE_AFTER_64_STAGE_BOUNDED_SURVEY",
+    "single_sided_sr_at_25_percent": "PASS",
+    "single_sided_jr_at_5_percent": "PASS",
+    "flash_exit_economic_fallback": "OPEN",
+    "hundred_percent_fee_failure_atomicity_and_recovery": "PASS"
+  },
+  "validation": {
+    "focused_exit_matrix": {
+      "passed": 10,
+      "failed": 0
+    },
+    "operational_hardening": {
+      "passed": 4,
+      "failed": 0
+    },
+    "full_protocol_stateful_invariants": {
+      "passed": 5,
+      "failed": 0,
+      "runs_per_invariant": 64,
+      "calls_per_run": 2048
+    },
+    "pair_router": {
+      "passed": 20,
+      "failed": 0
+    },
+    "underlying_single_asset_router": {
+      "passed": 5,
+      "failed": 0
+    }
+  },
+  "not_proven": [
+    "all reachable production states",
+    "target equivalence for the local two-user ordering scenario",
+    "single-sided SR full exit at or below a 10 percent per-stage fee ceiling",
+    "market value or liquidity of returned tranche assets",
+    "economically acceptable single-asset flash exit in the local high-VM state"
+  ]
+}

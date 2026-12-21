@@ -1,0 +1,11 @@
+test_accounting (__main__.Check.test_accounting) ... ok
+test_clone_last (__main__.Check.test_clone_last) ... ok
+test_gap (__main__.Check.test_gap) ... ok
+test_lock (__main__.Check.test_lock) ... ok
+test_source (__main__.Check.test_source) ... ok
+test_zero (__main__.Check.test_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 4.535s
+
+OK

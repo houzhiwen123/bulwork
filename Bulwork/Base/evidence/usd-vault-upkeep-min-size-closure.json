@@ -1,0 +1,63 @@
+{
+  "schema": "twofactor-usd-vault-upkeep-min-size-closure-v1",
+  "date": "2026-12-01",
+  "productionFixCommit": "1957d2b9eb90ec576e27929698c212d347598139",
+  "classification": {
+    "target": "TARGET-CONFIRMED_PUBLIC_BASE_READ_ONLY_FORK",
+    "local": "LOCAL-CLEANROOM_COMPATIBILITY_FIX"
+  },
+  "target": {
+    "chainId": 8453,
+    "blockNumber": 53526143,
+    "vault": "0xe356D1Ed9AD82cCc79E70F50aBCE08057e8d75F3",
+    "implementation": "0xF85EE52a320F2B8CF4E670cd40D8218519FDaACF",
+    "rebalance": {
+      "selector": "0xf0b62b3b",
+      "decoded": "OpUnavailable(\"min size\")"
+    },
+    "upkeep": {
+      "selector": "0x00219cf1",
+      "decoded": "NoOp()",
+      "sessionUnchanged": true,
+      "usdBalanceUnchanged": true,
+      "underlyingBalanceUnchanged": true
+    }
+  },
+  "localFix": {
+    "component": "src/vault/UsdVault.sol",
+    "description": "For upkeep only, mint-direction NoOp is evaluated after dependency health/oracle validation but before session/minimum-size guards.",
+    "keeperOpUnavailableAllowlisted": false,
+    "abiChanged": false,
+    "storageChanged": false,
+    "permissionsChanged": false
+  },
+  "verification": {
+    "targetPhase4Probe": {"passed": 7, "failed": 0},
+    "localUsdVault": {"passed": 87, "failed": 0},
+    "pairRouterAffectedPaths": {"passed": 27, "failed": 0},
+    "inventoryUsdVaultQuotes": {"passed": 3, "failed": 0},
+    "fullProtocolInvariants": {
+      "passed": 5,
+      "failed": 0,
+      "calls": 10240,
+      "reverts": 0,
+      "discards": 0
+    },
+    "keeperUnit": {"passed": 41, "failed": 0, "optInSkipped": 2},
+    "localKeeperAnvilIntegration": {"passed": 1, "failed": 0},
+    "keeperFinalStatus": "healthy",
+    "keeperHardErrors": 0,
+    "keeperAlerts": 0,
+    "confirmedMaintenanceTransactions": 4,
+    "usdVaultRuntimeBytes": 23832,
+    "usdVaultProjectCeilingBytes": 24000,
+    "usdVaultHeadroomBytes": 168,
+    "singleProcessFullCompile": "RESOURCE_LIMIT_STOPPED_WITHOUT_COMPILER_OR_TEST_FAILURE"
+  },
+  "artifacts": {
+    "anvil-result.json": "d926aa01fb716cdb1ae591dd7421c21e804522dbce198120c6501fcfdd935130",
+    "keeper-health.json": "b4e55dc80906270d27559dd38471162f6a783206dcba97651f7c886d790e231f",
+    "keeper-metrics.prom": "eb571d1e1dd3449fece71dd8cd23dbb02916c795f0a6e168d27deb92b6b22196",
+    "keeper-events.jsonl": "475aa711f52a6f121c212c74773ba4ab6323ec26cfdeda8509dd80c967d4aa52"
+  }
+}

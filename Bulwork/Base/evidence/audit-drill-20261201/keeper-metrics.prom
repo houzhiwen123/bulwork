@@ -1,0 +1,25 @@
+# HELP keeper_health_status Keeper health: 0 starting, 1 healthy, 2 degraded, 3 critical.
+# TYPE keeper_health_status gauge
+keeper_health_status{deployment="local-anvil-e2e"} 2
+# HELP keeper_pending_submission Whether one maintenance transaction is in flight.
+# TYPE keeper_pending_submission gauge
+keeper_pending_submission{deployment="local-anvil-e2e"} 0
+# HELP keeper_last_event_timestamp_seconds Unix time of the most recent event.
+# TYPE keeper_last_event_timestamp_seconds gauge
+keeper_last_event_timestamp_seconds{deployment="local-anvil-e2e"} 1796106572
+# HELP keeper_last_success_timestamp_seconds Unix time of the most recent successful cycle outcome.
+# TYPE keeper_last_success_timestamp_seconds gauge
+keeper_last_success_timestamp_seconds{deployment="local-anvil-e2e"} 1796106572
+# HELP keeper_simulation_hard_errors Unknown deterministic errors in the latest dry-run.
+# TYPE keeper_simulation_hard_errors gauge
+keeper_simulation_hard_errors{deployment="local-anvil-e2e"} 1
+# HELP keeper_events_total Keeper events observed since process start.
+# TYPE keeper_events_total counter
+keeper_events_total{deployment="local-anvil-e2e",event="receipt_confirmed"} 4
+keeper_events_total{deployment="local-anvil-e2e",event="simulation"} 28
+keeper_events_total{deployment="local-anvil-e2e",event="snapshot"} 4
+keeper_events_total{deployment="local-anvil-e2e",event="submission_preflight"} 1
+keeper_events_total{deployment="local-anvil-e2e",event="submitted"} 4
+# HELP keeper_alerts_total Keeper alerts emitted since process start.
+# TYPE keeper_alerts_total counter
+keeper_alerts_total{deployment="local-anvil-e2e",severity="warning"} 4

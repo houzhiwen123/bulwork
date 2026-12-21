@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "classification": "TARGET-PUBLIC-READ-ONLY/BOUNDED-NATURAL-HOLDER-SCAN",
+  "observedAt": "2026-11-29T14:35:46.431Z",
+  "blockTag": "latest",
+  "boundaries": {
+    "candidates": 7,
+    "candidateSource": "existing repository natural-history evidence only",
+    "tokenCount": 30,
+    "currentBondCount": 14,
+    "olderBondCount": 0,
+    "storageMutation": false,
+    "signatures": false,
+    "transactionBroadcast": false
+  },
+  "selected": "0xd7dAAA0648d72AFd2470e5B68B3Cf1c9Fd88c92b",
+  "candidates": [
+    {
+      "address": "0xd7dAAA0648d72AFd2470e5B68B3Cf1c9Fd88c92b",
+      "source": "target real-holder exit and PairRouter history",
+      "positions": [
+        {
+          "kind": "tranche",
+          "class": "JR",
+          "token": "0x1cc60029d6ef7f87ef77cd515267528c562d2b9e",
+          "symbol": "cbBTC-JR-0xb557",
+          "bondId": "0xd6f5d200f9b26fb7163b213bf6208531e2371eedea92e86d9352fe2677a1b557",
+          "maturityDate": "1792695600",
+          "isMature": true,
+          "supply": "7081492348",
+          "claim": "81307",
+          "underlyingBalance": "0",
+          "openPrice": "84015086985250000000000",
+          "closePrice": "81145332071360000000000",
+          "srTrancheRatio": "500000000000000000",
+          "balance": "7081492348"
+        },
+        {
+          "kind": "tranche",
+          "class": "SR",
+          "token": "0x8eb9d18a2f4e9009a9bf6c8f8842196f6a04fd71",
+          "symbol": "cbBTC-SR-0xb442",
+          "bondId": "0xfb1228b03f0161a16052ec43817ee64535977a9fc964461e2fa0021328bbb442",
+          "maturityDate": "1792090800",
+          "isMature": false,
+          "supply": "2252837",
+          "claim": "0",
+          "underlyingBalance": "54",
+          "openPrice": "84247712045150000000000",
+          "closePrice": null,
+          "srTrancheRatio": "500000000000000000",
+          "balance": "38032"
+        },
+        {
+          "kind": "tranche",
+          "class": "JR",
+          "token": "0xe37e4b7cd75cdb9fac3ea2723690665ea259494c",
+          "symbol": "cbBTC-JR-0x083e",
+          "bondId": "0xb6bff824c96fff3c6ebff9a2a17fbcb0f9c5ee9d458333ed2c1bffd1cdc4083e",
+          "maturityDate": "1792090800",
+          "isMature": false,
+          "supply": "1006082",
+          "claim": "0",
+          "underlyingBalance": "27",
+          "openPrice": "76507970021290000000000",
+          "closePrice": null,
+          "srTrancheRatio": "500000000000000000",
+          "balance": "998116"
+        },
+        {
+          "kind": "tranche",
+          "class": "JR",
+          "token": "0x375d7faf44027d7b25c09ab0911659a6321651cc",
+          "symbol": "cbBTC-JR-0x43a0",
+          "bondId": "0xea64a6a3f2038147795d6337ea0619c86a6b8c7e8c6ae4c52e72e16c655943a0",
+          "maturityDate": "1791486000",
+          "isMature": false,
+          "supply": "2548675",
+          "claim": "0",
+          "underlyingBalance": "66",
+          "openPrice": "77269598943560000000000",
+          "closePrice": null,
+          "srTrancheRatio": "500000000000000000",
+          "balance": "2528495"
+        }
+      ],
+      "perpPositionCount": 0,
+      "tranchePositionCount": 4
+    },
+    {
+      "address": "0x5A42a1667D2e9656e364385fB1B982faD805cdCa",
+      "source": "underlying single-asset natural holder",
+      "positions": [
+        {
+          "kind": "perp",
+          "class": "SR",
+          "symbol": "cbBTC-SR",
+          "token": "0x4be28E7597A928835245a10E9161E0c44687b70b",
+          "balance": "8079698498"
+        },
+        {
+          "kind": "perp",
+          "class": "JR",
+          "symbol": "cbBTC-JR",
+          "token": "0x8cd04668292dC32F519972495C179E4f02C0e8AB",
+          "balance": "8524106149"
+        }
+      ],
+      "perpPositionCount": 2,
+      "tranchePositionCount": 0
+    },
+    {
+      "address": "0x11649A794F918508027765f6280c1b396ee59F8f",
+      "source": "router/DEX natural holder",
+      "positions": [],
+      "perpPositionCount": 0,
+      "tranchePositionCount": 0
+    },
+    {
+      "address": "0xf582fC610600836534f59e641c808ab1810866eB",
+      "source": "senior vault natural holder",
+      "positions": [
+        {
+          "kind": "perp",
+          "class": "SR",
+          "symbol": "cbBTC-SR",
+          "token": "0x4be28E7597A928835245a10E9161E0c44687b70b",
+          "balance": "3836138865"
+        },
+        {
+          "kind": "perp",
+          "class": "JR",
+          "symbol": "cbBTC-JR",
+          "token": "0x8cd04668292dC32F519972495C179E4f02C0e8AB",
+          "balance": "2751076490"
+        }
+      ],
+      "perpPositionCount": 2,
+      "tranchePositionCount": 0
+    },
+    {
+      "address": "0x5d13C850F3E8eB925B8aB73155b8d8b610e16E5a",
+      "source": "PairRouter natural deposit/redeem",
+      "positions": [],
+      "perpPositionCount": 0,
+      "tranchePositionCount": 0
+    },
+    {
+      "address": "0x24D02e64D4A2580D570666546aC937aDab2B3e08",
+      "source": "PairRouter natural deposit history",
+      "positions": [
+        {
+          "kind": "perp",
+          "class": "SR",
+          "symbol": "cbBTC-SR",
+          "token": "0x4be28E7597A928835245a10E9161E0c44687b70b",
+          "balance": "150208794964"
+        },
+        {
+          "kind": "perp",
+          "class": "JR",
+          "symbol": "cbBTC-JR",
+          "token": "0x8cd04668292dC32F519972495C179E4f02C0e8AB",
+          "balance": "174161039653"
+        }
+      ],
+      "perpPositionCount": 2,
+      "tranchePositionCount": 0
+    },
+    {
+      "address": "0xba887c8e396F24e0817BE13839850De454aC7e45",
+      "source": "public keeper/vault history",
+      "positions": [],
+      "perpPositionCount": 0,
+      "tranchePositionCount": 0
+    }
+  ]
+}

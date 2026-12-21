@@ -1,0 +1,32 @@
+{
+  "schema": "twofactor-cleanroom/bonds-manager-bond-created-layout/v1",
+  "chainId": 8453,
+  "forkBlock": 54990962,
+  "target": {
+    "bondsManager": "0xe8c13955caED9c009fd2b335A10986407958fde3",
+    "eventSignature": "BondCreated(bytes32,address,uint64,uint64,address,address,uint256)",
+    "topic0": "0xfac2dd8c87748a58b4fff414cd12defff6d76fc0dfca0af352480a0c5a8190c9",
+    "indexedInputs": ["bondID"],
+    "dataTypes": ["address", "uint64", "uint64", "address", "address", "uint256"],
+    "rawEventEvidence": "evidence/round6_lazy_issue_probes.log:75",
+    "publicAbiEvidence": "/private/tmp/twofactor-target-abis-20261127/bonds_manager.json"
+  },
+  "observedLog": {
+    "bondID": "0xff73192993e9aaaf7db24d86d5156c9c9eac5bfeadff2a6ffc2fd3bd8e74181b",
+    "underlying": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf",
+    "srTrancheRatio": "500000000000000000",
+    "maturityDate": "1796929200",
+    "senior": "0x1b33Fea0a5f8685Cba207A2aC06426427FE2d2B1",
+    "junior": "0xe027B0A154347546cfFDa5cbcb71A61038738538",
+    "openPrice": "74829406457960000000000",
+    "topicCount": 2,
+    "dataWordCount": 6
+  },
+  "local": {
+    "regression": "test/BondsManager.t.sol:testCreateBondEmitsTargetBondCreatedLayout",
+    "expectedTopicCount": 2,
+    "expectedDataTypes": ["address", "uint64", "uint64", "address", "address", "uint256"]
+  },
+  "classification": "TARGET_CONFIRMED_FIXED_FORK_AND_PUBLIC_ABI",
+  "historicalReceiptReplayed": false
+}

@@ -1,0 +1,268 @@
+{
+  "attestations": {
+    "controller": {
+      "implementation": "0xce256071b01bea76332a09f725edae909e242134",
+      "implementationCodeHash": "0xce3ec152f6fefef527cc22a30e688b904aa0dd41316845143c92ab18a2bcfa8f",
+      "proxyCodeHash": "0x37ba96528e813fab18572e9a5a617005ef9489bea0f1e0add0b3e56be1af3476"
+    },
+    "juniorVault": {
+      "implementation": "0x5844a8040967915034bfd5842bac0bf60002fbb0",
+      "implementationCodeHash": "0x061ae97788cc1da4e00d0bbd6ed3ff3b13dd6819c298116ead6ab66165615391",
+      "proxyCodeHash": "0xc82f65617a85ec1145e758b5bdaf6f5b868e6c72fefbe4b20f6687bc1c196d2f"
+    },
+    "seniorVault": {
+      "implementation": "0x5844a8040967915034bfd5842bac0bf60002fbb0",
+      "implementationCodeHash": "0x061ae97788cc1da4e00d0bbd6ed3ff3b13dd6819c298116ead6ab66165615391",
+      "proxyCodeHash": "0x03a4b896c7d929838e296836326eed755d5eedb922eccb43559b35ac334f3c35"
+    },
+    "usdVault": {
+      "implementation": "0x8d09208c4ed184a6c88c45e356a4b49a2f8f7da2",
+      "implementationCodeHash": "0x36807a22ab31531176e610b2d3b43c15fdd89c94a49cc9b8533e8e91d4db33f0",
+      "proxyCodeHash": "0x7578a247f73cb6967beaf55cce1d7d85e10bc26c4f2c8eac6ae900762c37911e"
+    }
+  },
+  "blockHash": "0x0758b39dc3edc896555dd7908a6aa49a01d5adf5e4f6497e24d90c28e09457a4",
+  "blockNumber": 12,
+  "blockTimestamp": 1800000005,
+  "chainId": 31337,
+  "classification": "LOCAL-CLEANROOM/BNB-DESIGN",
+  "contracts": {
+    "canonicalBalancer": "0x1149058B0e105250B6794f2fd7Cb04530Af52122",
+    "controller": "0x00490D1AE862AAa4a202AB920d709905738eA519",
+    "dexPool": "0x2a30B4E402a9F4Ea430a2BdF7f822635dfCc335b",
+    "dexStrategy": "0xCBCF3F98B8Db46A307031a985B5541f9E08a5C5a",
+    "feePolicy": "0xd740B8DB0f9eB73CD9D22f7b78D36439B9b701d1",
+    "firstBondJr": "0x801eA55226500767c17f2ECad781874D36c58f63",
+    "firstBondSr": "0xB3A67d91E4fc0f498AB220CE2dd33ef9c6fc9930",
+    "genesisSeeder": "0xf4464c454197b9B8D894E0d7928F4B29243c0316",
+    "inventory": "0x59e12df999B77599415308237e60a07e89642876",
+    "issuer": "0xa999Af8FC10d8392764630Da244306A2629f3932",
+    "jrVault": "0x6335066390B13fF33463010d95651F091FA6f6eE",
+    "manager": "0x0C7F7040BBfc098538fF17E05c1863f213d11978",
+    "pairRouter": "0xf757C3061436CBf27C391376C40A1e55e6614890",
+    "perpJr": "0x76E3BE981B98A2de7e83622a2E696C778ba98429",
+    "perpSr": "0x22fe506a68E8965F6e3f4FD9ff0F39d093a27B53",
+    "rolloverPlanGuard": "0x069f18E8C27A01E6a70d46Ee1C8F4657E20f09Ea",
+    "srVault": "0x0A0a92aEFB45C1578A6f9639b81406272057cE52",
+    "underlying": "0x6b182f1488E8EfEb2Eb298155ed5Bd7FF8A14042",
+    "underlyingOracle": "0x55EB3F05725579313D96873983F9d1b00196629c",
+    "underlyingRouter": "0x96F9b5372905A2B38789B095a19C42B3F2078F23",
+    "usd": "0x8839162925f57841cC9720586eF3245D36d32d0D",
+    "usdOracle": "0x09183Cc06796Ba9A76D06094FcbB5885B31ddCbF",
+    "usdRouter": "0x858Ae8CbFD7058732a2a4B36B29d2D5680f32019",
+    "usdVault": "0x28Be439dAad5EC89eD8bD759168D443a9EC733F4"
+  },
+  "identities": {
+    "canonicalBalancer": {
+      "address": "0x1149058b0e105250b6794f2fd7cb04530af52122",
+      "kind": "contract",
+      "runtimeCodeBytes": 7378,
+      "runtimeCodeHash": "0xdc36d2b35beb7faac2254dc1bed9ea618117560ebae3657e5d518f58c2b1c3bf"
+    },
+    "controller": {
+      "address": "0x00490d1ae862aaa4a202ab920d709905738ea519",
+      "implementation": "0xce256071b01bea76332a09f725edae909e242134",
+      "implementationCodeBytes": 22461,
+      "implementationCodeHash": "0xce3ec152f6fefef527cc22a30e688b904aa0dd41316845143c92ab18a2bcfa8f",
+      "kind": "proxy",
+      "runtimeCodeBytes": 787,
+      "runtimeCodeHash": "0x37ba96528e813fab18572e9a5a617005ef9489bea0f1e0add0b3e56be1af3476"
+    },
+    "dexPool": {
+      "address": "0x2a30b4e402a9f4ea430a2bdf7f822635dfcc335b",
+      "kind": "contract",
+      "runtimeCodeBytes": 3047,
+      "runtimeCodeHash": "0xb350d6447d026351372a611e76576b3b84dbe64300c2ae7b42c2551837de284b"
+    },
+    "dexStrategy": {
+      "address": "0xcbcf3f98b8db46a307031a985b5541f9e08a5c5a",
+      "kind": "contract",
+      "runtimeCodeBytes": 4595,
+      "runtimeCodeHash": "0xc82951483ebf47dbf1f589a47e0102b3d65615d62a80675893b210605410910d"
+    },
+    "feePolicy": {
+      "address": "0xd740b8db0f9eb73cd9d22f7b78d36439b9b701d1",
+      "implementation": "0x5dc37d38ece3d0aa7313d6ac29c6545a870a04dc",
+      "implementationCodeBytes": 8943,
+      "implementationCodeHash": "0xb2994814d91a46683e88ca36da903d49e44fafdd4de2362ec92e97676c944de6",
+      "kind": "proxy",
+      "runtimeCodeBytes": 787,
+      "runtimeCodeHash": "0xdd9adad589966120fd210715d2345640ebf9ab11a303439433bcbb9fd51184c2"
+    },
+    "firstBondJr": {
+      "address": "0x801ea55226500767c17f2ecad781874d36c58f63",
+      "kind": "contract",
+      "runtimeCodeBytes": 45,
+      "runtimeCodeHash": "0xb97b635cc3fb04e8508866ececa479565617fddaa4a55220da2174f420f170c7"
+    },
+    "firstBondSr": {
+      "address": "0xb3a67d91e4fc0f498ab220ce2dd33ef9c6fc9930",
+      "kind": "contract",
+      "runtimeCodeBytes": 45,
+      "runtimeCodeHash": "0xb97b635cc3fb04e8508866ececa479565617fddaa4a55220da2174f420f170c7"
+    },
+    "genesisSeeder": {
+      "address": "0xf4464c454197b9b8d894e0d7928f4b29243c0316",
+      "kind": "contract",
+      "runtimeCodeBytes": 5438,
+      "runtimeCodeHash": "0xef28b3cc6b9313d13fb9136efc1891ca7f698ae11d0657a4ece67673ec2545fa"
+    },
+    "inventory": {
+      "address": "0x59e12df999b77599415308237e60a07e89642876",
+      "kind": "contract",
+      "runtimeCodeBytes": 2604,
+      "runtimeCodeHash": "0x5b59c86fd7895d4740f7c2624b378476f051a0037cfeb83dd20c6dba93eacd43"
+    },
+    "issuer": {
+      "address": "0xa999af8fc10d8392764630da244306a2629f3932",
+      "implementation": "0x2358bf280ef1362723c891faee9aa6720f8b7e0a",
+      "implementationCodeBytes": 4036,
+      "implementationCodeHash": "0xbebec34c677ef2f30060d9a9f5ae1eeeed9f98d50baee9bd198f454504a40080",
+      "kind": "proxy",
+      "runtimeCodeBytes": 787,
+      "runtimeCodeHash": "0xe932a9d802a88b19848d6edd61c269f5bbbb8c7be134ec8f406b57b5e82c694d"
+    },
+    "jrVault": {
+      "address": "0x6335066390b13ff33463010d95651f091fa6f6ee",
+      "implementation": "0x5844a8040967915034bfd5842bac0bf60002fbb0",
+      "implementationCodeBytes": 11806,
+      "implementationCodeHash": "0x061ae97788cc1da4e00d0bbd6ed3ff3b13dd6819c298116ead6ab66165615391",
+      "kind": "proxy",
+      "runtimeCodeBytes": 787,
+      "runtimeCodeHash": "0xc82f65617a85ec1145e758b5bdaf6f5b868e6c72fefbe4b20f6687bc1c196d2f"
+    },
+    "manager": {
+      "address": "0x0c7f7040bbfc098538ff17e05c1863f213d11978",
+      "implementation": "0xfc14a3000713f07c3b16b1e22125a67949d67bd8",
+      "implementationCodeBytes": 13325,
+      "implementationCodeHash": "0x11031ee55393d9d444d9b60000679b11be5787babaa1d4b4629f8bf1be25e336",
+      "kind": "proxy",
+      "runtimeCodeBytes": 787,
+      "runtimeCodeHash": "0x520040310964a0ca8ff98ac84b1f46839488f4e6a5c324b29fedde6929993c55"
+    },
+    "pairRouter": {
+      "address": "0xf757c3061436cbf27c391376c40a1e55e6614890",
+      "kind": "contract",
+      "runtimeCodeBytes": 10106,
+      "runtimeCodeHash": "0x8348fa349535d1b91df2c6ffa8ce70623a3ca1709682b19ecb3fe79bb8e6107f"
+    },
+    "perpJr": {
+      "address": "0x76e3be981b98a2de7e83622a2e696c778ba98429",
+      "kind": "contract",
+      "runtimeCodeBytes": 14746,
+      "runtimeCodeHash": "0x84860eb8bdcd0bc4aa5a8bac69ec12525d41660fac80deaeeb5d9ecbdd46bdfb"
+    },
+    "perpSr": {
+      "address": "0x22fe506a68e8965f6e3f4fd9ff0f39d093a27b53",
+      "kind": "contract",
+      "runtimeCodeBytes": 14594,
+      "runtimeCodeHash": "0x88a99b7d3529580b581d04438d7f495252199389e2aa792e9d9cb5fab98549b9"
+    },
+    "rolloverPlanGuard": {
+      "address": "0x069f18e8c27a01e6a70d46ee1c8f4657e20f09ea",
+      "kind": "contract",
+      "runtimeCodeBytes": 4854,
+      "runtimeCodeHash": "0xd9fc7dc8771037f58c94e67084f184bfb152c73e1bd5c0e9a6284447d31c37d2"
+    },
+    "srVault": {
+      "address": "0x0a0a92aefb45c1578a6f9639b81406272057ce52",
+      "implementation": "0x5844a8040967915034bfd5842bac0bf60002fbb0",
+      "implementationCodeBytes": 11806,
+      "implementationCodeHash": "0x061ae97788cc1da4e00d0bbd6ed3ff3b13dd6819c298116ead6ab66165615391",
+      "kind": "proxy",
+      "runtimeCodeBytes": 787,
+      "runtimeCodeHash": "0x03a4b896c7d929838e296836326eed755d5eedb922eccb43559b35ac334f3c35"
+    },
+    "underlying": {
+      "address": "0x6b182f1488e8efeb2eb298155ed5bd7ff8a14042",
+      "kind": "contract",
+      "runtimeCodeBytes": 1810,
+      "runtimeCodeHash": "0xab4512b91025f25d0b9f001f2c34d254c7a63ead11e50438eec5eccc6a554747"
+    },
+    "underlyingOracle": {
+      "address": "0x55eb3f05725579313d96873983f9d1b00196629c",
+      "kind": "contract",
+      "runtimeCodeBytes": 226,
+      "runtimeCodeHash": "0x61d12b4b41ce08f0283f54b28a36dc88ca89c7ad4de8998b10a54ce6c49a579e"
+    },
+    "underlyingRouter": {
+      "address": "0x96f9b5372905a2b38789b095a19c42b3f2078f23",
+      "kind": "contract",
+      "runtimeCodeBytes": 4323,
+      "runtimeCodeHash": "0x3dfc8b7f50af35658d2da3beb572f49a3be308bcd376459255a6093a5b41ed12"
+    },
+    "usd": {
+      "address": "0x8839162925f57841cc9720586ef3245d36d32d0d",
+      "kind": "contract",
+      "runtimeCodeBytes": 1810,
+      "runtimeCodeHash": "0x5ade90d229c5d08d5a2fb7a31b431b0d54d56f834a93524bf61dfddb25d643fc"
+    },
+    "usdOracle": {
+      "address": "0x09183cc06796ba9a76d06094fcbb5885b31ddcbf",
+      "kind": "contract",
+      "runtimeCodeBytes": 226,
+      "runtimeCodeHash": "0x61d12b4b41ce08f0283f54b28a36dc88ca89c7ad4de8998b10a54ce6c49a579e"
+    },
+    "usdRouter": {
+      "address": "0x858ae8cbfd7058732a2a4b36b29d2d5680f32019",
+      "kind": "contract",
+      "runtimeCodeBytes": 6341,
+      "runtimeCodeHash": "0x4038a782d334a3ae39ba0266924aaf60bb428aaf000cfc913b75e880150649f8"
+    },
+    "usdVault": {
+      "address": "0x28be439daad5ec89ed8bd759168d443a9ec733f4",
+      "implementation": "0x8d09208c4ed184a6c88c45e356a4b49a2f8f7da2",
+      "implementationCodeBytes": 22673,
+      "implementationCodeHash": "0x36807a22ab31531176e610b2d3b43c15fdd89c94a49cc9b8533e8e91d4db33f0",
+      "kind": "proxy",
+      "runtimeCodeBytes": 787,
+      "runtimeCodeHash": "0x7578a247f73cb6967beaf55cce1d7d85e10bc26c4f2c8eac6ae900762c37911e"
+    }
+  },
+  "roles": {
+    "admin": "0x00000000000000000000000000000000000A11cE",
+    "keeper": "0x00000000000000000000000000000000000A11cE"
+  },
+  "rpcUrl": "http://127.0.0.1:58179",
+  "schemaVersion": 2,
+  "wiring": {
+    "bondSystem": {
+      "firstBondJr": "0x801eA55226500767c17f2ECad781874D36c58f63",
+      "firstBondSr": "0xB3A67d91E4fc0f498AB220CE2dd33ef9c6fc9930",
+      "fixedTermBonds": [
+        {
+          "junior": "0x801eA55226500767c17f2ECad781874D36c58f63",
+          "senior": "0xB3A67d91E4fc0f498AB220CE2dd33ef9c6fc9930"
+        }
+      ],
+      "issuer": "0xa999Af8FC10d8392764630Da244306A2629f3932",
+      "manager": "0x0C7F7040BBfc098538fF17E05c1863f213d11978",
+      "underlying": "0x6b182f1488E8EfEb2Eb298155ed5Bd7FF8A14042",
+      "underlyingOracle": "0x55EB3F05725579313D96873983F9d1b00196629c"
+    },
+    "controller": {
+      "canonicalBalancer": "0x1149058B0e105250B6794f2fd7Cb04530Af52122",
+      "feePolicy": "0xd740B8DB0f9eB73CD9D22f7b78D36439B9b701d1",
+      "issuer": "0xa999Af8FC10d8392764630Da244306A2629f3932",
+      "perpJr": "0x76E3BE981B98A2de7e83622a2E696C778ba98429",
+      "perpSr": "0x22fe506a68E8965F6e3f4FD9ff0F39d093a27B53",
+      "planner": "0x069f18E8C27A01E6a70d46Ee1C8F4657E20f09Ea",
+      "underlying": "0x6b182f1488E8EfEb2Eb298155ed5Bd7FF8A14042"
+    },
+    "routing": {
+      "dexPool": "0x2a30B4E402a9F4Ea430a2BdF7f822635dfCc335b",
+      "pairRouter": "0xf757C3061436CBf27C391376C40A1e55e6614890",
+      "underlyingRouter": "0x96F9b5372905A2B38789B095a19C42B3F2078F23",
+      "usdRouter": "0x858Ae8CbFD7058732a2a4B36B29d2D5680f32019"
+    },
+    "vaults": {
+      "dexStrategy": "0xCBCF3F98B8Db46A307031a985B5541f9E08a5C5a",
+      "inventory": "0x59e12df999B77599415308237e60a07e89642876",
+      "juniorVault": "0x6335066390B13fF33463010d95651F091FA6f6eE",
+      "seniorVault": "0x0A0a92aEFB45C1578A6f9639b81406272057cE52",
+      "usd": "0x8839162925f57841cC9720586eF3245D36d32d0D",
+      "usdOracle": "0x09183Cc06796Ba9A76D06094FcbB5885B31ddCbF",
+      "usdVault": "0x28Be439dAad5EC89eD8bD759168D443a9EC733F4"
+    }
+  }
+}

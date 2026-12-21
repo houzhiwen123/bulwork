@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "classification": "LOCAL-CLEANROOM/MANUAL-WALLET-ACCEPTANCE",
+  "releaseStatus": "NOT_ACCEPTED",
+  "cases": [
+    { "id": "wc-qr-creation", "status": "NOT_RUN" },
+    { "id": "wc-user-cancellation", "status": "NOT_RUN" },
+    { "id": "wc-expired-qr", "status": "NOT_RUN" },
+    { "id": "wc-session-reconnect", "status": "NOT_RUN" },
+    { "id": "wc-session-deletion", "status": "NOT_RUN" },
+    { "id": "wc-account-scope", "status": "NOT_RUN" },
+    { "id": "wc-chain-mismatch", "status": "NOT_RUN" },
+    { "id": "wc-switch-rejection", "status": "NOT_RUN" },
+    { "id": "wc-mobile-background", "status": "NOT_RUN" },
+    { "id": "wc-transport-loss", "status": "NOT_RUN" },
+    { "id": "hw-locked-device", "status": "NOT_RUN" },
+    { "id": "hw-connection-rejection", "status": "NOT_RUN" },
+    { "id": "hw-approval-review", "status": "NOT_RUN" },
+    { "id": "hw-protocol-review", "status": "NOT_RUN" },
+    { "id": "hw-user-rejection", "status": "NOT_RUN" },
+    { "id": "hw-blind-signing-disabled", "status": "NOT_RUN" },
+    { "id": "hw-disconnect-mid-flow", "status": "NOT_RUN" },
+    { "id": "hw-two-approvals", "status": "NOT_RUN" },
+    { "id": "hw-wrong-network", "status": "NOT_RUN" },
+    { "id": "hw-version-matrix", "status": "NOT_RUN" }
+  ]
+}
+

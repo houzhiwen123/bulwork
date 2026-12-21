@@ -1,0 +1,47 @@
+{
+  "schema": "target-perp-usd-swap-router-compatibility/v1",
+  "classification": "TARGET-CONFIRMED black-box behavior plus LOCAL-CLEANROOM implementation",
+  "target": {
+    "chainId": 8453,
+    "block": 54990962,
+    "address": "0x1825A3df923A162fC57EE60A4CdE135157a26e06",
+    "runtimeCodehash": "0xfb000f67f159a082a0adfdb81b13cf80cbf05dfb4bc14594b5060d3f2b344452",
+    "abiSha256": "2bb1276074c6e1f9b30eb8342eed52c5d90a5dbb2fb3d1b85aa8bf98e156448a"
+  },
+  "safetyBoundary": {
+    "publicReadOnlyRpc": true,
+    "localMocks": true,
+    "dealOrStoreTargetMutation": false,
+    "walletOrPrivateKey": false,
+    "signedOrBroadcastTransactions": false
+  },
+  "functions": [
+    {"name": "swapPerpToUsd", "status": "EXACT_1_TO_1"},
+    {"name": "swapUsdToPerp", "status": "EXACT_1_TO_1"}
+  ],
+  "abi": {
+    "functions": "2/2 exact signatures, outputs and mutability",
+    "events": "0/0",
+    "errors": "3/3 exact signatures and selectors"
+  },
+  "observations": {
+    "healthCheckFirstWhenEnabled": true,
+    "healthCheckSkippedWhenDisabled": true,
+    "callsMaxFillable": false,
+    "callsTradeForZeroInput": true,
+    "controllerMinimums": 0,
+    "finalMinimumInclusive": true,
+    "slippageCheckBeforeOutputTransfer": true,
+    "approvalAmount": "uint256.max when required allowance is insufficient",
+    "partialFillResidualRemainsOnRouter": true
+  },
+  "tests": {
+    "targetFork": {"path": "evidence/probe-tests/PerpUsdSwapRouterTargetProbe.t.sol", "passed": 10, "failed": 0},
+    "local": {"path": "test/PerpUsdSwapRouter.t.sol", "passed": 6, "failed": 0}
+  },
+  "localRuntimeBytes": 2202,
+  "preservedUnknowns": [
+    "PairRouter original Solidity signatures",
+    "natural-history direct Controller mint2 usage path"
+  ]
+}

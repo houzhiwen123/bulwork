@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "classification": "LOCAL-CLEANROOM/BNB-DESIGN/FULL-SYSTEM-REHEARSAL",
+  "status": "PASS",
+  "repositoryHead": "d9f4144adad34f0803e38db09107a02294703d48",
+  "worktreeState": "UNCOMMITTED-ACCEPTANCE-HARNESS",
+  "chainId": 31337,
+  "deploymentComponents": 24,
+  "lifecycleTests": {
+    "fullProtocolDeployment": { "passed": 3, "failed": 0 },
+    "threeVaultLifecycle": { "passed": 1, "failed": 0 },
+    "operationalStateful": { "passed": 13, "failed": 0, "invariantCalls": 12288 }
+  },
+  "frontend": {
+    "status": "PASS",
+    "transactionCounts": {
+      "protocolWallet": 4,
+      "routerDex": 15,
+      "directVault": 14,
+      "total": 33
+    }
+  },
+  "keeper": {
+    "dryRunTask": "controller_rebalance",
+    "submittedTasks": [
+      "controller_rebalance",
+      "controller_upkeep",
+      "controller_upkeep",
+      "controller_rollover"
+    ],
+    "idleAfterRebalance": true,
+    "rpcFailovers": 1
+  },
+  "localRegression": {
+    "passed": 415,
+    "failed": 0,
+    "skipped": 47,
+    "excludedTargetForkContracts": 8
+  },
+  "safetyBoundary": {
+    "loopbackOnly": true,
+    "privateKeysRead": 0,
+    "signaturesRequested": 0,
+    "publicTransactions": 0
+  }
+}

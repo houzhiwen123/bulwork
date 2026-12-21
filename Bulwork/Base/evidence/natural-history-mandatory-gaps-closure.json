@@ -1,0 +1,49 @@
+{
+  "classification": "BOUNDED_PUBLIC_HISTORY_UNKNOWN",
+  "date": "2026-11-27",
+  "chainId": 8453,
+  "productionChanged": false,
+  "directMint2": {
+    "controller": "0x682F3a053B0260daD4EbEee3924B1618B330A200",
+    "selector": "0x4ae1f92d",
+    "range": {"fromBlock": 52900000, "toBlock": 58230811},
+    "completeOpFeesSubset": {
+      "transactions": 235,
+      "topLevelFlashMint2": 8,
+      "topLevelMint2": 0,
+      "rpcCalls": 343
+    },
+    "transferRoute": {
+      "reserveSampleBoundaries": 108,
+      "sampledTranches": 15,
+      "smokeBlocks": 50000,
+      "smokeTransferLogs": 18,
+      "smokeTransactions": 4,
+      "smokeMint2": 0,
+      "fullScanComplete": false,
+      "failure": "public archive RPC HTTP 403"
+    },
+    "freshOfficialEndpointCheck": {
+      "blocksRequested": 50000,
+      "coverage": false,
+      "failure": "HTTP 429 on first eth_getLogs"
+    },
+    "status": "UNKNOWN"
+  },
+  "pairRouterDepositLayout": {
+    "router": "0x97c521D21468022E205d8A57b2fcaeE33d6714d6",
+    "selector": "0x0176cb45",
+    "successfulNaturalVectors": 5,
+    "staticLayout": "address,address,address,uint256[12],bool",
+    "recipientParameter": false,
+    "settlement": "msg.sender",
+    "vectors": [
+      {"transactionHash":"0xb9a6c480839f914adaadc8c879abb0198fad386a7ef54768cecfc8ca9c21925c","blockNumber":52391821,"transactionIndex":97,"usdIn":0,"receiptStatus":1},
+      {"transactionHash":"0x9332e8818524e3e791f77877df8e1bfca3017483af3aaeaf017ca12c641456f7","blockNumber":52951098,"transactionIndex":93,"usdIn":0,"receiptStatus":1},
+      {"transactionHash":"0x0207d15ffae77295be006823bea466e5679bf989811ca86857561e766316b0da","blockNumber":54157868,"transactionIndex":11,"usdIn":0,"receiptStatus":1},
+      {"transactionHash":"0x4bbc45acaac6617d28c7c13feaa79b14aa8243c9a611ca224ed853e2d80640fa","blockNumber":54159138,"transactionIndex":6,"usdIn":0,"receiptStatus":1},
+      {"transactionHash":"0x32132f8b4bac7260ff0f7948c55b2eb6de167777b07ae946a7b2e8e466ced4ac","blockNumber":57014359,"transactionIndex":3,"usdIn":14290000,"receiptStatus":1}
+    ],
+    "status": "TARGET_CONFIRMED_RUNTIME_LAYOUT"
+  }
+}

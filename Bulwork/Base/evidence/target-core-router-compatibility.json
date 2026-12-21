@@ -1,0 +1,49 @@
+{
+  "schema": "target-core-router-compatibility/v1",
+  "classification": "TARGET-CONFIRMED black-box behavior plus LOCAL-CLEANROOM implementation",
+  "target": {
+    "chainId": 8453,
+    "block": 54990962,
+    "address": "0xE0940da48d4E16469F348173af5089AFD83FfF79",
+    "runtimeCodehash": "0x43c7c89c37805ec98093acec5c7b31acdcd6e5e07f80762fb53c2eef45beef06",
+    "abiSha256": "cab92cbbe0e0976301dc1f14e1fcaa3054dbef4071a33d0673cec8432db18ecf"
+  },
+  "safetyBoundary": {
+    "publicReadOnlyRpc": true,
+    "localMocks": true,
+    "dealOrStoreTargetMutation": false,
+    "walletOrPrivateKey": false,
+    "signedOrBroadcastTransactions": false
+  },
+  "functions": [
+    {"name": "flashMint2", "status": "EXACT_1_TO_1"},
+    {"name": "flashRedeem2", "status": "EXACT_1_TO_1"},
+    {"name": "mint2", "status": "EXACT_1_TO_1"},
+    {"name": "redeem2", "status": "EXACT_1_TO_1"},
+    {"name": "redeem3", "status": "EXACT_1_TO_1"},
+    {"name": "trancheAndMint", "status": "EXACT_1_TO_1"}
+  ],
+  "abi": {
+    "functions": "6/6 exact signatures, outputs and mutability",
+    "events": "0/0",
+    "errors": "3/3 exact signatures and selectors"
+  },
+  "observations": {
+    "postDrBoundsInclusive": true,
+    "postDrCheckAfterOutputTransfers": true,
+    "approvalAmount": "uint256.max when current allowance is insufficient",
+    "redeem3DuplicateBondZeroCall": true,
+    "redeem3ReturnsResidualTranches": true,
+    "trancheAndMintBothFalseReturnsBothTranches": true,
+    "trancheAndMintRouterValidatesDepositToken": false
+  },
+  "tests": {
+    "targetFork": {"path": "evidence/probe-tests/CoreRouterTargetProbe.t.sol", "passed": 11, "failed": 0},
+    "local": {"path": "test/Router.t.sol", "passed": 7, "failed": 0}
+  },
+  "localRuntimeBytes": 7968,
+  "preservedUnknowns": [
+    "PairRouter original Solidity signatures",
+    "natural-history direct Controller mint2 usage path"
+  ]
+}

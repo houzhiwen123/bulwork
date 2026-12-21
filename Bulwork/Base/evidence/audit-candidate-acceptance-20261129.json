@@ -1,0 +1,81 @@
+{
+  "classification": "LOCAL_CLEANROOM_AUDIT_CANDIDATE_ACCEPTANCE",
+  "date": "2026-11-29",
+  "sourceCommit": "20a776dc877ee21c234d6e2e8246a63a9e5d2c65",
+  "branch": "codex/target-admin-abi-closure",
+  "toolchain": {
+    "solidity": "0.8.24",
+    "forge": "1.6.0-v1.7.0",
+    "forgeCommit": "f83bad912a9dba7bf0371def1e70bb1896048356",
+    "viaIr": true
+  },
+  "safetyBoundary": {
+    "publicBaseReadOnly": true,
+    "walletUsed": false,
+    "privateKeyUsed": false,
+    "signedOrBroadcast": false,
+    "targetStateMutated": false
+  },
+  "tests": {
+    "local": {
+      "passed": 414,
+      "failed": 0,
+      "rpcGatedSkippedThenSeparatelyPassed": 2
+    },
+    "targetOrdinaryDifferential": {
+      "passed": 54,
+      "failed": 0,
+      "surveyGatedSkippedThenSeparatelyPassed": 8
+    },
+    "targetSurveys": {
+      "passed": 8,
+      "failed": 0
+    },
+    "plannerUnpairedTargetProbe": {
+      "passed": 2,
+      "failed": 0
+    },
+    "pairRouterTargetProbe": {
+      "passed": 5,
+      "failed": 0
+    },
+    "totalPassingInvocations": 483,
+    "totalFailures": 0,
+    "unresolvedSkips": 0,
+    "invariantConfig": {
+      "runs": 64,
+      "depth": 32,
+      "reverts": 0,
+      "discards": 0
+    }
+  },
+  "runtimeBytes": {
+    "PerpController": 22461,
+    "UsdVault": 22673,
+    "UnderlyingPerpVault": 11806,
+    "PerpJuniorToken": 14746,
+    "PerpToken": 14594,
+    "BondsManager": 13325,
+    "PairRouter": 10106,
+    "Inventory": 8377
+  },
+  "gates": {
+    "runtimeSizePolicy": "PASS",
+    "controllerStorage84Of84": "PASS",
+    "usdVaultAppendOnlyStorage": "PASS",
+    "underlyingVaultStorage": "PASS",
+    "underlyingVaultAbi": "PASS",
+    "pairRouterNaturalVectors": "PASS",
+    "forgeFmt": "PASS",
+    "gitDiffCheck": "PASS"
+  },
+  "targetFunctionLedger": {
+    "targetRows": 395,
+    "exact1To1": 373,
+    "confirmedDivergence": 19,
+    "unknown": 3,
+    "unimplemented": 0,
+    "localOnly": 11
+  },
+  "verdict": "PASS_AS_AUDIT_CANDIDATE_NOT_PRODUCTION_READY"
+}

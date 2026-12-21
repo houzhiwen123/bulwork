@@ -1,0 +1,106 @@
+{
+  "classification": "TARGET-CONFIRMED / bounded natural transaction replay",
+  "chainId": 8453,
+  "target": {
+    "controllerProxy": "0x682F3a053B0260daD4EbEee3924B1618B330A200",
+    "controllerProxyCodehash": "0x2439ee0ade6a1d06e3704a98bcd13ba2efd1426e8bf25d3456caa16f741f2e2e",
+    "controllerImplementation": "0x16e324BAe2098317477129a5E71f770bFf51f02a",
+    "controllerImplementationCodehash": "0xc18d3bcb6fb9e0f54b93f7d431901e13ee879a86502da786841e2f12d9606e31"
+  },
+  "method": {
+    "forkMode": "exact transaction prestate",
+    "execution": "vm.transact(transactionHash)",
+    "storageMutation": false,
+    "walletOrBroadcast": false,
+    "targetSourceRead": false,
+    "boundedArchivedVectors": 5
+  },
+  "formulaAssertions": {
+    "reserveValue": "idleUnderlying + sum(trancheValue)",
+    "jrVm": "floor((idleUnderlying * 1e18 + sum(trancheValue * volatilityMultiplier)) / reserveValue)",
+    "subDRAndVmDR": "target public computeDRs matches public state per wei"
+  },
+  "vectors": [
+    {
+      "label": "senior_vault_flash_mint",
+      "transactionHash": "0x07114c7e3baca7be676b961fe55548e688f830b0a6d99116cdc04c25b8c542ff",
+      "blockNumber": 51753826,
+      "transactionIndex": 26,
+      "jrSupplyDelta": "0",
+      "jrReserveValueDelta": "0",
+      "jrIdleUnderlyingDelta": "0",
+      "jrVmDelta": "0",
+      "subDRDelta": "-9413010858454665",
+      "vmDRDelta": "0",
+      "postVmDR": "997801289674796603",
+      "trancheFingerprintUnchanged": true
+    },
+    {
+      "label": "junior_vault_flash_mint",
+      "transactionHash": "0x8eda4df97e08f8afc1d16ac0685f0d47527ebde30fbd4bbc8b5c177c97e778e0",
+      "blockNumber": 51777393,
+      "transactionIndex": 141,
+      "jrSupplyDelta": "72081351896",
+      "jrReserveValueDelta": "856406",
+      "jrIdleUnderlyingDelta": "856406",
+      "jrVmDelta": "-14090026593612867",
+      "subDRDelta": "44860910937358151",
+      "vmDRDelta": "-10567519947851530",
+      "postVmDR": "991639223764435075",
+      "trancheFingerprintUnchanged": true
+    },
+    {
+      "label": "junior_vault_flash_redeem",
+      "transactionHash": "0x3562298f878658f89d970f77da8bc7ae8c0e0d14fa389ee6f794c8b814e9259b",
+      "blockNumber": 52543960,
+      "transactionIndex": 64,
+      "jrSupplyDelta": "-244104743210",
+      "jrReserveValueDelta": "-2896806",
+      "jrIdleUnderlyingDelta": "-2896806",
+      "jrVmDelta": "6584008069457485",
+      "subDRDelta": "-21267662808068706",
+      "vmDRDelta": "4938006053327615",
+      "postVmDR": "999558697998811684",
+      "trancheFingerprintUnchanged": true
+    },
+    {
+      "label": "junior_single_asset_router_deposit",
+      "transactionHash": "0x14d7b798cfd88264135cc1e343c6d4cdb0ce45ab461a9d9c1adae64b449361fa",
+      "blockNumber": 53372806,
+      "transactionIndex": 52,
+      "jrSupplyDelta": "14411197784",
+      "jrReserveValueDelta": "166464",
+      "jrIdleUnderlyingDelta": "166464",
+      "jrVmDelta": "-186044637696689",
+      "subDRDelta": "569412556883804",
+      "vmDRDelta": "-139533478307400",
+      "postVmDR": "1002746416740027322",
+      "trancheFingerprintUnchanged": true
+    },
+    {
+      "label": "usd_pair_router_dual_vault_deposit",
+      "transactionHash": "0x9332e8818524e3e791f77877df8e1bfca3017483af3aaeaf017ca12c641456f7",
+      "blockNumber": 52951098,
+      "transactionIndex": 93,
+      "jrSupplyDelta": "3991757196",
+      "jrReserveValueDelta": "46799",
+      "jrIdleUnderlyingDelta": "46799",
+      "jrVmDelta": "-72203109897316",
+      "subDRDelta": "36753520686977",
+      "vmDRDelta": "-54152332436525",
+      "postVmDR": "1002894667332216205",
+      "trancheFingerprintUnchanged": true,
+      "note": "Dual-vault product flow, not a no-Controller control; archived arguments include jrUnderlyingIn=46799."
+    }
+  ],
+  "conclusion": {
+    "targetConfirmed": "All selected Junior-changing Vault/Router vectors changed idle underlying by exactly the Junior reserve-value delta while the ordered tranche fingerprint stayed unchanged.",
+    "notEstablished": [
+      "direct mint2 is unavailable or never naturally used",
+      "the five-vector result is a full-history claim",
+      "target operator or Vault policy universally limits tranche accumulation",
+      "the local high-VM exit state can never arise under target conditions"
+    ]
+  },
+  "probe": "evidence/probe-tests/TargetNaturalLifecycleCompositionDifferential.t.sol"
+}

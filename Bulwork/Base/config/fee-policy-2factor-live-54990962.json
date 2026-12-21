@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "classification": "TARGET-CONFIRMED-PINNED-LIVE-PROFILE",
+  "chainId": 8453,
+  "pinnedBlock": 54990962,
+  "target": {
+    "feePolicyProxy": "0x1E3DbDc2aDF4d5fDd1efDFB9FF05e4154D0c00E8",
+    "implementation": "0x9cefc3cf756c6b2a7568b0539c956f1dd5691900",
+    "implementationCodehash": "0x2147e3a9366e8e48e04b2827d3e646c80c4adbe14cac06f490f9dc057ec4a755"
+  },
+  "operationFees": {
+    "appliesTo": ["SR", "JR"],
+    "configHash": "0xc7a784edb4669a4107c6f7110cb5504c4eecb13a75ec19af1c44a97396920b4a",
+    "basePercWad": "0",
+    "flashBasePercWad": "0",
+    "subDRUp": [
+      ["0", "0"],
+      ["1078564994000000000", "0"],
+      ["1105439994000000000", "20000000000000000"],
+      ["2000000000000000000", "50000000000000000"]
+    ],
+    "subDRDown": [
+      ["0", "50000000000000000"],
+      ["1003564994000000000", "20000000000000000"],
+      ["1028564994000000000", "0"],
+      ["2000000000000000000", "0"]
+    ],
+    "vmDRUp": [
+      ["0", "0"],
+      ["1000000000000000000", "0"],
+      ["1025000000000000000", "50000000000000000"],
+      ["1076250000000000000", "1000000000000000000"]
+    ],
+    "vmDRDown": [
+      ["928571429000000000", "1000000000000000000"],
+      ["975000000000000000", "50000000000000000"],
+      ["1000000000000000000", "0"],
+      ["2000000000000000000", "0"]
+    ]
+  },
+  "funding": {
+    "srPayer": {
+      "lag": 168,
+      "lowerTvlPercWad": "13689300000000",
+      "upperTvlPercWad": "1642710500000000"
+    },
+    "jrPayer": {
+      "lag": 168,
+      "lowerTvlPercWad": "4544800000000",
+      "upperTvlPercWad": "547570200000000"
+    }
+  },
+  "aum": {
+    "srPercWad": "0",
+    "jrPercWad": "0"
+  },
+  "protocolFee": {
+    "maxOpFeePercWad": "0",
+    "collector": "GOVERNANCE_SAFE_ROLE"
+  },
+  "deploymentPolicy": {
+    "applyThroughTimelock": true,
+    "verifyAllGettersAfterConfiguration": true,
+    "broadcastAllowedByThisManifest": false,
+    "note": "Pinned historical target configuration, not a claim about the target's current live state."
+  }
+}

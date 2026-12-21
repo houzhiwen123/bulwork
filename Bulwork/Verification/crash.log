@@ -1,0 +1,11 @@
+test_after_mining (__main__.Recovery.test_after_mining) ... mined settled no replay, nonce 4
+ok
+test_intent (__main__.Recovery.test_intent) ... intent pending no replay, nonce 3
+ok
+test_lost_reply (__main__.Recovery.test_lost_reply) ... lost_reply settled no replay, nonce 4
+ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 1.599s
+
+OK

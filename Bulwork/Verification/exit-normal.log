@@ -1,0 +1,28 @@
+No files changed, compilation skipped
+
+Ran 14 tests for test/Exit.t.sol:ExitTest
+[PASS] testBoundToHolder() (gas: 403174)
+[PASS] testExpiryAndRefund() (gas: 574343)
+[PASS] testFullCashAndNoRepeat() (gas: 963522)
+Logs:
+  USDC raw: 158957477
+  test sats including buyer: 11923433
+  buyer paid: 2703258
+
+[PASS] testMaturityDownsideOrSeparateGuard() (gas: 409523)
+[PASS] testMinima() (gas: 1380267)
+[PASS] testNoBuyerBasket() (gas: 409571)
+[PASS] testNoBuyerNoBurn() (gas: 113428)
+[PASS] testNoCrossSubsidyTwoBids() (gas: 1107175)
+[PASS] testPauseCannotLockRefund() (gas: 522516)
+[PASS] testQuantityMismatch() (gas: 705272)
+[PASS] testStaleQuoteRepricing() (gas: 1021771)
+[PASS] testStress44500() (gas: 971797)
+Logs:
+  stress 44500 buyer sats: 2772966
+
+[PASS] testUnderfundedNoBurn() (gas: 838232)
+[PASS] testZeroPrice() (gas: 783074)
+Suite result: ok. 14 passed; 0 failed; 0 skipped; finished in 30.74ms (82.15ms CPU time)
+
+Ran 1 test suite in 31.24ms (30.74ms CPU time): 14 tests passed, 0 failed, 0 skipped (14 total tests)

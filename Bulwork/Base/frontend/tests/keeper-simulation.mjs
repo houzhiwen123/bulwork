@@ -1,0 +1,95 @@
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+import {createSnapshot,requestInput} from "../keeper-simulation.mjs";
+import {capacityText,previewHtml,ensureQuote} from "../src/keeper-display.js";
+import {validateMarket} from "../src/keeper-market.js";
+import {decodePair} from "../src/base-pair.js";
+const data=file=>JSON.parse(readFileSync(new URL("../../evidence/"+file,import.meta.url)));
+const v=data("base-keeper-pricing-71842764.json");
+const {contracts}=data("base-pair-execution-vectors.json");
+const meta={contracts,blockNumber:Number(v.block),chainId:8453,blockHash:v.blockHash,market:v.market};
+const s=validateMarket(Object.fromEntries(Object.entries(v.market).map(([k,x])=>[k,Array.isArray(x)?x.map(BigInt):BigInt(x)])));
+const block="0x"+meta.blockNumber.toString(16);
+let hash=v.blockHash,wrong=false,unknown=false;
+const word=x=>"0x"+x.toString(16).padStart(64,"0");
+const endpoint="http://127.0.0.1:8545";
+const mock=async(_,opts)=>{
+  const {id,method,params}=JSON.parse(opts.body);
+  assert.equal(opts.redirect,"error");
+  const send=result=>Response.json({jsonrpc:"2.0",id,result});
+  if(method==="eth_chainId") return send("0x2105");
+  if(method==="eth_getBlockByNumber") {
+    assert.deepEqual(params,[block,false]);
+    return send({number:block,hash});
+  }
+  assert.equal(method,"eth_call");
+  const [{to,data},tag,override]=params;
+  assert.equal(tag,block);
+  assert.equal(Object.keys(override[contracts.underlying].stateDiff).length,2);
+  if(to===contracts.underlying) return send(word(wrong?0n:data.startsWith("0x70a08231")?10n**13n:(1n<<256n)-1n));
+  assert.equal(to,contracts.controller);
+  assert.equal(data.slice(0,10),"0x00a9fae0");
+  const [sr,jr,minSr,minJr]=decodePair("0x"+data.slice(10),4);
+  assert.equal(minSr+minJr,0n);
+  const response=unknown?"0xdeadbeef":v.observations[sr+"/"+jr];
+  assert(response,"Unobserved input "+sr+"/"+jr);
+  if(response.length===10) return Response.json({jsonrpc:"2.0",id,error:{code:3,data:response}});
+  return send(response);
+};
+await assert.rejects(createSnapshot(meta,s,"https://example.invalid",mock));
+wrong=true;
+await assert.rejects(createSnapshot(meta,s,endpoint,mock),/Unsupported/);
+wrong=false; unknown=true;
+await assert.rejects(createSnapshot(meta,s,endpoint,mock),/Simulation failed/);
+unknown=false;
+const snapshot=await createSnapshot(meta,s,endpoint,mock);
+const input={btc:10000000n,usd:0n};
+const first=await snapshot.quote(input,"both");
+assert.equal(first.fee.charge,22467n);
+assert.equal(first.limit.limit,58749099n);
+assert.equal((await snapshot.quote({...input,bps:5000n},"both")).limit.limit,1401975341n);
+hash=word(0n);
+await assert.rejects(snapshot.quote(input,"both"),/Stale/);
+hash=v.blockHash;
+const req={blockHash:v.blockHash,mode:"both",btc:"10000",usd:"0",bps:null};
+for(const invalid of [{btc:"-1"},{bps:"4999"},{usd:30},{from:contracts.controller},{data:"0xaa"},{mode:"senior"},{btc:"1".repeat(79)}])
+  assert.throws(()=>requestInput({...req,...invalid}));
+console.log("PASS server replay, slot verification, pinned block, chain reorganization, RPC guard and read-only request validation");
+const m={data:s,block:meta.blockNumber,hash,chain:8453,binding:"local",start:performance.now(),requests:new Map(),
+  limits:[{limit:null},{limit:0n},null]};
+const state={config:{deploymentId:"local",chainId:8453},keeperMarket:m};
+assert.equal(capacityText(state,"both"),"No ceiling found");
+assert.equal(capacityText(state,"junior"),"≈ $0.00");
+assert.equal(capacityText(state,"senior"),"—");
+const pending=[];
+const original=globalThis.fetch;
+const serialize=x=>JSON.parse(JSON.stringify(x,(_,y)=>typeof y==="bigint"?String(y):y));
+try {
+  globalThis.fetch=(path,opts)=>new Promise(resolve=>{
+    assert.equal(path,"/api/keeper-quote");
+    pending.push({body:JSON.parse(opts.body),finish:r=>resolve(Response.json(serialize(r)))});
+  });
+  const later={btc:100000000n,usd:0n};
+  previewHtml(state,input);
+  previewHtml(state,later);
+  await new Promise(r=>setTimeout(r,390));
+  assert.equal(pending.length,1);
+  assert.equal(pending[0].body.btc,String(later.btc));
+  const outdated=assert.rejects(ensureQuote(state,later),/unavailable/);
+  const latest=ensureQuote(state,input);
+  pending[1].finish(first);
+  assert.equal((await latest).charge,22467n);
+  pending[0].finish(await snapshot.quote(later,"both"));
+  await outdated;
+  assert.match(previewHtml(state,input),/0.22%/);
+  const stale=assert.rejects(ensureQuote(state,later),/unavailable/);
+  pending[2].finish({...first,blockHash:word(1n)});
+  await stale;
+  assert.match(previewHtml(state,later),/Quote unavailable/);
+  assert.doesNotMatch(previewHtml(state,later),/0.00%/);
+  const expired=assert.rejects(ensureQuote(state,input),/unavailable/);
+  m.start-=46000;
+  pending[3].finish(first);
+  await expired;
+  console.log("PASS 350 ms debounce, last input wins, late reply rejected, missing capacity, stale quote and wrong hash blocked");
+} finally {globalThis.fetch=original;}

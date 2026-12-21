@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "classification": "LOCAL-CLEANROOM/EVENT-BACKED-INVENTORY",
+  "safety": {
+    "loopbackOnly": true,
+    "autoImpersonatedAnvilAccount": true,
+    "privateKeyUsed": false,
+    "signatureUsed": false,
+    "publicChainBroadcast": false
+  },
+  "manifest": {
+    "path": "LOCAL/.keeper/research-devnet/deployment.json",
+    "deploymentBlock": 8,
+    "manager": "0x0C7F7040BBfc098538fF17E05c1863f213d11978",
+    "issuer": "0xa999Af8FC10d8392764630Da244306A2629f3932"
+  },
+  "checkpoint": {
+    "path": "LOCAL/.keeper/frontend/fixed-term-inventory-regression.json",
+    "beforeStatus": "COLD_START",
+    "afterStatus": "RESUMED",
+    "repeatedStatus": "RESUMED",
+    "afterScannedBlocks": 1,
+    "repeatedScannedBlocks": 0,
+    "cursorBlock": 9,
+    "cursorHash": "0x10563ddbf3fbf7b1f349e2e8077562cf2f8d5d6a569eaa881a2be7ddb6be26af"
+  },
+  "issuance": {
+    "nextIssueTimestamp": "1800558001",
+    "transactionHash": "0x00bf7284031cd5a1727a313bdd236372829609e750e1221f94310b1af4f4b0c9",
+    "blockNumber": 9
+  },
+  "before": {
+    "blockNumber": 8,
+    "bondCount": 1,
+    "inventory": {
+      "classification": "LOCAL-CLEANROOM/EVENT-BACKED",
+      "fromBlock": 9,
+      "toBlock": 8,
+      "scanFromBlock": 9,
+      "scannedBlocks": 0,
+      "logPageBlocks": 5000,
+      "checkpointStatus": "COLD_START",
+      "checkpointCursorBlock": 8,
+      "manifestSeeds": 1,
+      "eventCandidates": 0,
+      "verifiedBonds": 1
+    }
+  },
+  "after": {
+    "blockNumber": 9,
+    "bondCount": 2,
+    "inventory": {
+      "classification": "LOCAL-CLEANROOM/EVENT-BACKED",
+      "fromBlock": 9,
+      "toBlock": 9,
+      "scanFromBlock": 9,
+      "scannedBlocks": 1,
+      "logPageBlocks": 5000,
+      "checkpointStatus": "RESUMED",
+      "checkpointCursorBlock": 9,
+      "manifestSeeds": 1,
+      "eventCandidates": 1,
+      "verifiedBonds": 2
+    },
+    "discovered": [
+      {
+        "bondID": "0xedde10f0433ebc4659105698cb4e7cd95b5dcab350a748cb98b778d5a7c2a51b",
+        "senior": "0xad5f3c0037b75883f3005c933c5e24ffc6eddd1c",
+        "junior": "0x73f3ac86d9a4e6a2c6aca0ed10d5cafb0136cea6",
+        "maturityDate": "1802977200",
+        "observedBlockNumber": 9,
+        "observedTransactionIndex": 0,
+        "observedLogIndex": 4
+      }
+    ]
+  },
+  "idempotence": {
+    "repeatedBondCount": 2,
+    "duplicateRows": 0
+  }
+}

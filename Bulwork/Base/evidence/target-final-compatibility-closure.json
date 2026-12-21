@@ -1,0 +1,81 @@
+{
+  "phase": "TARGET_FINAL_COMPATIBILITY_CLOSURE",
+  "baselineCommit": "a9455f69a5b639dde306b27e66be951c2a73ce67",
+  "safety": {
+    "publicBaseReadOnly": true,
+    "localForkOnly": true,
+    "walletPrivateKeySignatureBroadcast": false,
+    "targetDealOrStore": false
+  },
+  "versionLock": {
+    "chainId": 8453,
+    "forkBlock": 54990962,
+    "controllerProxy": "0x682F3a053B0260daD4EbEee3924B1618B330A200",
+    "controllerImplementation": "0x16e324bae2098317477129a5e71f770bff51f02a",
+    "controllerImplementationCodehash": "0xc18d3bcb6fb9e0f54b93f7d431901e13ee879a86502da786841e2f12d9606e31",
+    "perpSrProxy": "0x4be28E7597A928835245a10E9161E0c44687b70b",
+    "perpSrImplementation": "0x96fc14b136300f9136c0d589ed7a787b66571574",
+    "perpSrImplementationCodehash": "0x1d57fb7d55c334bb60b1a6cf666790a5e3e95d24ea6044a1a70a5e5762ce1a53",
+    "pairRouter": "0x97c521D21468022E205d8A57b2fcaeE33d6714d6",
+    "pairRouterCodehash": "0x487610478a620be27092ff42bf2dea6bfc08275af635abdc27245329f9801218"
+  },
+  "oraclePriority": {
+    "classification": "TARGET_DIFFERENTIAL",
+    "targetOrder": ["SystemOpsPaused", "OutOfRebalanceWindow", "LastRebalanceTooRecent", "OracleFailure"],
+    "matrixMatches": 15,
+    "matrixMismatches": 0,
+    "selectors": {
+      "oracleFailure": "0x0c768c1d",
+      "lastRebalanceTooRecent": "0xa3b3f090",
+      "outOfRebalanceWindow": "0xb4675acc",
+      "opDisabled": "0x312f6ffa",
+      "userOpsPaused": "0xb3d197c4",
+      "systemOpsPaused": "0x237af6f0"
+    },
+    "localFix": "rebalance caches the oracle after window and cooldown guards"
+  },
+  "doubleRecover": {
+    "classification": "TARGET_CONFIRMED_AND_LOCAL_REGRESSION",
+    "initialRows": 3,
+    "matureRows": 2,
+    "remainingRows": 1,
+    "cutoffTimestamp": 1795719600,
+    "underlyingDelta": 87214028,
+    "reserveSyncedEvents": 7,
+    "eventRule": "two pair syncs per original row, then one final underlying sync",
+    "localFocusedTests": "9/9"
+  },
+  "pairRouterDepositLayout": {
+    "classification": "TARGET_CONFIRMED_RUNTIME_LAYOUT",
+    "depositSelector": "0x0176cb45",
+    "successfulNaturalVectors": 5,
+    "staticLayout": "address,address,address,uint256[12],bool",
+    "word3": "usdIn",
+    "word5": "usdToTrade",
+    "recipientParameter": false,
+    "settlement": "msg.sender",
+    "naturalDirectUsdTransaction": "0x32132f8b4bac7260ff0f7948c55b2eb6de167777b07ae946a7b2e8e466ced4ac",
+    "productionChange": "corrected target-selector decoder and direct-USD execution"
+  },
+  "gates": {
+    "controllerRuntimeBytes": 22461,
+    "controllerRuntimeLimitBytes": 22500,
+    "controllerStorageLayout": "84/84 PASS",
+    "usdVaultStorageLayout": "PASS",
+    "underlyingPerpVaultStorageLayout": "PASS",
+    "underlyingPerpVaultAbi": {
+      "entries": 83,
+      "sha256": "c7eae5c0efe22100ea12ddf1c3148655548bdc8ba20c5bca30a02dba09362aea",
+      "result": "PASS"
+    },
+    "offlineRegression": {
+      "passed": 334,
+      "failed": 0,
+      "skippedRpcDependent": 43
+    },
+    "publicControllerDifferential": "10/10 PASS",
+    "format": "PASS",
+    "json": "PASS",
+    "diffCheck": "PASS"
+  }
+}

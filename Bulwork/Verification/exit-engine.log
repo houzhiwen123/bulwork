@@ -1,0 +1,34 @@
+Compiling 12 files with Solc 0.8.24
+Solc 0.8.24 finished in 11.08s
+Compiler run successful!
+
+Ran 14 tests for test/Exit.t.sol:ExitTest
+[PASS] testBoundToHolder() (gas: 383185)
+[PASS] testExpiryAndRefund() (gas: 552114)
+[PASS] testFullCashAndNoRepeat() (gas: 895209)
+Logs:
+  USDC raw: 2501921232
+  test sats including buyer: 9040085
+  buyer paid: 86
+
+[PASS] testMaturityDownsideOrSeparateGuard() (gas: 921439)
+[PASS] testMinima() (gas: 1298281)
+[PASS] testNoBuyerBasket() (gas: 2720024)
+Logs:
+  pending bond JR units: 2811289
+  synthetic maturity extra sats: 8
+
+[PASS] testNoBuyerNoBurn() (gas: 113428)
+[PASS] testNoCrossSubsidyTwoBids() (gas: 1016633)
+[PASS] testPauseCannotLockRefund() (gas: 500287)
+[PASS] testQuantityMismatch() (gas: 655884)
+[PASS] testStaleQuoteRepricing() (gas: 971561)
+[PASS] testStress44500() (gas: 903095)
+Logs:
+  stress 44500 buyer sats: 84
+
+[PASS] testUnderfundedNoBurn() (gas: 788445)
+[PASS] testZeroPrice() (gas: 733686)
+Suite result: ok. 14 passed; 0 failed; 0 skipped; finished in 36.53ms (104.69ms CPU time)
+
+Ran 1 test suite in 37.24ms (36.53ms CPU time): 14 tests passed, 0 failed, 0 skipped (14 total tests)

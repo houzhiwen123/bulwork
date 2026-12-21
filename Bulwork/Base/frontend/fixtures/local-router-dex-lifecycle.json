@@ -1,0 +1,440 @@
+{
+  "schemaVersion": 1,
+  "classification": "LOCAL-CLEANROOM/BNB-DESIGN/REAL-ANVIL-EXECUTION",
+  "chainId": 8453,
+  "account": "0x00000000000000000000000000000000000A11cE",
+  "contracts": {
+    "usdVault": "0x28Be439dAad5EC89eD8bD759168D443a9EC733F4",
+    "juniorVault": "0x6335066390B13fF33463010d95651F091FA6f6eE",
+    "singleAssetRouter": "0x858Ae8CbFD7058732a2a4B36B29d2D5680f32019",
+    "pairRouter": "0xf757C3061436CBf27C391376C40A1e55e6614890",
+    "dexStrategy": "0xCBCF3F98B8Db46A307031a985B5541f9E08a5C5a",
+    "dexPool": "0x2a30B4E402a9F4Ea430a2BdF7f822635dfCc335b",
+    "controller": "0x00490D1AE862AAa4a202AB920d709905738eA519"
+  },
+  "singleAsset": {
+    "deposit": {
+      "hash": "0xa15ba065d7f30e95e915b8c80147aed2c57e7f937a57e63a21c54803eed5c946",
+      "amountIn": "100000000",
+      "notesOut": "100000000000000000000"
+    },
+    "redeem": {
+      "hash": "0xd2c92b39dadafc0cecc177a54187983212aa07dcdab36495f6537e18b7714aba",
+      "notesIn": "100000000000000000000",
+      "usdDelta": "100000000",
+      "notesRoundTrip": true
+    },
+    "balances": {
+      "initial": {
+        "usd": "100000000000",
+        "underlying": "1000000999",
+        "perpSr": "3999899000000",
+        "perpJr": "11999899080000",
+        "usdNotes": "1000000000000",
+        "jrNotes": "9999990000000000",
+        "srNotes": "9999990000000000"
+      },
+      "afterDeposit": {
+        "usd": "99900000000",
+        "underlying": "1000000999",
+        "perpSr": "3999899000000",
+        "perpJr": "11999899080000",
+        "usdNotes": "100000001000000000000",
+        "jrNotes": "9999990000000000",
+        "srNotes": "9999990000000000"
+      },
+      "afterRedeem": {
+        "usd": "100000000000",
+        "underlying": "1000000999",
+        "perpSr": "3999899000000",
+        "perpJr": "11999899080000",
+        "usdNotes": "1000000000000",
+        "jrNotes": "9999990000000000",
+        "srNotes": "9999990000000000"
+      }
+    },
+    "supplies": {
+      "initial": {
+        "usd": "20600000010001",
+        "underlying": "11202001000",
+        "perpSr": "4000000000000",
+        "perpJr": "12000000080000",
+        "usdNotes": "10001000000000000",
+        "jrNotes": "10000000000000000",
+        "srNotes": "10000000000000000"
+      },
+      "afterRedeem": {
+        "usd": "20600000010001",
+        "underlying": "11202001000",
+        "perpSr": "4000000000000",
+        "perpJr": "12000000080000",
+        "usdNotes": "10001000000000000",
+        "jrNotes": "10000000000000000",
+        "srNotes": "10000000000000000"
+      }
+    }
+  },
+  "pairRouter": {
+    "fixture": {
+      "juniorTargetHash": "0xbd0255d1997764c66f2469e5228651d98b5f947b4c687a97be025d05232f16b9",
+      "juniorRebalanceHash": "0x7ce7bb7ca60951f6c0b3097c5e33e42bd8898e9b581b705e038e3d52403cff00",
+      "juniorTargetDr": "2107130001128905426",
+      "juniorRebalanceAmount": "1000000",
+      "partialFillHash": "0x349b456eac4d8bbd8606518d8a97f1f9e70b44ad2f44472d7f8e635e2801824c",
+      "maxInputPerSwap": "5000",
+      "requestedTrade": "10000"
+    },
+    "deposit": {
+      "hash": "0x30a555898299700566e99c0b796ea9d585519a66773a8d2055ce83fefa617d47",
+      "underlyingIn": "60000",
+      "actualUnderlyingSpent": "55000",
+      "underlyingRefund": "5000",
+      "usdNotesOut": "4000671000000000000",
+      "juniorNotesOut": "499123392092539"
+    },
+    "minOutBoundary": {
+      "expectedUsdOut": "4000671",
+      "expectedUnderlyingOut": "49830",
+      "attemptedMinUsdOut": "4000672",
+      "selector": "0x850c6f76",
+      "protocolBroadcastDelta": 0,
+      "balancesUnchanged": true
+    },
+    "redeem": {
+      "hash": "0xbc8711048ee7c3c34adae783e3faaa8624c00a92902ab37b668244ca75c7918d",
+      "usdOut": "4000671",
+      "underlyingOut": "49830"
+    },
+    "balances": {
+      "beforeDeposit": {
+        "usd": "100000000000",
+        "underlying": "1000000999",
+        "perpSr": "3999899000000",
+        "perpJr": "11999899080000",
+        "usdNotes": "1000000000000",
+        "jrNotes": "9999990000000000",
+        "srNotes": "9999990000000000"
+      },
+      "afterDeposit": {
+        "usd": "100000000000",
+        "underlying": "999945999",
+        "perpSr": "3999899000000",
+        "perpJr": "11999899080000",
+        "usdNotes": "4000672000000000000",
+        "jrNotes": "10499113392092539",
+        "srNotes": "9999990000000000"
+      },
+      "afterRedeem": {
+        "usd": "100004000671",
+        "underlying": "999995829",
+        "perpSr": "3999899000000",
+        "perpJr": "11999899080000",
+        "usdNotes": "1000000000000",
+        "jrNotes": "9999990000000000",
+        "srNotes": "9999990000000000"
+      }
+    },
+    "supplies": {
+      "beforeDeposit": {
+        "usd": "20600000010001",
+        "underlying": "11202001000",
+        "perpSr": "4000000000000",
+        "perpJr": "12080000080000",
+        "usdNotes": "10001000000000000",
+        "jrNotes": "10000000000000000",
+        "srNotes": "10000000000000000"
+      },
+      "afterDeposit": {
+        "usd": "20600000010001",
+        "underlying": "11202001000",
+        "perpSr": "4000000000000",
+        "perpJr": "12084000080000",
+        "usdNotes": "4010672000000000000",
+        "jrNotes": "10499123392092539",
+        "srNotes": "10000000000000000"
+      },
+      "afterRedeem": {
+        "usd": "20600000010001",
+        "underlying": "11202001000",
+        "perpSr": "4000000000000",
+        "perpJr": "12080013653869",
+        "usdNotes": "10001000000000000",
+        "jrNotes": "10000000000000000",
+        "srNotes": "10000000000000000"
+      }
+    },
+    "controllerBalances": {
+      "before": {
+        "underlying": "0",
+        "perpSr": "0",
+        "perpJr": "132450556"
+      },
+      "after": {
+        "underlying": "0",
+        "perpSr": "0",
+        "perpJr": "146024424"
+      }
+    },
+    "perpJrHolderBalances": {
+      "before": {
+        "account": "11999899080000",
+        "controller": "132450556",
+        "usdVault": "0",
+        "juniorVault": "79868549444",
+        "pairRouter": "0",
+        "dexStrategy": "0",
+        "dexPool": "0",
+        "perpToken": "0"
+      },
+      "after": {
+        "account": "11999899080000",
+        "controller": "146024424",
+        "usdVault": "0",
+        "juniorVault": "79868549445",
+        "pairRouter": "0",
+        "dexStrategy": "0",
+        "dexPool": "0",
+        "perpToken": "0"
+      }
+    },
+    "retainedJuniorFee": "13573869",
+    "session": {
+      "before": {
+        "active": false,
+        "mintingPerp": false,
+        "budgetUsd": "3300330000000000",
+        "openedAt": "1799992800"
+      },
+      "afterDeposit": {
+        "active": false,
+        "mintingPerp": false,
+        "budgetUsd": "1323521760000000000",
+        "openedAt": "1799992800"
+      },
+      "afterRedeem": {
+        "active": false,
+        "mintingPerp": false,
+        "budgetUsd": "3300330000000000",
+        "openedAt": "1799992800"
+      }
+    }
+  },
+  "dexFailure": {
+    "disableHash": "0x82c40272210864bd3aa083c7ab0727f800418b2cf280d811d3a0e8a8e781f5e4",
+    "selector": "0x7d75c073",
+    "protocolBroadcastDelta": 0,
+    "balancesUnchanged": true,
+    "sessionUnchanged": true
+  },
+  "seniorRouter": {
+    "deposit": {
+      "hash": "0xa6812ad0cba202c3420e38bde601a98abad43b474520b7ca11d02ebd0dcdf3c9",
+      "underlyingIn": "100000",
+      "expectedNotes": "800000000000000",
+      "actualNotes": "800000000000000"
+    },
+    "minOutBoundary": {
+      "expectedUnderlying": "80001",
+      "attemptedMinUnderlying": "80002",
+      "selector": "0x850c6f76",
+      "protocolBroadcastDelta": 0,
+      "balancesUnchanged": true
+    },
+    "redeem": {
+      "hash": "0xe0ecd9116875dc55b0950cc6b16925b8dfa041dbc2e91d4659940d3a08d5daf9",
+      "notesIn": "800000000000000",
+      "underlyingOut": "80001"
+    },
+    "resilience": {
+      "amountIn": "1000000",
+      "expectedNotes": "9600000000000000",
+      "preSubmit": {
+        "errorCode": -32099,
+        "broadcastDelta": 0,
+        "balancesUnchanged": true
+      },
+      "confirmation": {
+        "hash": "0x48ed6d46b7feb67edf7961258f3605795d370ff4ce2688aab82b4a42cbfa22ac",
+        "broadcastDelta": 1,
+        "statuses": [
+          "SUBMITTED",
+          "RPC_UNAVAILABLE",
+          "CONFIRMED",
+          "CONFIRMED"
+        ],
+        "notesOut": "9600000000000000",
+        "cleanupHash": "0x07a40d651ce5163001e8301aad75db8440010472794fdd985029a5cf8da003af",
+        "cleanupUnderlying": "960012"
+      }
+    },
+    "balances": {
+      "initial": {
+        "usd": "100004000671",
+        "underlying": "999995829",
+        "perpSr": "3999899000000",
+        "perpJr": "11999899080000",
+        "usdNotes": "1000000000000",
+        "jrNotes": "9999990000000000",
+        "srNotes": "9999990000000000"
+      },
+      "afterDeposit": {
+        "usd": "100004000671",
+        "underlying": "999915828",
+        "perpSr": "3999899000000",
+        "perpJr": "11999899080000",
+        "usdNotes": "1000000000000",
+        "jrNotes": "9999990000000000",
+        "srNotes": "10799990000000000"
+      },
+      "afterRedeem": {
+        "usd": "100004000671",
+        "underlying": "999995829",
+        "perpSr": "3999899000000",
+        "perpJr": "11999899080000",
+        "usdNotes": "1000000000000",
+        "jrNotes": "9999990000000000",
+        "srNotes": "9999990000000000"
+      },
+      "afterRecoveredDeposit": {
+        "usd": "100004000671",
+        "underlying": "999035817",
+        "perpSr": "3999899000000",
+        "perpJr": "11999899080000",
+        "usdNotes": "1000000000000",
+        "jrNotes": "9999990000000000",
+        "srNotes": "19599990000000000"
+      },
+      "final": {
+        "usd": "100004000671",
+        "underlying": "999995829",
+        "perpSr": "3999899000000",
+        "perpJr": "11999899080000",
+        "usdNotes": "1000000000000",
+        "jrNotes": "9999990000000000",
+        "srNotes": "9999990000000000"
+      }
+    },
+    "supplies": {
+      "initial": {
+        "usd": "20600000010001",
+        "underlying": "11202001000",
+        "perpSr": "4000000000000",
+        "perpJr": "12080013653869",
+        "usdNotes": "10001000000000000",
+        "jrNotes": "10000000000000000",
+        "srNotes": "10000000000000000"
+      },
+      "final": {
+        "usd": "20600000010001",
+        "underlying": "11202001000",
+        "perpSr": "4000000000000",
+        "perpJr": "12080013653869",
+        "usdNotes": "10001000000000000",
+        "jrNotes": "10000000000000000",
+        "srNotes": "10000000000000000"
+      }
+    }
+  },
+  "browser": {
+    "browser": "HeadlessChrome/158.0.8127.0",
+    "sentTransactions": [
+      {
+        "hash": "0xa15ba065d7f30e95e915b8c80147aed2c57e7f937a57e63a21c54803eed5c946",
+        "to": "0x858Ae8CbFD7058732a2a4B36B29d2D5680f32019",
+        "selector": "0xce999bb0"
+      },
+      {
+        "hash": "0x78ed539e56d94cee315b40e9094e0a42ab54dd09c2700101f0edee4a20d62c41",
+        "to": "0x28Be439dAad5EC89eD8bD759168D443a9EC733F4",
+        "selector": "0x095ea7b3"
+      },
+      {
+        "hash": "0xd2c92b39dadafc0cecc177a54187983212aa07dcdab36495f6537e18b7714aba",
+        "to": "0x858Ae8CbFD7058732a2a4B36B29d2D5680f32019",
+        "selector": "0xbc944eae"
+      },
+      {
+        "hash": "0x23d61b4f0073e9212d26ae72e9604ef2eade337fbc56b025893d37d234290647",
+        "to": "0x6b182f1488E8EfEb2Eb298155ed5Bd7FF8A14042",
+        "selector": "0x095ea7b3"
+      },
+      {
+        "hash": "0x30a555898299700566e99c0b796ea9d585519a66773a8d2055ce83fefa617d47",
+        "to": "0xf757C3061436CBf27C391376C40A1e55e6614890",
+        "selector": "0x04d4c70c"
+      },
+      {
+        "hash": "0x8650be15d1c9c053ea5fd25d3fb926d8be233c433225e7d952bed4341f774a44",
+        "to": "0x28Be439dAad5EC89eD8bD759168D443a9EC733F4",
+        "selector": "0x095ea7b3"
+      },
+      {
+        "hash": "0xf319ceb4d321be379d471674485bba52123499a38387fc650af37b9fdc4c02d5",
+        "to": "0x6335066390B13fF33463010d95651F091FA6f6eE",
+        "selector": "0x095ea7b3"
+      },
+      {
+        "hash": "0xbc8711048ee7c3c34adae783e3faaa8624c00a92902ab37b668244ca75c7918d",
+        "to": "0xf757C3061436CBf27C391376C40A1e55e6614890",
+        "selector": "0x1666f5e8"
+      },
+      {
+        "hash": "0x720666218a6f72e5ae314ce070206d76fe64982922144555d456d5a43dd59e91",
+        "to": "0x6b182f1488E8EfEb2Eb298155ed5Bd7FF8A14042",
+        "selector": "0x095ea7b3"
+      },
+      {
+        "hash": "0xa6812ad0cba202c3420e38bde601a98abad43b474520b7ca11d02ebd0dcdf3c9",
+        "to": "0x96F9b5372905A2B38789B095a19C42B3F2078F23",
+        "selector": "0x13297e55"
+      },
+      {
+        "hash": "0xe0ecd9116875dc55b0950cc6b16925b8dfa041dbc2e91d4659940d3a08d5daf9",
+        "to": "0x96F9b5372905A2B38789B095a19C42B3F2078F23",
+        "selector": "0x62c73c62"
+      },
+      {
+        "hash": "0xd499fd3069535df335f452c4dcee8346ff4e76df833ee0d392c95cbd974b49e6",
+        "to": "0x6b182f1488E8EfEb2Eb298155ed5Bd7FF8A14042",
+        "selector": "0x095ea7b3"
+      },
+      {
+        "hash": "0x48ed6d46b7feb67edf7961258f3605795d370ff4ce2688aab82b4a42cbfa22ac",
+        "to": "0x96F9b5372905A2B38789B095a19C42B3F2078F23",
+        "selector": "0x13297e55"
+      },
+      {
+        "hash": "0x07a40d651ce5163001e8301aad75db8440010472794fdd985029a5cf8da003af",
+        "to": "0x96F9b5372905A2B38789B095a19C42B3F2078F23",
+        "selector": "0x62c73c62"
+      }
+    ],
+    "rpcMethods": [
+      "eth_accounts",
+      "eth_chainId",
+      "eth_call",
+      "eth_estimateGas",
+      "eth_sendTransaction",
+      "eth_blockNumber",
+      "eth_getTransactionReceipt",
+      "eth_getTransactionByHash",
+      "eth_getBlockByHash"
+    ],
+    "injectedFailures": [
+      {
+        "method": "eth_sendTransaction",
+        "phase": "BEFORE_FORWARD"
+      },
+      {
+        "method": "eth_getTransactionReceipt",
+        "phase": "AFTER_FORWARD"
+      }
+    ]
+  },
+  "initialSession": {
+    "active": false,
+    "mintingPerp": false,
+    "budgetUsd": "3300330000000000",
+    "openedAt": "1799992800"
+  }
+}

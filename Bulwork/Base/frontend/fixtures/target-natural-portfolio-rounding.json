@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "classification": "TARGET-PUBLIC-LIVE/NATURAL-HOLDER/INTEGER-ROUNDING/DISPLAY-EXACT",
+  "observedAt": "2026-11-29T15:21:45.044Z",
+  "constraints": {
+    "naturalPublicAddresses": true,
+    "privateKeyUsed": false,
+    "signatureRequested": false,
+    "transactionBroadcast": false,
+    "storageMutation": false,
+    "targetSourceRead": false,
+    "targetBundleRead": false
+  },
+  "snapshotsStable": true,
+  "oracle": {
+    "before": {
+      "observedAt": "2026-11-29T15:21:34.719Z",
+      "blockNumber": "63876596",
+      "oracle": "0x636af09c85a5b6c939a2bda70f7f2f5ac3d1682a",
+      "selector": "0x27c17194",
+      "priceWad": "59861022318050000000000"
+    },
+    "after": {
+      "observedAt": "2026-11-29T15:21:45.044Z",
+      "blockNumber": "63876647",
+      "oracle": "0x636af09c85a5b6c939a2bda70f7f2f5ac3d1682a",
+      "selector": "0x27c17194",
+      "priceWad": "59861022318050000000000"
+    }
+  },
+  "positions": [
+    {
+      "kind": "perp",
+      "class": "JR",
+      "token": "0x8cd04668292dC32F519972495C179E4f02C0e8AB",
+      "holder": "0x5A42a1667D2e9656e364385fB1B982faD805cdCa",
+      "balance": "8524106149",
+      "reserveValue": "357150648",
+      "totalSupply": "34171518437061",
+      "claimFormula": "floor(balance * reserveValue / totalSupply)",
+      "claimSats": "89091",
+      "usdFormula": "floor(claimSats * oraclePriceWad / 1e18)",
+      "usdUnits1e8": "5333078339",
+      "target": {
+        "balance": "85.24",
+        "btcClaim": "0.00089 BTC",
+        "usdValue": "$53.33"
+      },
+      "predicted": {
+        "balance": "85.24",
+        "btcClaim": "0.00089 BTC",
+        "usdValue": "$53.33"
+      },
+      "displayMatches": true
+    },
+    {
+      "kind": "perp",
+      "class": "SR",
+      "token": "0x4be28E7597A928835245a10E9161E0c44687b70b",
+      "holder": "0x5A42a1667D2e9656e364385fB1B982faD805cdCa",
+      "balance": "8079698498",
+      "reserveValue": "119050216",
+      "totalSupply": "6848196748577",
+      "claimFormula": "floor(balance * reserveValue / totalSupply)",
+      "claimSats": "140458",
+      "usdFormula": "floor(claimSats * oraclePriceWad / 1e18)",
+      "usdUnits1e8": "8407959472",
+      "target": {
+        "balance": "80.80",
+        "btcClaim": "0.00140 BTC",
+        "usdValue": "$84.08"
+      },
+      "predicted": {
+        "balance": "80.80",
+        "btcClaim": "0.00140 BTC",
+        "usdValue": "$84.08"
+      },
+      "displayMatches": true
+    },
+    {
+      "kind": "fixed-term-tranche",
+      "class": "JR",
+      "token": "0x1cc60029d6ef7f87ef77cd515267528c562d2b9e",
+      "symbol": "cbBTC-JR-0xb557",
+      "bondId": "0xd6f5d200f9b26fb7163b213bf6208531e2371eedea92e86d9352fe2677a1b557",
+      "holder": "0xd7dAAA0648d72AFd2470e5B68B3Cf1c9Fd88c92b",
+      "mature": true,
+      "balance": "7081492348",
+      "trancheSupply": "7081492348",
+      "totalClaimSats": "81307",
+      "claimFormula": "floor(balance * totalClaim / trancheSupply)",
+      "claimSats": "81307",
+      "usdUnits1e8": "4867120141",
+      "holderOwnsWholeSupply": true,
+      "target": {
+        "balance": "70.81",
+        "btcClaim": "0.00081 BTC",
+        "usdValue": "$48.67"
+      },
+      "predicted": {
+        "balance": "70.81",
+        "btcClaim": "0.00081 BTC",
+        "usdValue": "$48.67"
+      },
+      "displayMatches": true
+    }
+  ],
+  "displayRules": {
+    "tokenBalance": "8-decimal units rounded to 2 decimal places",
+    "btcClaim": "satoshi claim rounded to 5 BTC decimal places",
+    "usdValue": "floor(claimSats * oraclePriceWad / 1e18) in 1e-8 USD units, then rounded to 2 decimals"
+  },
+  "unknowns": [
+    "The natural mature tranche holder owns the full observed JR tranche supply, so partial-holder floor-versus-ceil claim division is not independently discriminated by this vector."
+  ]
+}
